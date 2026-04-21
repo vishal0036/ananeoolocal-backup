@@ -1,0 +1,2542 @@
+# Copyright (C) 2026 Caseproof LLC
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: MemberPress Courses 1.4.10\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/memberpress-courses\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-01-29T00:49:18+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: memberpress-courses\n"
+
+#. Plugin Name of the plugin
+#: main.php
+#: app/controllers/App.php:244
+msgid "MemberPress Courses"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: main.php
+msgid "https://memberpress.com/"
+msgstr ""
+
+#. Description of the plugin
+#: main.php
+msgid "Create Courses that work seamlessly with MemberPress."
+msgstr ""
+
+#. Author of the plugin
+#: main.php
+msgid "Caseproof LLC"
+msgstr ""
+
+#. Author URI of the plugin
+#: main.php
+msgid "https://caseproof.com/"
+msgstr ""
+
+#: app/controllers/Account.php:71
+#: app/controllers/admin/Courses.php:545
+#: app/views/admin/options/settings/readylaunch.php:13
+msgid "Courses"
+msgstr ""
+
+#: app/controllers/admin/Addons.php:29
+msgid "MemberPress Course Gradebook has been activated successfully!"
+msgstr ""
+
+#: app/controllers/admin/Addons.php:36
+msgid "MemberPress Course Assignments has been activated successfully!"
+msgstr ""
+
+#: app/controllers/admin/Addons.php:43
+msgid "MemberPress Course Quizzes has been activated successfully!"
+msgstr ""
+
+#: app/controllers/admin/Addons.php:61
+#: app/controllers/admin/Addons.php:62
+msgid "Gradebook"
+msgstr ""
+
+#: app/controllers/admin/Addons.php:72
+#: app/controllers/admin/Addons.php:73
+#: public/build/main.js:1
+#: public/src/views/Assignments.jsx:85
+#: public/src/views/Settings.jsx:275
+msgid "Assignments"
+msgstr ""
+
+#: app/controllers/admin/Addons.php:83
+#: app/controllers/admin/Addons.php:84
+#: public/build/main.js:1
+#: public/src/views/Quizzes.jsx:86
+#: public/src/views/Settings.jsx:266
+msgid "Quizzes"
+msgstr ""
+
+#: app/controllers/admin/Addons.php:142
+#: app/controllers/admin/Addons.php:161
+#: app/controllers/CourseProgress.php:77
+msgid "Invalid request."
+msgstr ""
+
+#: app/controllers/admin/Addons.php:152
+msgid "Sorry, you don't have permission to do this."
+msgstr ""
+
+#: app/controllers/admin/Addons.php:177
+msgid "Add-on has been installed and activated successfully. Enjoy!"
+msgstr ""
+
+#. Translators: 1: opening anchor tag, 2: closing anchor tag.
+#: app/controllers/admin/Addons.php:180
+msgid "Add-on could not be installed. Please check your license settings, or %1$scontact%2$s MemberPress support for help."
+msgstr ""
+
+#: app/controllers/admin/Addons.php:188
+msgid "Add-on has been activated successfully. Enjoy!"
+msgstr ""
+
+#: app/controllers/admin/CourseCategories.php:33
+#: app/controllers/admin/CourseCategories.php:35
+#: app/controllers/admin/CourseCategories.php:36
+msgid "Course Categories"
+msgstr ""
+
+#: app/controllers/admin/CourseCategories.php:37
+msgid "Add New Course Category"
+msgstr ""
+
+#: app/controllers/admin/CourseCategories.php:38
+#: app/controllers/admin/CurriculumCategories.php:36
+msgid "Search Categories"
+msgstr ""
+
+#: app/controllers/admin/CourseCategories.php:39
+#: app/controllers/admin/CurriculumCategories.php:37
+msgid "Edit Category"
+msgstr ""
+
+#: app/controllers/admin/CourseCategories.php:40
+#: app/controllers/admin/CurriculumCategories.php:38
+msgid "View Category"
+msgstr ""
+
+#: app/controllers/admin/CourseCategories.php:41
+#: app/controllers/admin/CurriculumCategories.php:39
+msgid "Update Category"
+msgstr ""
+
+#: app/controllers/admin/CourseCategories.php:42
+msgid "Back to Categories"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:46
+msgid "&larr; Back to Courses"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:63
+#: app/controllers/admin/Lessons.php:211
+msgid "Categories"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:67
+#: app/controllers/admin/Lessons.php:215
+msgid "Tags"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:92
+msgid "Participants"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:93
+#: app/helpers/Courses.php:731
+#: app/helpers/Lessons.php:284
+#: app/views/courses/courses_bookmark_link.php:10
+#: app/views/courses/courses_bookmark_link.php:18
+msgid "Completed"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:94
+msgid "Completion Rate"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:471
+#: public/build/main.js:1
+#: public/src/views/Header.jsx:189
+#: public/src/views/Header.jsx:205
+msgid "Back to Courses"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:546
+#: app/controllers/admin/Lessons.php:201
+#: public/build/main.js:1
+#: public/src/components/Assignment.jsx:251
+#: public/src/components/Lesson.jsx:238
+#: public/src/components/Quiz.jsx:250
+msgid "Course"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:547
+#: app/controllers/admin/Lessons.php:38
+msgid "Add New"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:548
+msgid "Add New Course"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:549
+msgid "Edit Course"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:550
+msgid "New Course"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:551
+msgid "View Course"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:552
+msgid "Search Courses"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:553
+msgid "No Courses found"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:554
+msgid "No Courses found in Trash"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:555
+msgid "Parent Course:"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:586
+msgid "Curriculum Builder"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:587
+msgid "Course Setting"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:588
+#: app/views/classroom/courses_sidebar.php:57
+#: app/views/classroom/courses_sidebar.php:88
+#: app/views/courses/course-resources.php:2
+#: public/build/main.js:1
+#: public/src/views/Header.jsx:243
+msgid "Resources"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:589
+msgid "Course Certificates"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:590
+msgid "Page Options"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:654
+msgid "Facebook URL"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:655
+msgid "Twitter URL"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:656
+msgid "Instagram URL"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:657
+msgid "Youtube URL"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:682
+msgid "You are not allowed to delete user's progress"
+msgstr ""
+
+#: app/controllers/admin/Courses.php:699
+msgid "Progress was deleted for this User and Course"
+msgstr ""
+
+#. Translators: %s: taxonomy label.
+#: app/controllers/admin/Courses.php:752
+#: app/controllers/admin/Lessons.php:257
+msgid "Show all %s"
+msgstr ""
+
+#: app/controllers/admin/CourseTags.php:33
+#: app/controllers/admin/CourseTags.php:35
+msgid "Course Tags"
+msgstr ""
+
+#: app/controllers/admin/CourseTags.php:36
+msgid "Course Tag"
+msgstr ""
+
+#: app/controllers/admin/CourseTags.php:37
+msgid "Add New Course Tag"
+msgstr ""
+
+#: app/controllers/admin/CurriculumCategories.php:31
+#: app/controllers/admin/CurriculumCategories.php:33
+msgid "Curriculum Categories"
+msgstr ""
+
+#: app/controllers/admin/CurriculumCategories.php:34
+msgid "Curriculum Category"
+msgstr ""
+
+#: app/controllers/admin/CurriculumCategories.php:35
+msgid "Add New Category"
+msgstr ""
+
+#: app/controllers/admin/CurriculumCategories.php:40
+msgid "Back to Curriculum Categories"
+msgstr ""
+
+#: app/controllers/admin/CurriculumTags.php:31
+#: app/controllers/admin/CurriculumTags.php:33
+msgid "Curriculum Tags"
+msgstr ""
+
+#: app/controllers/admin/CurriculumTags.php:34
+msgid "Curriculum Tag"
+msgstr ""
+
+#: app/controllers/admin/CurriculumTags.php:35
+msgid "Add New Tag"
+msgstr ""
+
+#: app/controllers/admin/CurriculumTags.php:36
+msgid "Search Tag"
+msgstr ""
+
+#: app/controllers/admin/CurriculumTags.php:37
+msgid "Edit Tag"
+msgstr ""
+
+#: app/controllers/admin/CurriculumTags.php:38
+msgid "View Tag"
+msgstr ""
+
+#: app/controllers/admin/CurriculumTags.php:39
+msgid "Update Tag"
+msgstr ""
+
+#: app/controllers/admin/CurriculumTags.php:40
+msgid "Back to Curriculum Tags"
+msgstr ""
+
+#: app/controllers/admin/Emails.php:41
+msgid "MemberPress Courses - Emails"
+msgstr ""
+
+#: app/controllers/admin/Emails.php:42
+#: app/controllers/admin/Emails.php:86
+#: app/controllers/admin/Emails.php:182
+#: app/views/admin/emails/table.php:14
+msgid "Emails"
+msgstr ""
+
+#: app/controllers/admin/Emails.php:161
+msgid "Email"
+msgstr ""
+
+#: app/controllers/admin/Emails.php:162
+msgid "Type"
+msgstr ""
+
+#: app/controllers/admin/Emails.php:163
+msgid "Subject"
+msgstr ""
+
+#: app/controllers/admin/Emails.php:164
+msgid "Status"
+msgstr ""
+
+#: app/controllers/admin/Emails.php:262
+msgid "You do not have access to send a test email."
+msgstr ""
+
+#: app/controllers/admin/Emails.php:266
+msgid "Can't send your email ... refresh the page and try it again."
+msgstr ""
+
+#: app/controllers/admin/Emails.php:286
+msgid "John"
+msgstr ""
+
+#: app/controllers/admin/Emails.php:287
+msgid "Doe"
+msgstr ""
+
+#: app/controllers/admin/Emails.php:288
+msgid "John Doe"
+msgstr ""
+
+#: app/controllers/admin/Emails.php:290
+msgid "111 Cool Avenue"
+msgstr ""
+
+#: app/controllers/admin/Emails.php:291
+msgid "New York, NY 10005"
+msgstr ""
+
+#: app/controllers/admin/Emails.php:292
+msgid "United States"
+msgstr ""
+
+#: app/controllers/admin/Emails.php:293
+#: app/controllers/admin/Emails.php:299
+msgid "2024-09-24"
+msgstr ""
+
+#: app/controllers/admin/Emails.php:298
+msgid "User Meta Field: *"
+msgstr ""
+
+#: app/controllers/admin/Emails.php:300
+msgid "Admin Name"
+msgstr ""
+
+#: app/controllers/admin/Emails.php:302
+msgid "User Profile Link"
+msgstr ""
+
+#: app/controllers/admin/Emails.php:306
+msgid "Course Title"
+msgstr ""
+
+#: app/controllers/admin/Emails.php:323
+msgid "Your test email was successfully sent."
+msgstr ""
+
+#: app/controllers/admin/Emails.php:336
+msgid "You do not have access to enable this email."
+msgstr ""
+
+#: app/controllers/admin/Emails.php:365
+msgid "Cannot update email"
+msgstr ""
+
+#: app/controllers/admin/Emails.php:369
+msgid "Email updated"
+msgstr ""
+
+#: app/controllers/admin/Lessons.php:36
+#: app/helpers/Courses.php:35
+#: app/helpers/Courses.php:90
+#: public/build/main.js:1
+#: public/src/views/Lessons.jsx:83
+#: public/src/views/Settings.jsx:258
+msgid "Lessons"
+msgstr ""
+
+#: app/controllers/admin/Lessons.php:37
+msgid "Lesson"
+msgstr ""
+
+#: app/controllers/admin/Lessons.php:39
+msgid "Add New Lesson"
+msgstr ""
+
+#: app/controllers/admin/Lessons.php:40
+#: public/build/main.js:1
+#: public/src/components/Lesson.jsx:201
+msgid "Edit Lesson"
+msgstr ""
+
+#: app/controllers/admin/Lessons.php:41
+#: app/helpers/Courses.php:150
+msgid "New Lesson"
+msgstr ""
+
+#: app/controllers/admin/Lessons.php:42
+#: public/build/main.js:1
+#: public/src/components/Lesson.jsx:193
+msgid "View Lesson"
+msgstr ""
+
+#: app/controllers/admin/Lessons.php:43
+#: public/build/main.js:1
+#: public/src/views/Lessons.jsx:91
+msgid "Search Lessons"
+msgstr ""
+
+#: app/controllers/admin/Lessons.php:44
+msgid "No Lessons found"
+msgstr ""
+
+#: app/controllers/admin/Lessons.php:45
+msgid "No Lessons found in Trash"
+msgstr ""
+
+#: app/controllers/admin/Lessons.php:46
+msgid "Parent Lesson:"
+msgstr ""
+
+#: app/controllers/admin/Lessons.php:105
+#: public/build/main.js:1
+#: public/src/lib/helpers.js:80
+msgid "Duplicate"
+msgstr ""
+
+#: app/controllers/admin/Lessons.php:156
+msgid "Back to Lessons"
+msgstr ""
+
+#. Translators: %s: course title.
+#: app/controllers/admin/Lessons.php:160
+msgid "Back to %s"
+msgstr ""
+
+#: app/controllers/admin/Options.php:66
+msgid "MemberPress Courses - Settings"
+msgstr ""
+
+#: app/controllers/admin/Options.php:67
+#: app/views/admin/options/settings.php:6
+#: public/build/main.js:1
+#: public/src/views/Header.jsx:251
+msgid "Settings"
+msgstr ""
+
+#: app/controllers/admin/Options.php:96
+msgid "Options saved."
+msgstr ""
+
+#: app/controllers/App.php:122
+msgid "MemberPress Courses has been activated successfully!"
+msgstr ""
+
+#: app/controllers/App.php:132
+msgid "MemberPress Courses requires WordPress 5.0 and above to run smoothly. Please upgrade!"
+msgstr ""
+
+#: app/controllers/App.php:249
+msgid "MP Courses"
+msgstr ""
+
+#: app/controllers/App.php:340
+msgid "Allowed Files"
+msgstr ""
+
+#: app/controllers/App.php:767
+msgid "Course Section"
+msgstr ""
+
+#: app/controllers/App.php:892
+msgid "Pingback:"
+msgstr ""
+
+#: app/controllers/App.php:892
+msgid "(Edit)"
+msgstr ""
+
+#. Translators: 1: date, 2: time.
+#: app/controllers/App.php:913
+msgid "%1$s at %2$s"
+msgstr ""
+
+#: app/controllers/App.php:921
+#: app/helpers/Courses.php:167
+msgid "Edit"
+msgstr ""
+
+#: app/controllers/App.php:927
+msgid "Reply"
+msgstr ""
+
+#: app/controllers/App.php:939
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: app/controllers/App.php:982
+msgid "Course Completed"
+msgstr ""
+
+#: app/controllers/Classroom.php:103
+msgid "MemberPress Courses Thumbnail"
+msgstr ""
+
+#: app/controllers/Classroom.php:156
+msgid "Courses ReadyLaunch™"
+msgstr ""
+
+#: app/controllers/Classroom.php:180
+#: app/views/admin/options/settings/readylaunch_options.php:25
+#: app/views/admin/options/settings/readylaunch_options.php:29
+msgid "Brand Color"
+msgstr ""
+
+#: app/controllers/Classroom.php:188
+#: app/views/admin/options/settings/readylaunch_options.php:42
+#: app/views/admin/options/settings/readylaunch_options.php:46
+msgid "Accent Color"
+msgstr ""
+
+#: app/controllers/Classroom.php:196
+#: app/views/admin/options/settings/readylaunch_options.php:60
+#: app/views/admin/options/settings/readylaunch_options.php:64
+msgid "Progress Color"
+msgstr ""
+
+#: app/controllers/Classroom.php:204
+#: app/views/admin/options/settings/readylaunch_options.php:77
+#: app/views/admin/options/settings/readylaunch_options.php:81
+msgid "Menu Text Color"
+msgstr ""
+
+#: app/controllers/Classroom.php:220
+#: app/views/admin/options/settings/readylaunch_options.php:94
+#: app/views/admin/options/settings/readylaunch_options.php:98
+msgid "Logo"
+msgstr ""
+
+#: app/controllers/Classroom.php:250
+#: app/views/classroom/courses_header.php:122
+msgid "My Courses"
+msgstr ""
+
+#: app/controllers/Classroom.php:256
+msgid "All Courses"
+msgstr ""
+
+#: app/controllers/Classroom.php:272
+msgctxt "ui"
+msgid "ReadyLaunch™️ Courses Sidebar"
+msgstr ""
+
+#: app/controllers/Classroom.php:273
+msgid "Widgets in this area will be shown on MemberPress Courses classroom sidebar."
+msgstr ""
+
+#: app/controllers/Classroom.php:281
+msgctxt "ui"
+msgid "Readylaunch™️ Courses Overview Footer"
+msgstr ""
+
+#: app/controllers/Classroom.php:282
+msgid "Widgets in this area will be shown on MemberPress Courses overview page."
+msgstr ""
+
+#: app/controllers/Classroom.php:290
+msgctxt "ui"
+msgid "Readylaunch™️ Lesson/Quiz Header"
+msgstr ""
+
+#: app/controllers/Classroom.php:291
+msgid "Widgets in this area will be shown on MemberPress Courses lesson and quiz headers."
+msgstr ""
+
+#: app/controllers/Classroom.php:299
+msgctxt "ui"
+msgid "Readylaunch™️ Lesson/Quiz Footer"
+msgstr ""
+
+#: app/controllers/Classroom.php:300
+msgid "Widgets in this area will be shown on MemberPress Courses lesson and quiz footers."
+msgstr ""
+
+#: app/controllers/CourseProgress.php:36
+#: app/controllers/CourseProgress.php:119
+msgid "Course Progress"
+msgstr ""
+
+#: app/controllers/CourseProgress.php:45
+msgid "Your session has timedout. Please login."
+msgstr ""
+
+#: app/controllers/CourseProgress.php:50
+msgid "Oops! Unable to complete the request."
+msgstr ""
+
+#: app/controllers/CourseProgress.php:113
+msgid "Close Course Progress"
+msgstr ""
+
+#: app/controllers/Courses.php:276
+msgid "Enroll"
+msgstr ""
+
+#: app/controllers/Courses.php:361
+msgid "Download Certificate"
+msgstr ""
+
+#: app/controllers/Courses.php:692
+msgid "Shareable links are not enabled for this course"
+msgstr ""
+
+#: app/controllers/Courses.php:698
+msgid "Invalid certificate link"
+msgstr ""
+
+#: app/controllers/Courses.php:702
+#: app/controllers/Courses.php:712
+msgid "Course is not complete"
+msgstr ""
+
+#: app/controllers/Courses.php:707
+msgid "You must be logged in to view this certificate"
+msgstr ""
+
+#: app/controllers/CoursesApi.php:142
+msgid "Post not found"
+msgstr ""
+
+#: app/controllers/CoursesApi.php:166
+msgid "Could not create duplicate post"
+msgstr ""
+
+#: app/controllers/CoursesApi.php:232
+msgid "Please enter valid URL"
+msgstr ""
+
+#: app/controllers/Lessons.php:290
+msgid "Forbidden"
+msgstr ""
+
+#: app/controllers/Lessons.php:294
+msgid "Unauthorized"
+msgstr ""
+
+#: app/controllers/Lessons.php:313
+msgid "This lesson has already been completed"
+msgstr ""
+
+#: app/controllers/Lessons.php:318
+msgid "Progress was recorded for this User and Lesson"
+msgstr ""
+
+#: app/emails/AdminCourseCompletedEmail.php:24
+#: app/views/emails/admin_course_completed_email.php:3
+msgid "Admin Course Completed Notice"
+msgstr ""
+
+#: app/emails/AdminCourseCompletedEmail.php:25
+msgid "This email is sent to you when a user completes a course."
+msgstr ""
+
+#: app/emails/AdminCourseCompletedEmail.php:29
+msgid "{$course_name} - A User Has Completed a Course"
+msgstr ""
+
+#: app/emails/AdminCourseStartedEmail.php:24
+#: app/views/emails/admin_course_started_email.php:3
+msgid "Admin Course Started Notice"
+msgstr ""
+
+#: app/emails/AdminCourseStartedEmail.php:25
+msgid "This email is sent to you when a user starts a course."
+msgstr ""
+
+#: app/emails/AdminCourseStartedEmail.php:29
+msgid "{$user_full_name} Started Course: {$course_name}"
+msgstr ""
+
+#: app/emails/AdminLessonCompletedEmail.php:24
+#: app/views/emails/admin_lesson_completed_email.php:3
+msgid "Admin Lesson Completed Notice"
+msgstr ""
+
+#: app/emails/AdminLessonCompletedEmail.php:25
+msgid "This email is sent to you when a user completes a lesson."
+msgstr ""
+
+#: app/emails/AdminLessonCompletedEmail.php:29
+msgid "{$lesson_name} - A User Has Completed a Lesson"
+msgstr ""
+
+#: app/emails/UserCourseCompletedEmail.php:22
+msgid "Course Completion Notice"
+msgstr ""
+
+#: app/emails/UserCourseCompletedEmail.php:23
+msgid "This email is sent to the user when they successfully complete a course."
+msgstr ""
+
+#: app/emails/UserCourseCompletedEmail.php:27
+msgid "Course Completed: {$course_name}"
+msgstr ""
+
+#: app/helpers/Courses.php:27
+#: app/helpers/Courses.php:82
+msgid "Remove Section"
+msgstr ""
+
+#: app/helpers/Courses.php:68
+msgid "Choose Lesson"
+msgstr ""
+
+#: app/helpers/Courses.php:125
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:74
+#: public/src/views/Settings.jsx:76
+msgid "Lesson Title"
+msgstr ""
+
+#: app/helpers/Courses.php:127
+msgid "Remove Lesson"
+msgstr ""
+
+#: app/helpers/Courses.php:129
+msgid "A new Lesson with this title will be created when the Course is saved"
+msgstr ""
+
+#: app/helpers/Courses.php:140
+#: public/build/main.js:1
+#: public/src/components/Section.jsx:211
+#: public/src/components/Section.jsx:224
+msgid "Section Title"
+msgstr ""
+
+#: app/helpers/Courses.php:140
+msgid "Section Title cannot be blank and must be between 1-60 characters."
+msgstr ""
+
+#: app/helpers/Courses.php:141
+msgid "Section Description"
+msgstr ""
+
+#: app/helpers/Courses.php:149
+msgid "Add Lesson"
+msgstr ""
+
+#: app/helpers/Courses.php:166
+#: app/views/courses/course-resources.php:22
+#: app/views/courses/courses_classroom_section_lessons.php:75
+#: app/views/courses/courses_section_lesson_list.php:52
+msgid "View"
+msgstr ""
+
+#: app/helpers/Courses.php:168
+#: app/views/admin/options/settings/readylaunch_options.php:119
+#: public/build/main.js:1
+#: public/src/views/Certificates.jsx:157
+#: public/src/views/Certificates.jsx:192
+#: public/src/views/Certificates.jsx:226
+msgid "Remove"
+msgstr ""
+
+#: app/helpers/Courses.php:414
+#: app/views/courses/course-resources.php:8
+#: public/build/main.js:1
+#: public/src/views/Resources.jsx:167
+#: public/src/views/Resources.jsx:180
+msgid "Downloads"
+msgstr ""
+
+#: app/helpers/Courses.php:419
+#: app/views/courses/course-resources.php:37
+#: public/build/main.js:1
+#: public/src/views/Resources.jsx:247
+#: public/src/views/Resources.jsx:260
+msgid "Links"
+msgstr ""
+
+#: app/helpers/Courses.php:647
+msgid "Return home"
+msgstr ""
+
+#. Translators: %1$s is the course post object singular name; %2$s is the title of the course.
+#: app/helpers/Courses.php:660
+msgid "Return to %1$s: %2$s"
+msgstr ""
+
+#. Translators: %s is the course post object plural name.
+#: app/helpers/Courses.php:667
+msgid "Return to all %s"
+msgstr ""
+
+#: app/helpers/Courses.php:679
+msgid "User ID"
+msgstr ""
+
+#: app/helpers/Courses.php:680
+msgid "User login name"
+msgstr ""
+
+#: app/helpers/Courses.php:681
+msgid "Username"
+msgstr ""
+
+#: app/helpers/Courses.php:682
+msgid "User email address"
+msgstr ""
+
+#: app/helpers/Courses.php:683
+msgid "User first name"
+msgstr ""
+
+#: app/helpers/Courses.php:684
+msgid "User last name"
+msgstr ""
+
+#: app/helpers/Courses.php:685
+msgid "User full name"
+msgstr ""
+
+#: app/helpers/Courses.php:686
+msgid "User address"
+msgstr ""
+
+#: app/helpers/Courses.php:687
+msgid "User registration date"
+msgstr ""
+
+#: app/helpers/Courses.php:688
+msgid "Name of the blog"
+msgstr ""
+
+#: app/helpers/Courses.php:689
+msgid "URL of the login page"
+msgstr ""
+
+#: app/helpers/Courses.php:690
+msgid "URL to the user’s account"
+msgstr ""
+
+#: app/helpers/Courses.php:691
+msgid "Login URL"
+msgstr ""
+
+#: app/helpers/Courses.php:692
+msgid "URL to view the user’s profile"
+msgstr ""
+
+#: app/helpers/Courses.php:693
+msgid "Name of the site"
+msgstr ""
+
+#: app/helpers/Courses.php:694
+msgid "URL of the site"
+msgstr ""
+
+#: app/helpers/Courses.php:695
+msgid "URL to the course"
+msgstr ""
+
+#: app/helpers/Courses.php:696
+msgid "Course name (post title)"
+msgstr ""
+
+#: app/helpers/Courses.php:697
+msgid "Post ID of the course"
+msgstr ""
+
+#: app/helpers/Courses.php:698
+msgid "Start date of the course"
+msgstr ""
+
+#: app/helpers/Courses.php:699
+msgid "Course status (Not Started, In Progress, Completed, Passed, or Failed)"
+msgstr ""
+
+#: app/helpers/Courses.php:700
+msgid "URL to view the course resources page"
+msgstr ""
+
+#: app/helpers/Courses.php:701
+msgid "URL to view the course instructor page"
+msgstr ""
+
+#: app/helpers/Courses.php:702
+msgid "URL to view the course certificate page"
+msgstr ""
+
+#: app/helpers/Courses.php:703
+msgid "URL to view the course grades"
+msgstr ""
+
+#: app/helpers/Courses.php:704
+msgid "Admin only, should link to the gradebook filtered by this user for this course. If gradebook is not installed, should default to the WP User Profile for the student."
+msgstr ""
+
+#: app/helpers/Courses.php:705
+msgid "Whether the course certificate is enabled"
+msgstr ""
+
+#: app/helpers/Courses.php:721
+msgid "F j, Y, g:i a"
+msgstr ""
+
+#: app/helpers/Courses.php:728
+#: app/helpers/Lessons.php:284
+msgid "Not Started"
+msgstr ""
+
+#: app/helpers/Courses.php:733
+#: app/views/courses/courses_bookmark_link.php:15
+msgid "In Progress"
+msgstr ""
+
+#. Translators: %s number of days.
+#: app/helpers/Drip.php:191
+msgid "%s Day(s)"
+msgid_plural "%s Days"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Translators: %s number of weeks.
+#: app/helpers/Drip.php:193
+msgid "%s Week(s)"
+msgid_plural "%s Weeks"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Translators: %s number of months.
+#: app/helpers/Drip.php:195
+msgid "%s Month(s)"
+msgid_plural "%s Months"
+msgstr[0] ""
+msgstr[1] ""
+
+#: app/helpers/Lessons.php:264
+msgid "Should output the URL to the Lesson"
+msgstr ""
+
+#: app/helpers/Lessons.php:265
+msgid "Should output the Lesson Name (post_title)"
+msgstr ""
+
+#: app/helpers/Lessons.php:266
+msgid "Should output the Lesson ID (post_ID)"
+msgstr ""
+
+#: app/helpers/Lessons.php:267
+msgid "Not Started, In-Progress, Completed"
+msgstr ""
+
+#: app/jobs/EmailJob.php:16
+msgid "\"class\" cannot be blank"
+msgstr ""
+
+#: app/jobs/EmailJob.php:20
+msgid "\"to\" cannot be blank"
+msgstr ""
+
+#. Translators: 1: singular name, 2: link to the post, 3: singular name.
+#: app/lib/BaseCptCtrl.php:46
+msgid "%1$s updated. <a href=\"%2$s\">View %3$s</a>"
+msgstr ""
+
+#. Translators: 1: singular name.
+#: app/lib/BaseCptCtrl.php:53
+msgid "%1$s updated."
+msgstr ""
+
+#: app/lib/BaseCptCtrl.php:56
+msgid "Custom field updated."
+msgstr ""
+
+#: app/lib/BaseCptCtrl.php:57
+msgid "Custom field deleted."
+msgstr ""
+
+#. Translators: %s: singular name.
+#: app/lib/BaseCptCtrl.php:59
+msgid "%s updated."
+msgstr ""
+
+#. Translators: 1: singular name, 2: revision title.
+#: app/lib/BaseCptCtrl.php:61
+msgid "%1$s restored to revision from %2$s"
+msgstr ""
+
+#. Translators: 1: singular name, 2: link to the post, 3: singular name.
+#: app/lib/BaseCptCtrl.php:66
+msgid "%1$s published. <a href=\"%2$s\">View %3$s</a>"
+msgstr ""
+
+#. Translators: 1: singular name.
+#: app/lib/BaseCptCtrl.php:73
+msgid "%1$s published."
+msgstr ""
+
+#. Translators: %s: singular name.
+#: app/lib/BaseCptCtrl.php:77
+msgid "%s saved."
+msgstr ""
+
+#. Translators: 1: singular name, 2: preview link, 3: singular name.
+#: app/lib/BaseCptCtrl.php:82
+msgid "%1$s submitted. <a target=\"_blank\" href=\"%2$s\">Preview %3$s</a>"
+msgstr ""
+
+#. Translators: 1: singular name, 2: scheduled date, 3: link to the post, 4: singular name.
+#: app/lib/BaseCptCtrl.php:89
+msgid "%1$s scheduled for: <strong>%2$s</strong>. <a target=\"_blank\" href=\"%3$s\">Preview %4$s</a>"
+msgstr ""
+
+#. Translators: 1: singular name, 2: preview link, 3: singular name.
+#: app/lib/BaseCptCtrl.php:97
+msgid "%1$s draft updated. <a target=\"_blank\" href=\"%2$s\">Preview %3$s</a>"
+msgstr ""
+
+#. Translators: %s: singular name.
+#: app/lib/BaseCptCtrl.php:104
+msgid "%s submitted."
+msgstr ""
+
+#. Translators: 1: singular name, 2: scheduled date.
+#: app/lib/BaseCptCtrl.php:107
+msgid "%1$s scheduled for: <strong>%2$s</strong>."
+msgstr ""
+
+#. Translators: %s: singular name.
+#: app/lib/BaseCptCtrl.php:112
+msgid "%s draft updated."
+msgstr ""
+
+#. Translators: 1: number of items, 2: post type name.
+#: app/lib/BaseCptCtrl.php:135
+msgid "%1$d %2$s updated."
+msgstr ""
+
+#. Translators: 1: number of items, 2: post type name.
+#: app/lib/BaseCptCtrl.php:141
+msgid "%1$d %2$s not updated, somebody is editing it."
+msgstr ""
+
+#. Translators: 1: number of items, 2: post type name.
+#: app/lib/BaseCptCtrl.php:147
+msgid "%1$d %2$s permanently deleted."
+msgstr ""
+
+#. Translators: 1: number of items, 2: post type name.
+#: app/lib/BaseCptCtrl.php:153
+msgid "%1$s %2$s moved to the Trash."
+msgstr ""
+
+#. Translators: 1: number of items, 2: post type name.
+#: app/lib/BaseCptCtrl.php:159
+msgid "%1$s %2$s restored from the Trash."
+msgstr ""
+
+#: app/lib/BaseCptModel.php:232
+msgid "This was unable to be deleted."
+msgstr ""
+
+#: app/lib/BaseEmail.php:234
+msgid "No email recipient has been set."
+msgstr ""
+
+#: app/lib/BaseEmail.php:488
+msgid "Privacy Policy"
+msgstr ""
+
+#. Translators: %s: config name.
+#: app/lib/Config.php:23
+msgid "A config file for %s wasn\\'t found"
+msgstr ""
+
+#. Translators: %s: class name.
+#: app/lib/CtrlFactory.php:35
+msgid "Ctrl: %s wasn't found"
+msgstr ""
+
+#: app/lib/Drip.php:112
+msgid "Drip type must be valid."
+msgstr ""
+
+#: app/lib/Drip.php:116
+msgid "Drip amount must be numeric."
+msgstr ""
+
+#: app/lib/Drip.php:120
+msgid "Frequency and Frequency Type must be valid."
+msgstr ""
+
+#: app/lib/Drip.php:156
+msgid "Drip base date is invalid."
+msgstr ""
+
+#: app/lib/Drip.php:209
+msgid "Invalid drip frequency."
+msgstr ""
+
+#: app/lib/Drip/BaseDateFactory.php:25
+msgid "Invalid drip frequency type."
+msgstr ""
+
+#: app/lib/Drip/ItemInfoProviderFactory.php:23
+msgid "Invalid drip type."
+msgstr ""
+
+#. Translators: %s: email key.
+#: app/lib/EmailManager.php:43
+msgid "Email key %s is already registered"
+msgstr ""
+
+#: app/lib/EmailManager.php:96
+msgid "Email wasn't found"
+msgstr ""
+
+#. Translators: 1: class name, 2: expected type.
+#: app/lib/EmailManager.php:104
+msgid "Not a valid email object: %1$s is not an instance of %2$s"
+msgstr ""
+
+#: app/lib/EmailsTable.php:39
+#: public/build/main.js:1
+#: public/src/views/Certificates.jsx:234
+msgid "Title"
+msgstr ""
+
+#: app/lib/EmailsTable.php:40
+msgid "subject"
+msgstr ""
+
+#: app/lib/Utils.php:926
+msgid "Bad request"
+msgstr ""
+
+#: app/lib/Utils.php:930
+msgid "Insufficient permissions"
+msgstr ""
+
+#: app/lib/Utils.php:934
+msgid "Security check failed"
+msgstr ""
+
+#. Translators: %s: field name.
+#: app/lib/Validate.php:17
+#: app/lib/Validate.php:25
+#: app/lib/Validate.php:33
+msgid "%s must not be empty"
+msgstr ""
+
+#. Translators: %s: field name.
+#: app/lib/Validate.php:41
+msgid "%s must be true or false"
+msgstr ""
+
+#. Translators: %s: field name.
+#: app/lib/Validate.php:49
+msgid "%s must be an array"
+msgstr ""
+
+#. Translators: 1: field name, 2: valid values, 3: invalid value.
+#: app/lib/Validate.php:59
+msgid "%1$s must be %2$s NOT %3$s"
+msgstr ""
+
+#: app/lib/Validate.php:61
+#: public/build/main.js:1
+#: public/src/components/Section.jsx:336
+#: public/src/components/Section.jsx:356
+msgid "or"
+msgstr ""
+
+#. Translators: 1: field name, 2: invalid value.
+#: app/lib/Validate.php:72
+msgid "%1$s (%2$s) must be a valid url"
+msgstr ""
+
+#. Translators: 1: field name, 2: invalid value.
+#: app/lib/Validate.php:80
+msgid "%1$s (%2$s) must be a valid representation of currency"
+msgstr ""
+
+#. Translators: 1: field name, 2: invalid value.
+#: app/lib/Validate.php:88
+msgid "%1$s (%2$s) must be a valid number"
+msgstr ""
+
+#. Translators: 1: field name, 2: invalid value.
+#: app/lib/Validate.php:96
+msgid "%1$s (%2$s) must be a valid email"
+msgstr ""
+
+#. Translators: 1: field name, 2: invalid value.
+#: app/lib/Validate.php:104
+msgid "%1$s (%2$s) must be a valid phone number"
+msgstr ""
+
+#. Translators: 1: field name, 2: invalid value.
+#: app/lib/Validate.php:112
+msgid "%1$s (%2$s) must be a valid IP Address"
+msgstr ""
+
+#. Translators: 1: field name, 2: invalid value.
+#: app/lib/Validate.php:120
+msgid "%1$s (%2$s) must be a valid date"
+msgstr ""
+
+#. Translators: 1: field name, 2: invalid value.
+#: app/lib/Validate.php:129
+msgid "%1$s (%2$s) must be a valid timestamp"
+msgstr ""
+
+#. Translators: 1: field name, 2: invalid value, 3: regex pattern.
+#: app/lib/Validate.php:137
+msgid "%1$s (%2$s) must match the regex pattern: %3$s"
+msgstr ""
+
+#: app/models/Course.php:270
+msgid "Curriculum is released every {mpcs_drip_schedule}. As such, this {mpcs_item_type} will not be available to you until {mpcs_drip_date}."
+msgstr ""
+
+#: app/models/Lesson.php:141
+msgid "Copy"
+msgstr ""
+
+#: app/views/account/ca/courses_progress.php:9
+msgid "Course Progress for"
+msgstr ""
+
+#: app/views/account/ca/courses_progress.php:27
+msgid "No records found."
+msgstr ""
+
+#. Translators: %s: course title.
+#: app/views/account/courses_list.php:21
+msgid "Course Progress: %s"
+msgstr ""
+
+#: app/views/account/courses_list.php:34
+#: app/views/courses/courses_list.php:47
+#: app/views/readylaunch/account/courses_list.php:29
+msgid "&laquo; Previous"
+msgstr ""
+
+#: app/views/account/courses_list.php:37
+#: app/views/courses/courses_list.php:50
+#: app/views/readylaunch/account/courses_list.php:35
+msgid "Next &raquo;"
+msgstr ""
+
+#: app/views/admin/addons/assignments.php:18
+msgid "Enhance your teaching with MemberPress Courses’ new Assignments add-on"
+msgstr ""
+
+#: app/views/admin/addons/assignments.php:22
+msgid "The Assignments add-on within MemberPress Courses is designed to invigorate your teaching methods and provide your students with a richer, more interactive learning experience."
+msgstr ""
+
+#: app/views/admin/addons/assignments.php:34
+msgid "Essay Writing"
+msgstr ""
+
+#: app/views/admin/addons/assignments.php:35
+msgid "Document Uploads"
+msgstr ""
+
+#: app/views/admin/addons/assignments.php:36
+msgid "Video Submissions"
+msgstr ""
+
+#: app/views/admin/addons/assignments.php:37
+msgid "URL Submissions"
+msgstr ""
+
+#: app/views/admin/addons/assignments.php:38
+msgid "Diverse Assignment Types"
+msgstr ""
+
+#: app/views/admin/addons/assignments.php:39
+msgid "Interactive Learning"
+msgstr ""
+
+#: app/views/admin/addons/assignments.php:58
+msgid "Enable MemberPress Course Assignments"
+msgstr ""
+
+#: app/views/admin/addons/assignments.php:60
+msgid "Install and Activate MemberPress Course Assignments"
+msgstr ""
+
+#: app/views/admin/addons/assignments.php:65
+#: app/views/admin/addons/gradebook.php:65
+#: app/views/admin/addons/quizzes.php:65
+msgid "Activate Add-On"
+msgstr ""
+
+#: app/views/admin/addons/assignments.php:67
+#: app/views/admin/addons/gradebook.php:67
+msgid "Install & Activate Add-On"
+msgstr ""
+
+#: app/views/admin/addons/gradebook.php:18
+msgid "Stay organized with everything you need to manage your course grades all in one place"
+msgstr ""
+
+#: app/views/admin/addons/gradebook.php:22
+msgid "The Gradebook add-on within MemberPress Courses simplifies how you interact with and assess your students' progress."
+msgstr ""
+
+#: app/views/admin/addons/gradebook.php:34
+msgid "Centralized Grade Management"
+msgstr ""
+
+#: app/views/admin/addons/gradebook.php:35
+msgid "Real-Time Progress Tracking"
+msgstr ""
+
+#: app/views/admin/addons/gradebook.php:36
+msgid "Efficient Feedback System"
+msgstr ""
+
+#: app/views/admin/addons/gradebook.php:37
+msgid "Require Minimum Score to Pass Course"
+msgstr ""
+
+#: app/views/admin/addons/gradebook.php:38
+msgid "Instant access to grades for your students"
+msgstr ""
+
+#: app/views/admin/addons/gradebook.php:39
+msgid "Give Bonus Points on Assignments & Quizzes"
+msgstr ""
+
+#: app/views/admin/addons/gradebook.php:58
+msgid "Enable MemberPress Course Gradebook"
+msgstr ""
+
+#: app/views/admin/addons/gradebook.php:60
+msgid "Install and Activate MemberPress Course Gradebook"
+msgstr ""
+
+#: app/views/admin/addons/quizzes.php:18
+msgid "Create an engaging learning environment by adding Quizzes"
+msgstr ""
+
+#: app/views/admin/addons/quizzes.php:22
+msgid "The Quizzes add-on makes it simple to add quizzes to your MemberPress Courses, providing an effective way to measure student learning and keep your courses interactive."
+msgstr ""
+
+#: app/views/admin/addons/quizzes.php:34
+msgid "Encourage Active Participation"
+msgstr ""
+
+#: app/views/admin/addons/quizzes.php:35
+msgid "Enhance Material Retention"
+msgstr ""
+
+#: app/views/admin/addons/quizzes.php:36
+msgid "Boost Engagement"
+msgstr ""
+
+#: app/views/admin/addons/quizzes.php:37
+msgid "Increase Course Completion Rates"
+msgstr ""
+
+#: app/views/admin/addons/quizzes.php:38
+msgid "Flexible Completion Requirements"
+msgstr ""
+
+#: app/views/admin/addons/quizzes.php:39
+msgid "Require Passing Scores"
+msgstr ""
+
+#: app/views/admin/addons/quizzes.php:58
+msgid "Enable MemberPress Course Quizzes"
+msgstr ""
+
+#: app/views/admin/addons/quizzes.php:60
+msgid "Install and Activate MemberPress Course Quizzes"
+msgstr ""
+
+#: app/views/admin/addons/quizzes.php:67
+msgid "Install & Activate Quizzes Add-On"
+msgstr ""
+
+#: app/views/admin/courses/courses_page_options_meta_box.php:7
+msgid "Page Template"
+msgstr ""
+
+#: app/views/admin/courses/courses_page_options_meta_box.php:10
+msgid "Default Template"
+msgstr ""
+
+#: app/views/admin/courses/lessons_meta_box.php:7
+msgid "Warning: Your lessons and sections will only be saved after you publish or update the course."
+msgstr ""
+
+#: app/views/admin/courses/lessons_meta_box.php:10
+msgid "Tip: To get started enter your section title then add or create new lessons. You can easily add sections using the \"New Section\" button."
+msgstr ""
+
+#: app/views/admin/courses/lessons_meta_box.php:16
+msgid "New Section"
+msgstr ""
+
+#: app/views/admin/courses/options_meta_box.php:10
+#: app/views/admin/courses/options_meta_box.php:13
+msgid "Course Visibility"
+msgstr ""
+
+#: app/views/admin/courses/options_meta_box.php:14
+msgid "The visibility of the course as displayed on the courses page. Hidden courses will not be displayed, but their content and lessons will remain available to enrolled users."
+msgstr ""
+
+#: app/views/admin/courses/options_meta_box.php:24
+msgid "Show"
+msgstr ""
+
+#: app/views/admin/courses/options_meta_box.php:24
+msgid "Hide"
+msgstr ""
+
+#: app/views/admin/courses/options_meta_box.php:33
+msgid "Course Order"
+msgstr ""
+
+#: app/views/admin/emails/edit.php:12
+msgid "Send Test"
+msgstr ""
+
+#: app/views/admin/emails/edit.php:14
+#: app/views/admin/options/settings/readylaunch_options.php:139
+msgid "Loading..."
+msgstr ""
+
+#: app/views/admin/emails/edit.php:25
+msgid "Enabled"
+msgstr ""
+
+#: app/views/admin/emails/edit.php:35
+msgid "Use Template"
+msgstr ""
+
+#: app/views/admin/emails/edit.php:53
+msgid "Description"
+msgstr ""
+
+#: app/views/admin/emails/edit.php:74
+msgid "Save Changes"
+msgstr ""
+
+#: app/views/admin/emails/settings.php:9
+msgid "Send Mail From"
+msgstr ""
+
+#: app/views/admin/emails/settings.php:14
+msgid "From Name:"
+msgstr ""
+
+#: app/views/admin/emails/settings.php:22
+msgid "From Email:"
+msgstr ""
+
+#: app/views/admin/emails/settings.php:31
+msgid "Admin Emails"
+msgstr ""
+
+#: app/views/admin/emails/settings.php:37
+msgid "Admin Email Addresses:"
+msgstr ""
+
+#: app/views/admin/emails/settings.php:40
+msgid "Notification Email Addresses"
+msgstr ""
+
+#: app/views/admin/emails/settings.php:41
+msgid "This is a comma separated list of email addresses that will receive admin notifications. This defaults to your admin email set in \"Settings\" -> \"General\" -> \"E-mail Address\""
+msgstr ""
+
+#: app/views/admin/emails/settings.php:52
+msgid "Background Job"
+msgstr ""
+
+#: app/views/admin/emails/settings.php:57
+msgid "Asynchronous Emails"
+msgstr ""
+
+#: app/views/admin/emails/settings.php:60
+msgid "Send Emails Asynchronously in the Background"
+msgstr ""
+
+#: app/views/admin/emails/settings.php:61
+msgid "This option will allow you to send all MemberPress Courses emails asynchronously. This option can increase the speed & performance of the checkout process but may also result in a delay in when emails are received. Note: This option requires wp-cron to be enabled and working."
+msgstr ""
+
+#: app/views/admin/options/courses_general.php:17
+msgid "Show Protected Courses in Listing"
+msgstr ""
+
+#: app/views/admin/options/courses_general.php:20
+msgctxt "ui"
+msgid "Show Protected Courses in Listing"
+msgstr ""
+
+#: app/views/admin/options/courses_general.php:21
+msgctxt "ui"
+msgid "By default, protected courses are displayed in Course Listing page with a padlock icon appearing before the title. Use this field to show/hide protected courses in Course Listing"
+msgstr ""
+
+#: app/views/admin/options/courses_general.php:36
+msgid "Remove your instructor link"
+msgstr ""
+
+#: app/views/admin/options/courses_general.php:39
+msgctxt "ui"
+msgid "Remove instructor link in classroom mode"
+msgstr ""
+
+#: app/views/admin/options/courses_general.php:40
+msgctxt "ui"
+msgid "By default, a link to instructor of the course will be displayed in Course Listing page. Use this field to show/hide the link"
+msgstr ""
+
+#: app/views/admin/options/courses_general.php:55
+msgid "Show Comments Settings on Course and Lesson Pages"
+msgstr ""
+
+#: app/views/admin/options/courses_general.php:58
+msgctxt "ui"
+msgid "Show Comments Settings on Course and Lesson Pages"
+msgstr ""
+
+#: app/views/admin/options/courses_general.php:59
+msgctxt "ui"
+msgid "Select this option to display comment settings in the sidebar of main course and lesson pages. To display comments on specific course or lesson you will have to check Allow comments option in Discussion section of that course or lesson."
+msgstr ""
+
+#: app/views/admin/options/courses_general.php:74
+msgid "Courses Per Page"
+msgstr ""
+
+#: app/views/admin/options/courses_general.php:77
+msgctxt "ui"
+msgid "Courses Per Page"
+msgstr ""
+
+#: app/views/admin/options/courses_general.php:78
+msgctxt "ui"
+msgid "This setting will alter how many courses are shown in the Course Listing page and in the user's Account > Courses tab"
+msgstr ""
+
+#: app/views/admin/options/courses_general.php:89
+msgid "Courses Sort Order"
+msgstr ""
+
+#: app/views/admin/options/courses_general.php:92
+msgctxt "ui"
+msgid "Courses Sort Order"
+msgstr ""
+
+#: app/views/admin/options/courses_general.php:93
+msgctxt "ui"
+msgid "This setting will alter the way courses are sorted in the Course Listing page and in the user's Account > Courses tab"
+msgstr ""
+
+#: app/views/admin/options/courses_general.php:99
+msgid "Alphabetically"
+msgstr ""
+
+#: app/views/admin/options/courses_general.php:100
+msgid "Last Updated"
+msgstr ""
+
+#: app/views/admin/options/courses_general.php:101
+msgid "Publish Date"
+msgstr ""
+
+#: app/views/admin/options/courses_general.php:104
+msgid "Sort order direction"
+msgstr ""
+
+#: app/views/admin/options/courses_general.php:105
+msgid "ASC"
+msgstr ""
+
+#: app/views/admin/options/courses_general.php:106
+msgid "DESC"
+msgstr ""
+
+#: app/views/admin/options/pages_slugs.php:16
+msgid "Classroom Slug:"
+msgstr ""
+
+#: app/views/admin/options/pages_slugs.php:20
+msgid "Classroom Slug"
+msgstr ""
+
+#: app/views/admin/options/pages_slugs.php:21
+msgid "Use this field to change the permalink base of your courses to something other than /courses/"
+msgstr ""
+
+#: app/views/admin/options/pages_slugs.php:31
+msgid "Lesson Slug:"
+msgstr ""
+
+#: app/views/admin/options/pages_slugs.php:35
+msgid "Lesson Slug"
+msgstr ""
+
+#: app/views/admin/options/pages_slugs.php:36
+msgid "Use this field to change the permalink base of your lessons to something other than /lessons/"
+msgstr ""
+
+#: app/views/admin/options/settings.php:6
+msgid "User Manual"
+msgstr ""
+
+#: app/views/admin/options/settings.php:25
+msgid "General"
+msgstr ""
+
+#: app/views/admin/options/settings.php:26
+msgid "Page Slugs"
+msgstr ""
+
+#: app/views/admin/options/settings.php:47
+msgid "Update Options"
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch.php:17
+msgid "Customize"
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:16
+msgid "Courses Settings"
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:30
+msgid "Use this field to change Navbar background color"
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:47
+msgid "Use this field to change accent color"
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:65
+msgid "Use this field to change progress color."
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:82
+msgid "Use this field to change text color of menu items."
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:99
+msgid "Use this field to add custom logo to your classroom header."
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:135
+msgid "Upload Image"
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:144
+msgctxt "Uploader: Upload Image - or - Select Image"
+msgid "or"
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:147
+msgid "Select Image"
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:163
+#: app/views/admin/options/settings/readylaunch_options.php:167
+msgid "Lesson Button Location"
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:168
+msgid "Choose where to position the continue/back buttons when viewing a lesson."
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:175
+msgid "Top"
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:177
+msgid "Bottom"
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:179
+msgid "Both"
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:189
+msgid "Complete Link CSS"
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:193
+msgid "Complete Link CSS Classes"
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:194
+msgid "Use this field to add custom CSS classes to the \"Complete Lesson/Section/Course\" link in each of your Lessons."
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:207
+msgid "Previous Link CSS"
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:211
+msgid "Previous Lesson/Section Link CSS Classes"
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:212
+msgid "Use this field to add custom CSS classes to the \"Previous Lesson/Section\" link in each of your Lessons."
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:224
+msgid "Breadcrumb Link CSS"
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:228
+msgid "Breadcrumb Link CSS Classes"
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:229
+msgid "Use this field to add custom CSS classes to the breadcrumb links in each of your Lessons."
+msgstr ""
+
+#: app/views/admin/options/settings/readylaunch_options.php:243
+msgctxt "ui"
+msgid "Update"
+msgstr ""
+
+#: app/views/admin/rules/courses_input.php:22
+msgid "Begin Typing Title"
+msgstr ""
+
+#: app/views/admin/rules/courses_input.php:24
+msgid "Content cannot be blank"
+msgstr ""
+
+#: app/views/admin/rules/courses_input.php:39
+#: app/views/admin/rules/courses_input.php:75
+msgid "ID: "
+msgstr ""
+
+#: app/views/admin/shared/courses_admin_header.php:7
+msgid "Support"
+msgstr ""
+
+#: app/views/admin/users/courses_profile_fields.php:9
+msgid "Course Information"
+msgstr ""
+
+#: app/views/admin/users/courses_profile_fields.php:22
+msgid "Reset Progress"
+msgstr ""
+
+#: app/views/classroom/courses_archive_course.php:34
+msgid "Category"
+msgstr ""
+
+#: app/views/classroom/courses_archive_course.php:40
+#: app/views/classroom/courses_archive_course.php:59
+msgid "Search"
+msgstr ""
+
+#: app/views/classroom/courses_archive_course.php:42
+#: app/views/classroom/courses_archive_course.php:61
+msgid "All"
+msgstr ""
+
+#: app/views/classroom/courses_archive_course.php:52
+msgid "Author"
+msgstr ""
+
+#: app/views/classroom/courses_archive_course.php:82
+#: app/views/classroom/courses_archive_course.php:83
+#: app/views/classroom/courses_archive_course.php:84
+msgid "Find a course"
+msgstr ""
+
+#: app/views/classroom/courses_archive_course.php:157
+msgid "No Course found"
+msgstr ""
+
+#. Translators: 1: number of comments, 2: post title.
+#: app/views/classroom/courses_comments_template.php:26
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
+#: app/views/classroom/courses_comments_template.php:51
+msgid "Comments are closed"
+msgstr ""
+
+#. Translators: %s is the site's title option value.
+#: app/views/classroom/courses_header.php:18
+msgctxt "Site logo alternative text"
+msgid "%s logo"
+msgstr ""
+
+#: app/views/classroom/courses_header.php:79
+#: app/views/classroom/courses_header.php:103
+msgid "Toggle menu"
+msgstr ""
+
+#: app/views/classroom/courses_header.php:90
+msgid "Preview as"
+msgstr ""
+
+#: app/views/classroom/courses_header.php:94
+msgid "Logged in"
+msgstr ""
+
+#: app/views/classroom/courses_header.php:95
+msgid "Logged out"
+msgstr ""
+
+#. Translators: %s: user display name.
+#: app/views/classroom/courses_header.php:114
+msgid "Photo of %s."
+msgstr ""
+
+#: app/views/classroom/courses_header.php:121
+msgid "Account"
+msgstr ""
+
+#: app/views/classroom/courses_header.php:124
+msgid "WP Dashboard"
+msgstr ""
+
+#: app/views/classroom/courses_header.php:126
+msgid "Logout"
+msgstr ""
+
+#: app/views/classroom/courses_header.php:132
+#: app/views/lessons/courses_classroom_buttons.php:80
+msgid "Toggle sidebar"
+msgstr ""
+
+#: app/views/classroom/courses_sidebar.php:74
+#: app/views/lessons/courses_classroom_buttons.php:73
+#: app/views/lessons/courses_navigation.php:53
+msgid "Course Overview"
+msgstr ""
+
+#: app/views/classroom/courses_sidebar.php:113
+#: public/build/main.js:1
+#: public/src/views/Header.jsx:259
+msgid "Certificate"
+msgstr ""
+
+#: app/views/classroom/courses_sidebar.php:115
+msgid "Copied Shareable Certificate Link"
+msgstr ""
+
+#: app/views/classroom/courses_sidebar.php:129
+msgid "Your Instructor"
+msgstr ""
+
+#: app/views/courses/course-resources.php:50
+msgid "Visit"
+msgstr ""
+
+#: app/views/courses/courses_bookmark_link.php:13
+#: app/views/courses/courses_classroom_section_lessons.php:80
+#: app/views/courses/courses_section_lesson_list.php:56
+msgid "Start"
+msgstr ""
+
+#: app/views/courses/courses_certificate.php:182
+msgid "Certificate of Completion"
+msgstr ""
+
+#: app/views/courses/courses_certificate.php:199
+msgid "COMPLETED"
+msgstr ""
+
+#: app/views/courses/courses_certificate.php:202
+msgid "EXPIRES"
+msgstr ""
+
+#: app/views/courses/courses_certificate.php:212
+msgid "Signature"
+msgstr ""
+
+#: app/views/courses/courses_classroom_bookmark.php:5
+msgid "Course Curriculum"
+msgstr ""
+
+#: app/views/courses/courses_classroom_bookmark.php:10
+msgid "Start Next Lesson"
+msgstr ""
+
+#: app/views/courses/courses_classroom_section_lessons.php:91
+msgid "Lesson unavailable. You must complete all previous lessons and quizzes before you start this lesson."
+msgstr ""
+
+#. Translators: %d: progress percentage.
+#: app/views/courses/courses_classroom_sidebar_progress.php:20
+#: app/views/courses/courses_progress.php:10
+#: app/views/courses/courses_progress.php:19
+msgid "Course Progress: %d%%"
+msgstr ""
+
+#: app/views/courses/courses_classroom_sidebar_progress.php:27
+msgid "COMPLETE"
+msgstr ""
+
+#: app/views/courses/courses_instructor.php:38
+msgid "Course Instructor"
+msgstr ""
+
+#: app/views/emails/admin_course_completed_email.php:6
+#: app/views/emails/admin_course_started_email.php:6
+#: app/views/emails/admin_lesson_completed_email.php:6
+msgid "Hello,"
+msgstr ""
+
+#: app/views/emails/admin_course_completed_email.php:9
+#: app/views/emails/admin_lesson_completed_email.php:9
+msgid "For details on their progress, visit the course records at:"
+msgstr ""
+
+#: app/views/emails/user_course_completed_email.php:3
+msgid "Course Completed Notice"
+msgstr ""
+
+#: app/views/emails/user_course_completed_email.php:8
+msgid "Access helpful resources here:"
+msgstr ""
+
+#: app/views/lessons/courses_classroom_buttons.php:17
+#: app/views/lessons/courses_navigation.php:14
+msgid "Previous Lesson"
+msgstr ""
+
+#: app/views/lessons/courses_classroom_buttons.php:18
+#: app/views/lessons/courses_classroom_buttons.php:24
+msgid "Previous"
+msgstr ""
+
+#: app/views/lessons/courses_classroom_buttons.php:25
+msgid "Previous Section"
+msgstr ""
+
+#: app/views/lessons/courses_classroom_buttons.php:39
+#: app/views/lessons/courses_classroom_buttons.php:56
+#: public/build/main.js:1
+#: public/src/components/Pagination.jsx:40
+msgid "Next"
+msgstr ""
+
+#: app/views/lessons/courses_classroom_buttons.php:40
+#: app/views/lessons/courses_navigation.php:25
+msgid "Next Lesson"
+msgstr ""
+
+#: app/views/lessons/courses_classroom_buttons.php:42
+#: app/views/lessons/courses_classroom_buttons.php:59
+msgid "Complete and Continue"
+msgstr ""
+
+#: app/views/lessons/courses_classroom_buttons.php:43
+#: app/views/lessons/courses_classroom_buttons.php:60
+msgid "Complete"
+msgstr ""
+
+#: app/views/lessons/courses_classroom_buttons.php:57
+#: app/views/lessons/courses_navigation.php:39
+msgid "Next Section"
+msgstr ""
+
+#: app/views/lessons/courses_classroom_buttons.php:75
+#: app/views/lessons/courses_navigation.php:27
+#: app/views/lessons/courses_navigation.php:41
+#: app/views/lessons/courses_navigation.php:55
+msgid "Complete Lesson"
+msgstr ""
+
+#: app/views/lessons/lesson_locked.php:6
+msgid "Lesson Unavailable"
+msgstr ""
+
+#: app/views/lessons/lesson_locked.php:9
+msgid "You must complete all previous lessons and quizzes before you start this lesson."
+msgstr ""
+
+#: app/views/lessons/lesson_locked.php:13
+msgid "Back to Course"
+msgstr ""
+
+#: app/views/readylaunch/account/courses_list.php:7
+msgctxt "ui"
+msgid "My Courses"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/components/Editable.jsx:56
+msgid "Editable content"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/components/Assignment.jsx:163
+#: public/src/components/Assignment.jsx:180
+msgid "Assignment title"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/components/Assignment.jsx:241
+#: public/src/components/Lesson.jsx:228
+#: public/src/components/Quiz.jsx:240
+msgid "Publish"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/components/Pagination.jsx:33
+msgid "Prev"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Assignments.jsx:93
+msgid "Search Assignments"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/components/Lesson.jsx:163
+#: public/src/components/Lesson.jsx:180
+msgid "Lesson title"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/components/Lesson.jsx:212
+msgid "Delete Lesson"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/components/Quiz.jsx:165
+#: public/src/components/Quiz.jsx:182
+msgid "Quiz title"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/components/Quiz.jsx:195
+msgid "View Quiz"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/components/Quiz.jsx:203
+msgid "Edit Quiz"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/components/Quiz.jsx:214
+msgid "Delete Quiz"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/components/Quiz.jsx:225
+msgid "View Attempts"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/components/Section.jsx:309
+#: public/src/components/Section.jsx:365
+msgid "Write quiz name"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/components/Section.jsx:309
+#: public/src/components/Section.jsx:345
+msgid "Write assignment name"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/components/Section.jsx:309
+#: public/src/components/Section.jsx:327
+msgid "Write lesson name"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/components/Section.jsx:332
+msgid "Add Lesson..."
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/components/Section.jsx:350
+msgid "Add Assignment..."
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/components/Section.jsx:370
+msgid "Add Quiz..."
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/lib/helpers.js:74
+msgid "This lesson is associated with the"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/lib/helpers.js:76
+msgid "This quiz is associated with the"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/lib/helpers.js:82
+msgid " course"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/lib/helpers.js:83
+msgid "Do you want to duplicate it and add it to"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/lib/helpers.js:84
+msgid "the content course"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/js/course-editor.js:137
+#: public/src/views/Curriculum.jsx:104
+msgid "Cancel"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Curriculum.jsx:108
+msgid "Okay"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Curriculum.jsx:360
+msgid "Section Name"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Curriculum.jsx:377
+msgid "Add section"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Quizzes.jsx:94
+msgid "Search Quizzes"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Header.jsx:219
+msgid "Course Page"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Header.jsx:230
+msgid "Curriculum"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:47
+#: public/src/views/Settings.jsx:49
+msgid "Include in Course Listing"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:50
+msgid "When enabled, this course will be shown on your main courses page. Turn this setting off to hide this course from being found in the main course listing page."
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:77
+msgid "When enabled, the title of the lesson will appear above the content when a student is viewing a Lesson. This only applies when ReadyLaunch™ templates are in use."
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:101
+#: public/src/views/Settings.jsx:103
+msgid "Sales Page"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:104
+msgid "If the Sales page URL is set for the course then the course URL will simply redirect to the Sales page."
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:120
+#: public/src/views/Settings.jsx:122
+msgid "Require Previous Lesson/Quiz"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:120
+#: public/src/views/Settings.jsx:122
+msgid "Require Previous Lesson"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:124
+msgid "Enable this option to require the previous lesson/quiz to be complete before the next lesson/quiz can be started. Note: The first lesson/quiz of a section will require the last lesson/quiz of the previous section to be completed."
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:124
+msgid "Enable this option to require the previous lesson to be complete before the next lesson can be started. Note: The first lesson of a section will require the last lesson of the previous section to be completed."
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:152
+#: public/src/views/Settings.jsx:154
+msgid "Show Accordion on Course Page"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:155
+msgid "Select this option if you have a lot of lessons and want to display them on course page in accordion."
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:179
+#: public/src/views/Settings.jsx:181
+msgid "Show Accordion on Sidebar"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:182
+msgid "Select this option if you have a lot of lessons and want to show lessons in the sidebar of lesson pages in accordion."
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:206
+#: public/src/views/Settings.jsx:208
+msgid "Enable Dripping"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:209
+msgid "When enabled, Lessons and Quizzes can be dripped on a fixed schedule after a user starts the course. It will also enable 'Require Previous Lesson/Quiz' feature."
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:238
+msgid "Drip Type"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:243
+msgid "By Section"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:244
+msgid "By Item"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:254
+msgid "Items to Drip"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:286
+#: public/src/views/Settings.jsx:288
+msgid "Not Dripped Message"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:289
+msgid "<p>This message is shown when a user attempts to view a Lesson, Quiz or Assignment that is not yet available to them. You can use the following parameters in this message to show dynamic content such as dates or schedules. <strong>{mpcs_drip_date}</strong> - The date the item will be available to the current user.<br> <strong>{mpcs_drip_schedule}</strong> - The dripping schedule. Ex: 1 week(s) <br /> <strong>{mpcs_drip_timezone}</strong> The dripping timezone.<br> <strong>{mpcs_drip_time}</strong> - The dripping time<br> <strong>{mpcs_item_type}</strong> - The type of item being viewed. Could be Lesson or Quiz.</p>"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:306
+#: public/src/views/Settings.jsx:308
+msgid "Drip Frequency"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:309
+msgid "<p>This setting controls how often content is released to users. <br /><strong>Drip Amount:</strong> Specify the number of units. <br><strong>Frequency:</strong> Choose the frequency at which content should be dripped: daily, weekly, or monthly. <br><strong>Types:</strong> Select the basis for the frequency: course start date, fixed date, or completion of the previous item.</p>"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:333
+msgid "Daily"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:334
+msgid "Weekly"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:335
+msgid "Monthly"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:341
+msgid "from"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:349
+msgid "Course Start Date"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:350
+msgid "Fixed Date"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:353
+msgid "Previous Section Completed"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:354
+msgid "Previous Item Completed"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Settings.jsx:375
+msgid "Drip Time"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/components/ClassicEditor.jsx:23
+msgid "Visual"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/components/ClassicEditor.jsx:26
+msgid "Text"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/components/DownloadsModal.jsx:74
+msgid "Search downloads..."
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Resources.jsx:223
+msgid "Add Download"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Resources.jsx:226
+msgid " or "
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Resources.jsx:236
+msgid "Add Media"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Resources.jsx:302
+msgid "Add Link"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Resources.jsx:314
+#: public/src/views/Resources.jsx:326
+msgid "Custom"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Certificates.jsx:35
+msgid "Enable certificate on this course"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Certificates.jsx:53
+msgid "Force PDF download"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Certificates.jsx:70
+msgid "Paper Size"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Certificates.jsx:90
+msgid "Select style"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Certificates.jsx:133
+msgid "Upload a logo"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Certificates.jsx:146
+#: public/src/views/Certificates.jsx:180
+#: public/src/views/Certificates.jsx:214
+msgid "Open Media Library"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Certificates.jsx:166
+msgid "Bottom logo"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Certificates.jsx:200
+msgid "Instructor Signature"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Certificates.jsx:245
+msgid "Instructor Name"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Certificates.jsx:256
+msgid "Instructor Title"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Certificates.jsx:267
+msgid "Footer message"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Certificates.jsx:278
+msgid "Text color"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Certificates.jsx:299
+msgid "Completion Date"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Certificates.jsx:317
+msgid "Expiration Date"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Certificates.jsx:338
+msgid "Reset progress"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Certificates.jsx:341
+msgid "Reset student’s course progress when certificate expire"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Certificates.jsx:355
+msgid "Expires"
+msgstr ""
+
+#: public/build/main.js:1
+#: public/src/views/Certificates.jsx:402
+msgid "Enable Shareable Link"
+msgstr ""
+
+#: public/js/course-editor.js:128
+msgid "Leave Course Editor"
+msgstr ""
+
+#: public/js/course-editor.js:129
+msgid "Changes you made may not be saved"
+msgstr ""
+
+#: public/js/course-editor.js:141
+msgid "Discard & Exit"
+msgstr ""
+
+#: public/js/course-editor.js:149
+msgid "Save & Exit"
+msgstr ""

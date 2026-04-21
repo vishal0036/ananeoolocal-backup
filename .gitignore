@@ -1,0 +1,36 @@
+# WordPress
+wp-content/uploads/*
+wp-content/uploads/
+wp-content/backups/
+wp-content/cache/
+wp-content/upgrades/
+wp-content/wp-cache-config.php
+
+# Logs
+*.log
+error_log
+debug.log
+
+# Environment
+.env
+wp-config.php
+
+# Node
+node_modules/
+package-lock.json
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Plugins cache
+wp-content/plugins/*/cache/
+wp-content/plugins/*/logs/
+
+# Elementor
+wp-content/uploads/elementor/
+
+# Wordfence
+wordfence-old/

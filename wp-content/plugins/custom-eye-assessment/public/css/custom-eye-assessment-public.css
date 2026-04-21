@@ -1,0 +1,36 @@
+/**
+* All of the CSS for your public-facing functionality should be
+* included in this file.
+*/
+@media only screen and (max-width: 600px) {
+	#mpcs-main.col-9 {
+		width: 100% !important;
+	}
+}
+.custom-eye-assessment .size-btn {
+    cursor: pointer;
+}
+.custom-eye-assessment input[type=range][orient=vertical] {
+    writing-mode: bt-lr; /* IE */
+    -webkit-appearance: slider-vertical; /* Chromium */
+    width: 26px;
+    height: 175px;
+    padding: 0 5px;
+}
+.assessments .single-assessment .image {
+    background-repeat: no-repeat !important;
+    background-size: contain !important;
+    background-position: center !important;
+}
+.assessments .single-assessment canvas {
+    opacity: 0.5;
+}
+.assessments .single-assessment .input-container label {
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 1.3rem;
+}
+.assessments .single-assessment .input-container input {
+    max-width: 10rem;
+    margin: auto;
+}

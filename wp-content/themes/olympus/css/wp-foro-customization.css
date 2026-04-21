@@ -1,0 +1,93 @@
+/*------------- #VARIABLES --------------*/
+/*------------- #WP FORO CUSTOMIZATION --------------*/
+.olympus-theme #wpforo-wrap {
+  max-width: 1300px;
+  margin: 0 auto;
+  color: var(--body-font-color); }
+
+.olympus-theme #wpforo-wrap #wpforo-poweredby,
+.olympus-theme #wpforo-wrap #wpforo-stat-header,
+.olympus-theme #wpforo-wrap #wpforo-menu {
+  background-color: var(--secondary-accent-color); }
+
+.olympus-theme #wpforo-wrap .wpf-acp-content,
+.olympus-theme #wpforo-wrap .wpforo-rcn-body {
+  color: var(--body-font-color); }
+
+.olympus-theme #wpforo-wrap .wpf-acp-title,
+.olympus-theme #wpforo-wrap .wpfl-4 .wpf-threads-head .wpf-head-box {
+  color: var(--heading-font-color); }
+
+.olympus-theme #wpforo-wrap .wpforo-profile-wrap .wpf-profile-plugin-menu .wpf-pp-menu .wpf-pp-menu-item,
+.olympus-theme #wpforo-wrap .wpf-breadcrumb a,
+.olympus-theme #wpforo-wrap .wpf-sbtn .wpf-sbtn-title i,
+.olympus-theme #wpforo-wrap #wpforo-stat-body .wpf-last-info i,
+.olympus-theme #wpforo-wrap .wpfl-4 .wpf-load-threads .wpf-newest,
+.olympus-theme #wpforo-wrap .wpfl-4 .wpf-load-threads .wpf-hottest,
+.olympus-theme #wpforo-wrap .wpfl-4 .wpf-load-threads .wpf-solved,
+.olympus-theme #wpforo-wrap .wpfl-4 .wpf-load-threads .wpf-unsolved,
+.olympus-theme #wpforo-wrap #wpforo-stat-body .wpf-stat-item i {
+  color: var(--ol-icon-color); }
+
+.olympus-theme #wpforo-wrap input[type="submit"],
+.olympus-theme #wpforo-wrap input[type="reset"],
+.olympus-theme #wpforo-wrap input[type="button"],
+.olympus-theme #wpforo-dialog input[type="submit"],
+.olympus-theme #wpforo-dialog input[type="reset"],
+.olympus-theme #wpforo-dialog input[type="button"],
+.olympus-theme #wpforo-wrap .wpf-button,
+.olympus-theme #wpforo-wrap .wpf-acp-footer a.wpf-button-secondary {
+  color: #fff;
+  background-color: var(--secondary-accent-color);
+  border: none;
+  border-radius: 3px; }
+
+.olympus-theme #wpforo-wrap #wpforo-stat-body .wpf-stat-item .wpf-stat-value {
+  color: var(--heading-font-color); }
+
+.olympus-theme .wpfcl-5,
+.olympus-theme #wpforo-wrap .wpforo-rcn-head {
+  color: var(--primary-accent-color) !important; }
+
+.olympus-theme #wpforo-wrap .wpforo-rcn-dismiss span {
+  background-color: var(--primary-accent-color);
+  border-radius: 3px; }
+
+.olympus-theme #wpforo-wrap .wpf-search i,
+.olympus-theme #wpforo-wrap a {
+  color: var(--secondary-accent-color); }
+
+.olympus-theme .wpfcl-1 {
+  color: var(--heading-font-color) !important; }
+
+.olympus-theme #wpforo-wrap .wpforo-members-wrap .wpf-member-profile-buttons {
+  vertical-align: bottom; }
+
+.olympus-theme .wpfbg-7,
+.olympus-theme .wpfbg-9 {
+  background-color: var(--body-bg-color) !important; }
+
+.olympus-theme .wpfcl-2,
+.olympus-theme .wpfcl-0 {
+  color: var(--ol-icon-color) !important; }
+
+.olympus-theme .wpfbg-6 {
+  background-color: var(--secondary-accent-color) !important; }
+
+.olympus-theme #wpforo-wrap .wpfl-4 .wpf-content-foot .wpf-buttons .wpf-action:hover {
+  color: var(--secondary-accent-color); }
+
+.olympus-theme #wpforo-wrap .wpfl-4 .wpforo-post-head,
+.olympus-theme #wpforo-wrap .wpforo-recent-wrap .wpforo-recent-content .wpf-htr {
+  background-color: var(--secondary-accent-color); }
+
+.olympus-theme #wpforo-wrap .wpf-member-title.wpfut {
+  border: none;
+  border-radius: 3px; }
+
+.olympus-theme #wpforo-wrap .wpfl-4 .wpf-load-threads .wpf-newest:hover, .olympus-theme #wpforo-wrap .wpfl-4 .wpf-load-threads .wpf-newest.wpf-active {
+  border-color: var(--secondary-accent-color);
+  color: var(--secondary-accent-color); }
+
+.olympus-theme #wpforo-wrap #wpforo-stat-body .wpf-stat-item .wpf-stat-label {
+  color: var(--body-font-color); }

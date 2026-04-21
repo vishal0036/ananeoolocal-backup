@@ -1,0 +1,31 @@
+.mycred-badge-page,
+#mycred-all-badges {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.mycred-badge-page .mycred-badge-image {
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+#mycred-users-badges img,
+.badge-images img {
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+.mycred-badge-requirement-list {
+    padding: 0;
+}
+.mycred-badge-requirement-list li {
+    list-style-type: none;
+}
+.mycred-badge-requirement-list li:before {
+    content: '';
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 10px;
+    margin-top: -2px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--primary-accent-color);
+}

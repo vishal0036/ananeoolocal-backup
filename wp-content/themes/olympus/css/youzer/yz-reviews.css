@@ -1,0 +1,82 @@
+.youzify-rate-user > input {
+	display: none !important;
+}
+
+.youzify-star-rating i {
+	font-size: 14px;
+}
+
+.youzify-star-rating i.star-full {
+	color: #ffdc1b;
+}
+
+.youzify-star-rating i.star-half:after {
+	color: #ffdc1b;
+}
+
+.youzify-star-rating i.star-empty {
+	color: var(--ol-border-color);
+}
+
+.youzify-review-item .youzify-item-head {
+	padding: 15px 25px;
+}
+
+.youzify-review-item .youzify-item-content {
+	border-top: 1px solid var(--ol-border-color);
+}
+
+.youzify-review-item .youzify-head-meta .youzify-item-name a {
+	font-size: 14px;
+	color: var(--heading-font-color);
+	margin-top: 0;
+	font-weight: 700;
+}
+
+.youzify-review-item .youzify-head-meta .youzify-item-name a:hover {
+	color: var(--primary-accent-color);
+}
+
+.youzify-review-item .youzify-head-meta .youzify-item-date {
+	letter-spacing: 0;
+	color: var(--body-font-color);
+	margin-top: 0;
+	font-weight: 700;
+}
+
+.youzify-review-item .youzify-item-content .youzify-item-desc {
+	font-size: 14px;
+	color: var(--body-font-color);
+	padding: 15px 25px;
+}
+
+.circle strong {
+	font-weight: 500;
+	font-family: inherit;
+}
+
+.youzify-rating-count,
+.youzify-rating-title {
+	font-weight: 500;
+}
+
+.youzify-user-ratings-details .youzify-user-ratings-rate,
+.youzify-user-ratings-details .youzify-user-ratings-total {
+	color: var(--body-font-color);
+	font-weight: 300;
+}
+
+.youzify-user-ratings-details .youzify-separator {
+	color: var(--heading-font-color);
+}
+
+.youzify-rating-show-more {
+	color: var(--heading-font-color);
+	font-size: 14px;
+	font-weight: 500;
+}
+
+.youzify-rate-user .youzify-rate-user-desc {
+	font-weight: 500;
+	font-size: 18px;
+}

@@ -1,0 +1,569 @@
+#youzify .editfield input:not([type="radio"]):not([type="checkbox"]),
+#youzify .option-content input:not([type="radio"]):not(.uk-upload-button):not(.wp-color-picker):not(.wp-picker-clear),
+.settings-inner-content .options-section-title h2,
+.uk-option-item .option-desc,
+.uk-option-item label,
+.youzify .action-button,
+.youzify .option-content input:not([type="radio"]),
+.youzify .option-content select,
+.youzify .option-content textarea,
+.youzify-account-head h2,
+.youzify-account-head span,
+.youzify-account-header ul li a,
+.youzify-cphoto-options .youzify-upload-photo,
+.youzify-no-content,
+.youzify-settings-sidebar .youzify-account-menus h2,
+.youzify-settings-sidebar .youzify-account-menus ul li a,
+.youzify-item-button {
+	font-family: inherit;
+}
+
+#bp-data-export button,
+#youzify-data-export a,
+.youzify .account-infos .user-links a,
+.youzify .option-content .youzify-upload-photo,
+.youzify .option-content input:not([type="radio"]),
+.youzify .option-content textarea,
+.youzify fieldset input:not([type="radio"]),
+.youzify-form-msg .youzify_msg,
+.youzify-account-page .youzify-delete-item,
+.youzify-account-page .youzify-export-item .ukai-button-item a,
+.youzify-cphoto-options .youzify-wg-container,
+.youzify-no-content,
+.youzify-save-options,
+.youzify-scrolltotop,
+.youzify-upload-photo,
+.youzify-wg-services-options .youzify-wg-item,
+.youzify-item-button {
+	border-radius: .25rem;
+}
+.youzify-account-header,
+.youzify-head-buttons,
+.youzify-account-settings-menu,
+.youzify-settings-sidebar .youzify-account-menus,
+.settings-main-content .settings-inner-content{
+	background-color: var(--ol-card-bg-color);
+}
+
+.olympus-theme .youzify-account-settings-menu .youzify-account-menu,
+.olympus-theme .youzify-head-buttons,
+.youzify-settings-sidebar .youzify-account-menus ul,
+.settings-inner-content .options-section-title{
+	border-color: var(--ol-border-color);
+}
+.olympus-theme .youzify-account-settings-menu .youzify-account-menu:hover,
+.youzify-settings-sidebar .youzify-account-menus ul,
+.youzify .editfield .field-visibility-settings-notoggle,
+
+.youzify .editfield .field-visibility-settings-toggle{
+	background-color: var(--body-bg-color);
+}
+
+#youzify-export-data .youzify-section-content,
+.youzify-section-content > .uk-option-item {
+	padding: 45px 52px;
+	background-color: var(--ol-card-bg-color);
+	border-bottom: 1px solid var(--ol-border-color);
+}
+
+.option-infos {
+	width: 40%;
+}
+
+.option-content {
+	width: 60%;
+}
+
+#youzify .uk-option-item .option-infos label {
+	color: var(--heading-font-color);
+	font-size: 14px;
+	font-weight: 700;
+	margin-bottom: 0;
+}
+
+#youzify-export-data .youzify-section-content h2,
+.uk-option-item .option-content label {
+	color: var(--body-font-color);
+	font-size: 14px;
+	font-weight: 700;
+}
+
+#youzify-export-data .youzify-section-content p,
+.uk-option-item .option-desc {
+	color: var(--body-font-color);
+	font-size: 12px;
+}
+
+.uk-option-item .option-desc {
+	margin-top: 0;
+}
+
+.olympus-theme #youzify .option-content input:not([type=radio]):not(.uk-upload-button):not(.wp-color-picker):not(.wp-picker-clear) {
+	color: var(--heading-font-color);
+	border: 1px solid var(--ol-border-color);
+}
+
+.youzify .option-content textarea {
+	color: var(--body-font-color);
+	border: 1px solid var(--ol-border-color);
+}
+
+.youzify.youzify-account-page .nice-select .list {
+	max-height: 30vh;
+}
+
+.youzify.youzify-account-page .nice-select {
+	min-height: 40px;
+	width: auto;
+}
+
+.youzify.youzify-account-page .nice-select:after {
+	right: 14px;
+	margin-top: -3px;
+	width: 7px;
+	height: 7px;
+}
+
+.youzify-select-field select {
+	-webkit-tap-highlight-color: transparent;
+	width: auto;
+	color: #8a8a8a;
+	float: none;
+	font-family: inherit;
+	font-size: 14px;
+	height: 38px;
+	padding-left: 15px;
+	padding-right: 10px;
+	position: relative;
+	text-align: left !important;
+	transition: all 0.2s ease-in-out;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+	line-height: 0;
+	font-weight: 600;
+	text-transform: capitalize;
+	border-radius: 3px;
+}
+
+.youzify .youzify-settings-actions {
+	border-top: 1px solid var(--ol-border-color);
+}
+
+.youzify .action-button {
+	font-size: 14px;
+	font-weight: 700;
+}
+
+.youzify .youzify-wg-opts {
+	background-color: #fff;
+	padding: 35px 50px;
+}
+
+.youzify-save-options {
+	background-color: var(--secondary-accent-color);
+}
+
+#youzify-data-export a, #youzify-data-export a,
+#bp-data-export button, #bp-data-export button,
+.youzify-account-page .youzify-export-item .ukai-button-item a {
+	background: var(--secondary-accent-color);
+}
+
+#youzify-export-data .youzify-section-content ul {
+	border-left: 5px solid var(--ol-border-color);
+}
+
+#youzify-export-data .youzify-section-content ul li {
+	color: var(--body-font-color);
+	font-size: 13px;
+}
+
+.youzify-account-page .youzify-delete-item:hover {
+	background-color: var(--primary-accent-color);
+}
+
+.youzify-wg-skills-options .youzify-wg-item {
+	border-left: 8px solid var(--secondary-accent-color);
+}
+
+.youzify-wg-services-options .youzify-wg-item {
+	border-left: 8px solid var(--primary-accent-color);
+}
+
+.rtl .youzify-wg-services-options .youzify-wg-item {
+	border-right: 8px solid var(--primary-accent-color);
+}
+
+.youzify-wg-services-options .uk-option-item .option-infos label,
+.youzify-wg-skills-options .uk-option-item .option-infos label {
+	color: var(--body-font-color);
+}
+
+.youzify-cphoto-options .youzify-upload-photo {
+	font-size: 13px;
+	font-weight: 700;
+}
+
+.youzify-wg-slideshow-options .youzify-upload-photo {
+	background-color: #1ed760;
+}
+
+.youzify-wg-portfolio-options .youzify-upload-photo {
+	background-color: var(--primary-accent-color);
+}
+
+.youzify .option-content .youzify-upload-photo {
+	background: var(--primary-accent-color);
+	text-transform: capitalize;
+}
+
+.youzify-uploader-item .youzify-delete-photo:hover {
+	color: var(--primary-accent-color);
+}
+
+.youzify-delete-account-item #delete-account-button {
+	font-weight: 700;
+	background-color: #f8483e;
+}
+
+.youzify-uploader-change-item h2 {
+	color: var(--heading-font-color);
+	font-size: 14px;
+	font-weight: 700;
+}
+
+.youzify-uploader-change-item p a {
+	color: var(--body-font-color);
+	font-weight: 400;
+}
+
+.youzify-uploader-change-item p a:hover {
+	color: var(--primary-accent-color);
+}
+
+.youzify-uploader-change-item p {
+	color: var(--body-font-color);
+}
+
+.youzify-account-head h2 {
+	color: var(--heading-font-color);
+}
+
+.youzify-account-head span {
+	color: var(--body-font-color);
+}
+
+.youzify-button-item.youzify-logout-button a {
+	background-image: none;
+}
+
+.youzify-head-buttons .youzify-head-buttons-inner {
+	display: flex;
+}
+
+.youzify-button-item a {
+	background-image: none;
+	background-color: var(--secondary-accent-color) !important;
+}
+
+.youzify-account-settings-menu .youzify-arrow-bottom {
+	border-color: var(--body-font-color);
+	color: var(--body-font-color);
+}
+
+.youzify-account-settings-menu .youzify-menu-head .youzify-menu-title {
+	color: var(--heading-font-color);
+}
+
+.youzify-account-settings-menu .youzify-menu-head .youzify-menu-description {
+	color: var(--body-font-color);
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li {
+	line-height: 1.6;
+	display: flex;
+	align-items: center;
+	margin-bottom: 10px;
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li:last-child {
+	margin-bottom: 0;
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li i {
+	color: var(--ol-icon-color);
+}
+
+.youzify .editfield fieldset {
+	min-width: min-content;
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li a {
+	color: var(--body-font-color);
+	transition: all .3s ease;
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li a:hover {
+	color: var(--secondary-accent-color);
+	padding-left: 4px;
+}
+
+.youzify-settings-sidebar .youzify-account-menus .youzify-active-menu {
+	color: var(--secondary-accent-color);
+}
+
+.settings-inner-content .options-section-title h2 {
+	color: var(--heading-font-color);
+}
+
+.settings-inner-content .options-section-title h2 i {
+	color: var(--ol-icon-color);
+	background: var(--body-bg-color);
+	vertical-align: middle;
+}
+
+.youzify .editfield {
+	border-bottom: 1px solid var(--ol-border-color);
+}
+
+#youzify .editfield fieldset legend {
+	border: none;
+	margin-bottom: .5rem;
+	font-size: 1.5rem;
+	line-height: inherit;
+	white-space: normal;
+	width: auto;
+	padding: 0 15px;
+	font-weight: 400;
+	color: var(--body-font-color);
+}
+
+#youzify .editfield legend .bp-required-field-label,
+#youzify .editfield label .bp-required-field-label {
+	color: #fff;
+	background-color: var(--primary-accent-color);
+	vertical-align: middle;
+	text-transform: capitalize;
+}
+
+.youzify .editfield label[for*="adminsonly"] .field-visibility-text:before,
+.youzify-profile-settings {
+	background: var(--primary-accent-color);
+}
+
+.youzify .editfield label[for*="loggedin"] .field-visibility-text:before,
+.youzify-account-settings {
+	background: var(--secondary-accent-color);
+}
+
+.youzify-widgets-settings {
+	background: var(--third-accent-color);
+}
+
+.youzify .editfield label[for*="public"] .field-visibility-text:before,
+.youzify-view-profile {
+	background-image: none;
+}
+
+.youzify .editfield label[for*="friends"] .field-visibility-text:before {
+	background-color: #fa6d9d;
+}
+
+.youzify-logout {
+	background: #FF512F;
+}
+
+#youzify .editfield input:not([type=radio]):not([type=checkbox]):not([type=button]) {
+	width: 70%;
+	color: var(--heading-font-color);
+	border: 1px solid var(--ol-border-color);
+}
+
+.youzify .editfield select {
+	border-radius: 0;
+	padding: 5px 12px;
+	border: 1px solid var(--ol-border-color);
+	background-color: #fff;
+}
+
+.youzify .editfield .input-options label {
+	color: var(--body-font-color);
+	font-weight: 400;
+}
+
+.youzify .wp-editor-container {
+	border: 1px solid var(--ol-border-color);
+}
+
+.youzify .editfield .description {
+	color: var(--body-font-color);
+}
+
+.youzify .editfield .field-visibility-settings .radio label {
+	display: block;
+	margin-bottom: 20px;
+}
+
+.youzify .editfield .field-visibility-settings fieldset {
+	border: 1px solid var(--ol-border-color);
+}
+
+.youzify .editfield label .field-visibility-text:before {
+	vertical-align: middle;
+}
+
+.youzify .editfield label .field-visibility-text {
+	color: var(--body-font-color);
+	position: relative;
+	left: auto;
+}
+
+.youzify .editfield .field-visibility-settings-notoggle,
+.youzify .editfield .field-visibility-settings-toggle {
+	color: var(--body-font-color);
+	font-size: 14px;
+	border-left: 5px solid var(--secondary-accent-color);
+}
+
+.youzify .editfield .field-visibility-settings-notoggle .current-visibility-level,
+.youzify .editfield .field-visibility-settings-toggle .current-visibility-level {
+	border: 1px solid var(--ol-border-color);
+}
+
+.youzify .editfield .field-visibility-settings-notoggle .visibility-toggle-link,
+.youzify .editfield .field-visibility-settings-toggle .visibility-toggle-link {
+	background-color: var(--secondary-accent-color);
+}
+
+.youzify .editfield .clear-value,
+.youzify .editfield .field-visibility-settings-toggle .visibility-toggle-link,
+.youzify .editfield .field-visibility-settings-notoggle .visibility-toggle-link,
+.youzify .editfield .field-visibility-settings .field-visibility-settings-close {
+	background-color: var(--secondary-accent-color);
+	background-image: linear-gradient(to left, var(--secondary-accent-color) 0%, var(--secondary-accent-color) 100%);
+}
+
+.youzify .editfield .field-visibility-settings .field-visibility-settings-close {
+	display: -ms-inline-flexbox;
+	display: inline-flex;
+	-ms-flex-align: center;
+	align-items: center;
+	-ms-flex-pack: center;
+	justify-content: center;
+}
+
+.youzify-copyright p {
+	color: var(--body-font-color);
+}
+
+#youzify-skill-button {
+	background-color: var(--secondary-accent-color);
+}
+
+#youzify-portfolio-button {
+	background-color: var(--third-accent-color);
+}
+
+#youzify-slideshow-button {
+	background-color: #1ed760;
+}
+
+#youzify-service-button,
+#youzify-portfolio-button,
+#youzify-slideshow-button,
+#youzify-skill-button {
+	color: #fff;
+	font-weight: 700;
+}
+
+.youzify-no-content {
+	background: var(--body-bg-color);
+	border-left-color: var(--ol-icon-color);
+}
+
+.youzify .youzify-no-content {
+	color: var(--body-font-color);
+}
+
+.youzify .youzify-connect-btn.youzify-connect-btn-instagram a {
+	display: inline-block;
+}
+
+.youzify.youzify-account-page .nice-select .option {
+	white-space: nowrap;
+}
+
+/**
+ * Media Queries
+ */
+@media screen and (min-width: 769px) and (max-width: 1400px) {
+	/* Sidebar Menu */
+	.settings-sidebar .account-menus h2 {
+		padding-left: 25px;
+	}
+
+	.settings-sidebar .account-menus ul {
+		padding: 15px 25px 18px;
+	}
+
+	.youzify-page-main-content {
+		padding: 25px 25px 0 25px;
+	}
+
+	.youzify-account-page #message,
+	.settings-main-content .settings-inner-content {
+		margin-left: 25px;
+	}
+
+	.settings-sidebar .account-infos,
+	.settings-sidebar .account-menus,
+	.youzify .settings-main-content,
+	.youzify-account-header {
+		margin-bottom: 25px;
+	}
+}
+
+@media screen and (max-width: 1300px) {
+	.youzify-button-item a {
+		padding: 8px 4px;
+	}
+}
+
+@media screen and (max-width: 1024px) {
+	.youzify-account-header ul li a {
+		margin: 0;
+	}
+
+	.youzify-account-page #message,
+	.settings-main-content .settings-inner-content {
+		margin-left: 0;
+	}
+}
+
+@media screen and (max-width: 768px) {
+	.youzify.youzify-account-page .nice-select {
+		width: 100%;
+		margin-bottom: 15px;
+	}
+}
+
+@media screen and (max-width: 475px) {
+	.youzify .editfield fieldset {
+		padding: 15px 0;
+	}
+
+	.youzify .editfield .field-visibility-settings label {
+		padding: 0 0 0 35px;
+	}
+
+	#youzify-export-data .youzify-section-content, .youzify-section-content > .uk-option-item {
+		padding: 25px;
+	}
+
+	.option-content,
+	.option-infos {
+		width: 100%;
+	}
+}

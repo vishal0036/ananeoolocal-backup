@@ -1,0 +1,51 @@
+html[data-theme='dark'] {
+	--ol-main-bg-color: #121419;
+	--ol-secondary-bg-color: #20232b;
+	--ol-icon-color: #949cb5;
+	--body-font-color: #949cb5;
+	--secondary-color: #fff;
+	--body-bg-color: var(--ol-main-bg-color);
+	--ol-card-bg-color: var(--ol-secondary-bg-color);
+	--heading-font-color: #fff;
+	--ol-input-bg-color: #2f323d;
+	--ol-input-text-color: #ddd;
+	--ol-border-color: #353946;
+	--ol-link-color: #fff;
+	--ol-smoke-light: #2f323d;
+
+
+	/* Tribe Events Calendar */
+
+	--tec-color-background: var(--ol-secondary-bg-color);
+	--tec-color-background-subscribe-list-item-hover: var(--ol-main-bg-color);
+	--tec-color-text-events-title: var(--heading-font-color);
+	--tec-color-text-view-selector-list-item-hover:var(--body-font-color);
+	--tec-color-text-events-bar-input:var(--ol-input-text-color);
+	--tec-color-text-event-title: var(--heading-font-color);
+	--tec-color-text-secondary: var(--ol-icon-color);
+	--tec-color-accent-secondary-hover: var(--ol-input-text-color);
+	--tec-color-text-primary-light: var(--ol-input-text-color);
+	--tec-color-background-tooltip: var(--ol-card-bg-color);
+	--tec-color-background-events: var(--ol-card-bg-color);
+	--tec-color-background-events-bar: var(--ol-input-bg-color);
+	--tec-color-border-events-bar: var(--ol-border-color);
+	--tec-color-border-default: var(--ol-border-color);
+	--tec-color-border-secondary: var(--ol-border-color);
+	--tec-color-border-secondary-month-grid: var(--ol-border-color);
+	--tec-color-text-view-selector-list-item: var(--heading-font-color);
+	--tec-color-text-primary: var(--body-font-color);
+	--tec-color-day-marker-month: var(--heading-font-color);
+	--tec-color-day-marker-past-month: var(--heading-font-color);
+	--tec-color-icon-active: var(--ol-icon-color);
+	--tec-color-text-events-bar-submit-button: var(--white-color);
+}
+
+#stunning-header.crumina-stunning-header{
+	background-color: var(--ol-secondary-bg-color);
+}
+#stunning-header .crumina-heading-background {
+	filter: grayscale(1);
+}
+.wp-core-ui .button, .wp-core-ui .button-secondary{
+	background: var(--ol-secondary-bg-color) !important;
+}

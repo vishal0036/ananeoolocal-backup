@@ -1,0 +1,2594 @@
+.youzify [data-icon]:before, .youzify i.fas {
+	content: '';
+}
+
+.youzify-navbar-inline-icons .youzify-navbar-item a i {
+	margin: 0 10px 0 0;
+	vertical-align: middle;
+}
+
+.rtl .youzify-navbar-inline-icons .youzify-navbar-item a i {
+	margin: 0 0 0 10px;
+}
+
+.youzify-items-list-widget .youzify-list-item .youzify-item-action .youzify-close-button i {
+	background-color: #9BA0BE;
+	width: 36px;
+	height: 36px;
+	line-height: 36px;
+	color: #fff;
+}
+
+.youzify-tools-only-icons .youzify-tool-btn .youzify-tool-icon i.fa-times:before {
+	content: '\e917' !important;
+	font-family: 'olympus' !important;
+	font-size: 14px;
+}
+
+.youzify-tools-only-icons .youzify-tool-btn .youzify-tool-icon i.fa-star:before {
+	content: '\e96e' !important;
+	font-family: 'olympus' !important;
+	font-size: 13px;
+}
+
+.youzify-tools-only-icons .youzify-tool-btn .youzify-tool-icon i.fa-edit:before {
+	content: '\e920' !important;
+	font-family: 'olympus' !important;
+	font-size: 14px;
+}
+
+.youzify-tools-only-icons .youzify-tool-btn .youzify-tool-icon i.fa-check:before {
+	content: '\e913' !important;
+	font-family: 'olympus' !important;
+	font-size: 11px;
+}
+
+.block-button:before, .bp-site-wide-message strong:before, .follow-button a:before, .friendship-button a:before, .group-button a:before, .message-button a:before, .widget-content .widget-title:before, .widget_bp_core_login_widget .bp-login-widget-user-logout a:before, .widget_display_forums li a:before, .widget_display_topics li:before, .widget_display_views li .bbp-view-title:before, .youzify .activity-list li.load-newest a:before, .youzify-media-item-img.youzify-local-item:after, a.button:before{
+	font-weight: 400;
+}
+
+.youzify-tools-full-btns .youzify-tool-btn .youzify-tool-icon i.fa-share-alt:before {
+	content: '\e965' !important;
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-tools-full-btns .youzify-tool-btn .youzify-tool-icon i.fa-star:before {
+	content: '\e96e' !important;
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-tools-full-btns .youzify-tool-btn .youzify-tool-icon i.fa-times:before {
+	content: '\e917' !important;
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-tools-full-btns .youzify-tool-btn .youzify-tool-icon i.fa-check:before {
+	content: '\e913' !important;
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-notif-item .youzify-notif-icon.fa-reply:before {
+	content: '\e946';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-notif-item .youzify-notif-content .youzify-notif-time i.fa-clock:before {
+	content: '\e916';
+	font-family: 'olympus' !important;
+	font-size: 13px;
+	font-weight: 400;
+}
+
+.youzify-notif-icons-colorful .youzify-notif-update_reply .youzify-notif-icon i:before {
+	content: '\e946';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-notif-icons-colorful .youzify-notif-bbp_new_reply .youzify-notif-icon i:before,
+.youzify-notif-icons-colorful .youzify-notif-friendship_accepted .youzify-notif-icon i:before {
+	content: '\e946';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-notif-icons-colorful .youzify-notif-friendship_request .youzify-notif-icon i:before {
+	content: '\e928';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-notif-icons-colorful .youzify-notif-new_at_mention .youzify-notif-icon i:before {
+	content: '\e976';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.follow-button .follow:before {
+	content: '\e921';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+	animation: none !important;
+}
+
+.follow-button .unfollow:before {
+	content: '\e917';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+	animation: none !important;
+}
+
+.friendship-button .add:before {
+	content: '\e924';
+	font-size: 20px;
+	font-family: olympus !important;
+}
+
+.youzify .youzify-user-actions a.unmuted:before {
+	content: '\e917';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+	margin-right: 8px;
+}
+
+.youzify .youzify-user-actions a.muted:before {
+	content: '\e917';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+	margin-right: 8px;
+}
+
+.message-button .youzify-send-message:before {
+	content: '\e911';
+	font-size: 20px;
+	font-family: olympus !important;
+}
+
+.friendship-button .remove:before,
+.friendship-button .pending_friend:before {
+	content: '\e97d';
+	font-size: 20px;
+	font-family: olympus !important;
+}
+
+.friendship-button a.awaiting_response_friend:before {
+	content: '\e902' !important;
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+	animation: none;
+}
+
+.group-button a.join-group:before,
+#youzify-groups-list .action .group-button a.join-group:before {
+	content: '\e932' !important;
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+	animation: none !important;
+}
+
+.group-button a.leave-group:before,
+#youzify-groups-list .action .group-button a.leave-group:before {
+	content: '\e933' !important;
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+	animation: none;
+	animation: none !important;
+}
+
+.group-button a.request-membership:before,
+#youzify-groups-list .action .group-button a.request-membership:before {
+	content: '\e905' !important;
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+	animation: none !important;
+}
+
+.group-button a.membership-requested:before,
+#youzify-groups-list .action .group-button a.membership-requested:before {
+	content: '\e905' !important;
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+	animation: none;
+}
+
+.youzify-sidebar .widget_youzify_media .widget-title:before {
+	content: '\e978';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+	border-radius: 0 !important;
+}
+
+.youzify-sidebar .widget_youzify_notifications_widget .widget-title:before {
+	content: '\e982';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+	border-radius: 0 !important;
+}
+
+.youzify-sidebar .widget_display_topics li:before {
+	content: '\e920';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-sidebar .widget_display_forums .widget-title:before {
+	content: '\e911';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+	border-radius: 0 !important;
+}
+
+.youzify-sidebar .widget_youzify_friend_suggestions_widget .widget-title:before {
+	content: '\e928';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+	border-radius: 0 !important;
+}
+
+.youzify-sidebar .youzify-group-infos-widget .widget-title:before {
+	content: '\e92d';
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+	border-radius: 0 !important;
+}
+
+.youzify-sidebar .widget_youzify_group_suggestions_widget .widget-title:before {
+	content: '\e926';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+	border-radius: 0 !important;
+}
+
+.youzify-sidebar .widget_youzify_group_administrators_widget .widget-title:before {
+	content: '\e980';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+	border-radius: 0 !important;
+}
+
+.youzify-sidebar .widget_bp_core_whos_online_widget .widget-title:before {
+	content: '\e928';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-sidebar .widget-mycred-list .widget-title:before {
+	content: '\e97c';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+	border-radius: 0 !important;
+}
+
+.youzify-sidebar .widget_bp_core_recently_active_widget .widget-title:before {
+	content: '\e926';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+	border-radius: 0 !important;
+}
+
+.youzify-sidebar .widget_bp_core_members_widget .widget-title:before {
+	content: '\e928';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+	border-radius: 0 !important;
+}
+
+.youzify-sidebar .widget_youzify_community_hashtags .widget-title:before {
+	content: '\e907';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+	border-radius: 0 !important;
+}
+
+.youzify-sidebar .widget_bp_groups_widget .widget-title:before {
+	content: '\e926';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+	border-radius: 0 !important;
+}
+
+.youzify-wp-widget-box a:before {
+	content: '\e928';
+	font-family: 'olympus' !important;
+	font-size: 24px;
+	font-weight: 400;
+}
+
+.youzify-wp-widget-box a i.fa-rss:before {
+	content: '\e960';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-success-dialog .youzify-dialog-header i.fa-check:before {
+	content: '\e913';
+	font-family: 'olympus' !important;
+	font-size: 35px;
+	font-weight: 400;
+}
+
+.widget_bp_core_login_widget .bp-login-widget-user-logout a:before {
+	content: '\e938';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.widget_display_forums li a:before {
+	content: '\e911';
+	font-family: 'olympus' !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify-items-list-widget .youzify-list-item .youzify-item-meta .youzify-meta-item i.fa-globe-asia:before {
+	content: '\e959';
+	font-family: 'olympus' !important;
+	font-size: 15px;
+	font-weight: 400;
+}
+
+.youzify-items-list-widget .youzify-list-item .youzify-item-meta .youzify-meta-item i.fa-lock:before {
+	content: '\e957';
+	font-family: 'olympus' !important;
+	font-size: 15px;
+	font-weight: 400;
+}
+
+.youzify-items-list-widget .youzify-list-item .youzify-item-action .youzify-add-button i:before {
+	content: '\e905';
+	font-family: 'olympus' !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify-items-list-widget .youzify-list-item .youzify-item-action .youzify-close-button i:before {
+	content: '\e97b';
+	font-family: 'olympus' !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify-pin-tool .youzify-tool-icon i.fa-thumbtack:before {
+	content: '\e94f';
+	font-family: 'olympus' !important;
+	font-size: 15px;
+	font-weight: 400;
+}
+
+.youzify-bookmark-tool .youzify-tool-icon i.fa-bookmark:before {
+	content: '\e90e' !important;
+	font-family: 'olympus' !important;
+	font-size: 15px;
+	font-weight: 400;
+	animation: none !important;
+}
+
+.youzify-bookmark-tool .youzify-tool-icon i.fa-times:before {
+	content: '\e917' !important;
+	font-family: 'olympus' !important;
+	font-size: 15px;
+	font-weight: 400;
+	animation: none !important;
+}
+
+.youzify-item-tool.youzify-delete-tool .youzify-tool-icon i.fa-trash-alt:before {
+	content: '\e97b' !important;
+	font-family: 'olympus' !important;
+	font-size: 15px;
+	font-weight: 400;
+	animation: none !important;
+}
+
+.youzify-item-tool.youzify-edit-tool .youzify-tool-icon i.fa-edit:before {
+	content: '\e920';
+	font-family: 'olympus' !important;
+	font-size: 15px;
+	font-weight: 400;
+}
+
+.youzify-item-tool.youzify-delete-tool .youzify-tool-icon i.fa-trash:before {
+	content: '\e97b' !important;
+	font-family: 'olympus' !important;
+	font-size: 15px;
+	font-weight: 400;
+}
+
+#youzify-modal .youzify-modal-title > i.fa-edit:before {
+	content: '\e920';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+#youzify-modal .youzify-modal-actions button i.fa-trash-alt:before {
+	content: '\e97b' !important;
+	font-family: 'olympus' !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+#youzify-modal .youzify-big-close-icon .youzify-modal-close-icon:before {
+	content: '\e917';
+	font-family: 'olympus' !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify-head-buttons .youzify-head-buttons-inner i.fa-home:before {
+	content: '\e92c';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-head-buttons .youzify-head-buttons-inner i.fa-user:before {
+	content: '\e980';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-head-buttons .youzify-head-buttons-inner i.fa-share-alt:before {
+	content: '\e965';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-head-buttons .youzify-head-buttons-inner i.fa-user-circle:before {
+	content: '\e927';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-head-buttons .youzify-head-buttons-inner i.fa-camera-retro:before {
+	content: '\e94e';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-head-buttons .youzify-head-buttons-inner i.fa-power-off:before {
+	content: '\e938';
+	font-family: 'olympus' !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-account-settings-menu .youzify-menu-icon i.youzify-account-settings:before {
+	content: '\e964';
+	font-family: 'olympus' !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify-account-settings-menu .youzify-menu-icon i.youzify-account-profile-settings:before {
+	content: '\e980';
+	font-family: 'olympus' !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify-account-settings-menu .youzify-menu-icon i.youzify-account-widgets-settings:before {
+	content: '\e93a';
+	font-family: 'olympus' !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li i.fa-user:before {
+	content: '\e980';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li i.fa-tasks:before {
+	content: '\e968';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li i.fa-images:before {
+	content: '\e94e';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li i.fa-film:before {
+	content: '\e907';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li i.fa-wrench:before {
+	content: '\e962';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li i.fa-suitcase:before {
+	content: '\e958';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li i.fa-quote-right:before {
+	content: '\e95a';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li i.fa-link:before {
+	content: '\e935';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li i.fa-video:before {
+	content: '\e950';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li i.fa-pencil-alt:before {
+	content: '\e920';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li i.fa-instagram:before {
+	content: '\e92e';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li i.fa-info:before {
+	content: '\e92d';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li i.fa-envelope:before {
+	content: '\e911';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li i.fa-lock:before {
+	content: '\e957';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li i.fa-bell:before {
+	content: '\e976';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li i.fa-file-export:before {
+	content: '\e91e';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li i.fa-trash-alt:before {
+	content: '\e97b';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li i.fa-user-secret:before {
+	content: '\e980';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-settings-sidebar .youzify-account-menus ul li i.fa-flickr:before {
+	content: '\e95a';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.settings-inner-content .options-section-title h2 i.fa-video:before {
+	content: '\e950';
+	font-size: 22px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.settings-inner-content .options-section-title h2 i.fa-user:before {
+	content: '\e980';
+	font-size: 22px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.settings-inner-content .options-section-title h2 i.fa-tasks:before {
+	content: '\e970';
+	font-size: 22px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.settings-inner-content .options-section-title h2 i.fa-images:before {
+	content: '\e94e';
+	font-size: 22px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.settings-inner-content .options-section-title h2 i.fa-film:before {
+	content: '\e907';
+	font-size: 22px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.settings-inner-content .options-section-title h2 i.fa-suitcase:before {
+	content: '\e958';
+	font-size: 22px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.settings-inner-content .options-section-title h2 i.fa-quote-right:before {
+	content: '\e95a';
+	font-size: 22px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.settings-inner-content .options-section-title h2 i.fa-link:before {
+	content: '\e935';
+	font-size: 22px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.settings-inner-content .options-section-title h2 i.fa-pencil-alt:before {
+	content: '\e920';
+	font-size: 22px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.settings-inner-content .options-section-title h2 i.fa-info:before {
+	content: '\e92d';
+	font-size: 22px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.settings-inner-content .options-section-title h2 i.fa-envelope:before {
+	content: '\e911';
+	font-size: 22px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.settings-inner-content .options-section-title h2 i.fa-lock:before {
+	content: '\e957';
+	font-size: 22px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.settings-inner-content .options-section-title h2 i.fa-bell:before {
+	content: '\e976';
+	font-size: 22px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.settings-inner-content .options-section-title h2 i.fa-file-export:before {
+	content: '\e91e';
+	font-size: 22px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.settings-inner-content .options-section-title h2 i.fa-user-secret:before {
+	content: '\e980';
+	font-size: 22px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.settings-inner-content .options-section-title h2 i.fa-wrench:before {
+	content: '\e962';
+	font-size: 22px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.settings-inner-content .options-section-title h2 i.fa-share-alt:before {
+	content: '\e965';
+	font-size: 22px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.settings-inner-content .options-section-title h2 i.fa-user-circle:before {
+	content: '\e980';
+	font-size: 22px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.settings-inner-content .options-section-title h2 i.fa-camera-retro:before {
+	content: '\e94e';
+	font-size: 22px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.settings-inner-content .options-section-title h2 i.fa-instagram:before {
+	content: '\e92e';
+	font-size: 22px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.settings-inner-content .options-section-title h2 i.fa-flickr:before {
+	content: '\e95a';
+	font-size: 22px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify .editfield label[for*="public"] .field-visibility-text:before {
+	content: '\e959';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify .editfield label[for*="adminsonly"] .field-visibility-text:before {
+	content: '\e957';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify .editfield label[for*="loggedin"] .field-visibility-text:before {
+	content: '\e926';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify .editfield label[for*="friends"] .field-visibility-text:before {
+	content: '\e927';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify .editfield .field-visibility-settings-toggle .visibility-toggle-link i.fa-cogs:before {
+	content: '\e913';
+	font-size: 14px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify .editfield .field-visibility-settings .field-visibility-settings-close i.fa-times:before {
+	content: '\e917';
+	font-size: 12px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+#bbpress-forums div.bbp-breadcrumb .bbp-breadcrumb-current a:before {
+	content: '\e96e';
+	font-size: 10px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+body #bbpress-forums div.bbp-breadcrumb a.bbp-breadcrumb-home:before {
+	color: #9a9fbf;
+	color: var(--ol-icon-color);
+	content: '\e92c';
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-bbp-topic-head-meta .youzify-bbp-topic-head-meta-item i.fa-pencil-alt:before {
+	content: '\e920';
+	font-size: 13px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-bbp-topic-head-meta .youzify-bbp-topic-head-meta-item i.fa-comments:before {
+	content: '\e911';
+	font-size: 13px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+#bbpress-forums .youzify-bbp-box .youzify-bbp-box-title i:before {
+	content: '\e911';
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+	border-radius: 0 !important;
+}
+
+#bbpress-forums .youzify-bbp-box .youzify-bbp-box-title i.fa-pencil-alt:before {
+	content: '\e920';
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+	border-radius: 0 !important;
+}
+
+div.bbp-submit-wrapper button i:before {
+	content: '\e913';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.bbp-topics ul.sticky .youzify-forums-topic-icon i.fa-thumbtack:before {
+	content: '\e94f';
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+#bbpress-forums li.bbp-forum-topic-count i.fa-file-alt:before {
+	content: '\e979';
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+#bbpress-forums li.bbp-forum-reply-count i.fa-pencil-alt:before {
+	content: '\e920';
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+#bbpress-forums li.bbp-topic-voice-count i.fa-microphone-alt:before {
+	content: '\e93e';
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+#bbpress-forums li.bbp-topic-reply-count i.fa-comments:before {
+	content: '\e911';
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-forums-topic-item .youzify-forums-topic-icon i.fa-file-alt:before {
+	content: '\e979';
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-forums-forum-item .youzify-forums-forum-icon img {
+	width: 50px;
+}
+
+.youzify-forums-forum-item .youzify-forums-forum-icon i {
+	display: block;
+	margin-right: 0;
+}
+
+.youzify-forums-forum-item .youzify-forums-forum-icon i:before {
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-forums-forum-item .youzify-forums-forum-icon .olympus-default-icon:before {
+	content: '\e911';
+	font-family: olympus !important;
+}
+
+.bbp-reply-header .bbp-reply-post-date i.fa-calendar-alt:before {
+	content: '\e90f';
+	font-size: 16px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.bbp-header .bbp-reply-content #favorite-toggle a:before {
+	content: '\e92b';
+	font-size: 14px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.bbp-header .bbp-reply-content #favorite-toggle .is-favorite a::before {
+	content: '\e917';
+}
+
+.bbp-header .bbp-reply-content #subscription-toggle a:before {
+	content: '\e913';
+	font-size: 14px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.bbp-header .bbp-reply-content #subscription-toggle .is-subscribed a:before {
+	content: '\e917';
+}
+
+.bbp-header .bbp-reply-content #favorite-toggle .is-favorite a:before {
+	background-image: none;
+}
+
+#bbpress-forums div.bbp-breadcrumb .bbp-breadcrumb-current .is-subscribed a:before {
+	content: '\e942';
+}
+
+.youzify #avatar-crop-actions .avatar-crop-submit:before {
+	font-weight: 600;
+}
+
+.youzify #bp-browse-button {
+	background-color: #ff5e3a;
+	background-color: var(--primary-accent-color);
+	outline: none;
+	opacity: .85;
+}
+
+.youzify-directory-filter .item-list-tabs li#groups-all a:before {
+	content: "\e959" !important;
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+	background: none;
+	border-radius: 0 !important;
+	animation: none !important;
+}
+
+.youzify-directory-filter .item-list-tabs li#groups-personal a:before {
+	content: "\e926" !important;
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+	background: none;
+	border-radius: 0 !important;
+	animation: none !important;
+}
+
+.youzify-directory-filter .item-list-tabs li#group-create-nav a:before {
+	content: "\e920" !important;
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+	background: none;
+	border-radius: 0 !important;
+	animation: none !important;
+}
+
+.youzify-tabs-list-gradient #members-all a::before {
+	font-weight: 400;
+}
+
+.youzify-directory-filter .item-list-tabs li#members-all a:before {
+	content: "\e926" !important;
+	border-radius: 0 !important;
+	font-family: olympus !important;
+	background: none;
+	color: #9a9fbf;
+	color: var(--ol-icon-color);
+	font-size: 18px;
+	animation: none !important;
+}
+
+.youzify-directory-filter .item-list-tabs li#members-following a:before {
+	content: "\e96e";
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+	border-radius: 0 !important;
+}
+
+.youzify-directory-filter .item-list-tabs li#members-personal a:before {
+	content: "\e928" !important;
+	font-family: olympus !important;
+	font-size: 20px;
+	background: 0 0;
+	border-radius: 0 !important;
+	animation: none;
+}
+
+.youzify-directory-filter .item-list-tabs li a:before {
+	font-weight: 400;
+	color: #9a9fbf;
+	color: var(--ol-icon-color);
+}
+
+.youzify-directory-filter #directory-show-search a:before {
+	content: "\e939";
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+	border-radius: 0 !important;
+}
+
+.youzify-user-statistics .youzify-data-item span.dashicons-edit:before {
+	content: '\e979';
+	font-family: olympus !important;
+	font-weight: 400;
+}
+
+.youzify-user-statistics .youzify-data-item span.dashicons-format-status:before {
+	content: '\e91a';
+	font-family: olympus !important;
+	font-weight: 400;
+}
+
+.youzify-user-statistics .youzify-data-item span.dashicons-welcome-view-site:before {
+	content: '\e95c';
+	font-family: olympus !important;
+	font-weight: 400;
+}
+
+.youzify-user-statistics .youzify-data-item span.dashicons-groups:before {
+	content: '\e927';
+	font-family: olympus !important;
+	font-weight: 400;
+}
+
+.youzify-user-statistics .youzify-data-item span.dashicons-awards:before {
+	content: '\e952';
+	font-family: olympus !important;
+	font-weight: 400;
+}
+
+.youzify-user-statistics .youzify-data-item span.dashicons-rss:before {
+	content: '\e960';
+	font-family: olympus !important;
+	font-weight: 400;
+}
+
+.youzify-user-statistics .youzify-data-item span.dashicons-redo:before {
+	content: '\e921';
+	font-family: olympus !important;
+	font-weight: 400;
+}
+
+.youzify-user-actions .youzify-profile-settings i:before {
+	content: '\e978';
+	font-family: olympus !important;
+	font-size: 18px;
+	font-weight: 400;
+}
+
+.youzify-user-actions .yzmd-second-btn i:before {
+	content: '\e964';
+	font-family: olympus !important;
+	font-size: 18px;
+	font-weight: 400;
+}
+
+#youzify-groups-list .item .item-meta .group-status i:before {
+	content: '\e959';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-user-statistics .youzify-data-posts span:before {
+	content: '\e979';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-user-statistics .youzify-data-activity span:before {
+	content: '\e916';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-user-statistics .youzify-data-members span:before {
+	content: '\e980';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+#youzify-groups-list .action .youzify-manage-group i:before {
+	content: '\e962';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+#youzify-members-list .youzify-user-actions .follow-button a.loading.unfollow:before {
+	content: '\e942';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+#youzify-members-list .youzify-user-actions .follow-button a.loading.follow:before {
+	content: '\e921';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+#invite-list .list-title i.fa-paper-plane:before {
+	content: '\e924';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+	border-radius: 0 !important;
+}
+
+.youzify-group-navmenu a:before {
+	vertical-align: middle;
+}
+
+.youzify-group-navmenu a#home:before {
+	content: '\e92c';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+	border-radius: 0;
+}
+
+.youzify-group-navmenu a#nav-forum:before {
+	content: '\e911';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+	border-radius: 0;
+}
+
+.youzify-group-navmenu a#group-media:before {
+	content: '\e907';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+	border-radius: 0;
+}
+
+.youzify-group-navmenu a#members:before {
+	content: '\e926';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+	border-radius: 0;
+}
+
+.youzify-group-navmenu a#invite:before {
+	content: '\e931';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+	border-radius: 0;
+}
+
+.youzify-group-navmenu a#group-info:before {
+	content: '\e92d';
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+	border-radius: 0;
+}
+
+.youzify-group-navmenu a#admin:before {
+	content: '\e962';
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+	border-radius: 0;
+}
+
+.youzify-group-navmenu a#media:before {
+	content: '\f144';
+	background-image: none;
+}
+
+.youzify-group-navmenu a#media:before {
+	content: '\e941';
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+	border-radius: 0;
+}
+
+.youzify-group-infos-widget .youzify-group-widget-title i.fa-file-alt:before {
+	content: '\e981';
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+	border-radius: 0 !important;
+}
+
+.youzify-author .youzify-account-menu .dashicons-groups:before {
+	content: '\e927';
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-author .youzify-account-menu .dashicons-email-alt:before {
+	content: '\e911';
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-author .youzify-account-menu .fa-globe-asia:before {
+	content: '\e978';
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-usermeta li i.fa-globe-asia:before {
+	content: '\e959';
+	font-size: 14px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-usermeta li i.fa-clock:before {
+	content: '\e916';
+	font-size: 14px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-tab-title-box .youzify-tab-title-icon i.fa-trophy:before {
+	content: '\e97c';
+	font-size: 25px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-widget .youzify-widget-head .youzify-widget-title i.fa-info:before {
+	content: '\e92d';
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-widget .youzify-widget-head .youzify-widget-title i.fa-envelope:before {
+	content: '\e931';
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-widget .youzify-widget-head .youzify-widget-title i.fa-globe:before {
+	content: '\e959';
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-widget .youzify-widget-head i.fa-edit:before {
+	content: '\e920';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-project .youzify-widget-title i.fa-suitcase:before {
+	content: '\e958';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-skills .youzify-widget-title i.fa-tasks:before {
+	content: '\e968';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-portfolio .youzify-widget-title i.fa-images:before {
+	content: '\e918';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-services .youzify-widget-title i.fa-wrench:before {
+	content: '\e962';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-link .youzify-widget-title i.fa-link:before {
+	content: '\e935';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-reviews .youzify-widget-title i.fa-star:before {
+	content: '\e96e';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-quote .youzify-widget-title i.fa-quote-right:before {
+	content: '\e95a';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-post .youzify-widget-title i.fa-pencil-alt:before {
+	content: '\e920';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-video .youzify-widget-title i.fa-video:before {
+	content: '\e950';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-post-content .youzify-post-meta ul li i.fa-calendar-alt:before {
+	content: '\e90f';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify-post-content .youzify-post-meta ul li i.fa-tags:before {
+	content: '\e978';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify-post-content .youzify-post-meta ul li i.fa-comments:before {
+	content: '\e911';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify-box-head .youzify-box-icon i.fa-envelope:before {
+	content: '\e946';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify-box-head .youzify-box-icon i.fa-home:before {
+	content: '\e970';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-box-head .youzify-box-icon i.fa-link:before {
+	content: '\e935';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-box-head .youzify-box-icon i.fa-phone-volume:before {
+	content: '\e935';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-recent-posts .youzify-no-thumbnail .thumbnail-icon i.fa-file-alt:before {
+	content: '\e979';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-tab-post .youzify-post-meta ul li i.fa-calendar-alt:before {
+	content: '\e90f';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify-tab-post .youzify-post-meta ul li i.fa-tags:before {
+	content: '\e978';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify-tab-post .youzify-post-meta ul li i.fa-comments:before {
+	content: '\e911';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify-tab-comment .view-comment-button i.fa-comment-dots:before {
+	content: '\e911';
+	font-family: olympus !important;
+	font-size: 13px;
+	font-weight: 400;
+}
+
+#youzify-profile-navmenu .youzify-settings-menu a i.fa-user:before {
+	content: '\e980';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+#youzify-profile-navmenu .youzify-settings-menu a i.fa-cogs:before {
+	content: '\e962';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+#youzify-profile-navmenu .youzify-settings-menu a i.fa-sliders-h:before {
+	content: '\e93a';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+#youzify-profile-navmenu .youzify-settings-menu a i.fa-camera-retro:before {
+	content: '\e910';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+#youzify-profile-navmenu .youzify-settings-menu a i.fa-lock:before {
+	content: '\e965';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+#youzify-profile-navmenu .youzify-settings-menu a i.fa-power-off:before {
+	content: '\e938';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-profile-login i.fa-user-circle:before {
+	content: '\e980';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-profile-login:before {
+	content: '\e936';
+	font-family: olympus !important;
+	font-size: 24px;
+	font-weight: 400;
+}
+
+.my-friends .youzify #friend-list .action a.reject:before {
+	content: '\e97d';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.my-groups .youzify #youzify-groups-list .action a.accept:before {
+	content: '\e905';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.my-groups .youzify #youzify-groups-list .action a.reject:before {
+	content: '\e97d';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify #friend-list .action a.remove:before {
+	content: '\e97b';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify #friend-list .action a.accept:before {
+	content: '\e905';
+	font-family: olympus !important;
+	font-size: 24px;
+	font-weight: 400;
+}
+
+.youzify div.item-list-tabs li a i.fa-search:before {
+	content: '\e939';
+	font-family: olympus !important;
+	font-weight: 400;
+}
+
+.youzify div.item-list-tabs li a#edit-details:before {
+	content: '\e920';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify div.item-list-tabs li a#group-settings:before {
+	content: '\e964';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify div.item-list-tabs li a#group-avatar:before {
+	content: '\e980';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify div.item-list-tabs li a#manage-members:before {
+	content: '\e926';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify div.item-list-tabs li a#media-setting:before {
+	content: '\e941';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify div.item-list-tabs li a#forum:before {
+	content: '\e923';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify div.item-list-tabs li a#delete-group:before {
+	content: '\e97b';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify div.item-list-tabs li a#group-cover-image:before {
+	content: '\e94e';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify div.item-list-tabs li a#media-all:before {
+	content: '\e907';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify div.item-list-tabs li a#media-photos:before {
+	content: '\e94e';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify div.item-list-tabs li a#media-videos:before {
+	content: '\e950';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify div.item-list-tabs li a#media-audios:before {
+	content: '\e92a';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify div.item-list-tabs li a#media-files:before {
+	content: '\e91e';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.youzify div.item-list-tabs li.feed a:before {
+	content: '\e960';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+/** Media Tabs Icons **/
+.youzify div.item-list-tabs li a#rtmedia-nav-item-all:before {
+	content: '\e941';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+	margin-right: 10px;
+}
+
+.youzify div.item-list-tabs li a#rtmedia-nav-item-albums:before {
+	content: '\e907';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+	margin-right: 10px;
+}
+
+.youzify div.item-list-tabs li a#rtmedia-nav-item-photo:before {
+	content: '\e94e';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+	margin-right: 10px;
+}
+
+.youzify div.item-list-tabs li a#rtmedia-nav-item-video:before {
+	content: '\e950';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+	margin-right: 10px;
+}
+
+.youzify div.item-list-tabs li a#rtmedia-nav-item-music:before {
+	content: '\e92a';
+	font-family: olympus !important;
+	font-size: 16px;
+	font-weight: 400;
+	margin-right: 10px;
+}
+
+.messages-notices .thread-options a span.deactivate-notice:before {
+	content: '\e97e';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.messages-notices .thread-options a span.activate-notice:before {
+	content: '\e95c';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.notifications .notification-actions .mark-unread span:before {
+	content: '\e97e';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.messages-notices .thread-options a.delete span:before,
+.notifications .notification-actions .delete span:before {
+	content: '\e97b';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.messages-notices .thread-options a.unread span:before,
+.notifications .notification-actions .unread span:before {
+	content: '\e97e';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.messages-notices .thread-options a.read span:before,
+.notifications .notification-actions .mark-read span.dashicons-visibility:before {
+	content: '\e95c';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+#message-recipients .highlight-icon i.fa-comments:before {
+	content: '\e911';
+	font-family: olympus !important;
+	font-size: 24px;
+	font-weight: 400;
+}
+
+#message-recipients a.button.confirm i.fa-trash-alt:before {
+	content: '\e97b' !important;
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+	animation: none !important;
+}
+
+#send-reply #send_reply_button i.fa-paper-plane:before {
+	content: '\e913' !important;
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-quick-buttons .youzify-button-item .dashicons-groups:before {
+	content: '\e927';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-quick-buttons .youzify-button-item .dashicons-email-alt:before {
+	content: '\e911';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify-quick-buttons .youzify-button-item i.fa-globe-asia:before {
+	content: '\e978';
+	font-family: olympus !important;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.youzify div.item-list-tabs li.youzify-activity-show-search .youzify-activity-show-search-form i.fa-search:before {
+	content: '\e939';
+	font-family: olympus !important;
+	font-weight: 400;
+}
+
+.youzify div.item-list-tabs li#activity-filter-select .youzify-activity-show-filter i.fa-sliders-h:before {
+	content: '\e964';
+	font-family: olympus !important;
+	font-weight: 400;
+}
+
+.youzify:not(.youzify-tabs-list-colorful):not(.youzify-tabs-list-gradient):not(.youzify-tabs-list-gray):not(.youzify-tabs-list-white) #youzify-wall-nav li > a::before {
+	background: none;
+	border-radius: 0;
+}
+
+.youzify:not(.youzify-tabs-list-colorful):not(.youzify-tabs-list-gradient):not(.youzify-tabs-list-gray):not(.youzify-tabs-list-white) div.item-list-tabs li a:before {
+	background: none;
+	border-radius: 0;
+}
+
+.youzify:not(.youzify-tabs-list-colorful):not(.youzify-tabs-list-gradient):not(.youzify-tabs-list-gray):not(.youzify-tabs-list-white) div.item-list-tabs a::before {
+	color: #9a9fbf;
+	color: var(--ol-icon-color);
+}
+
+#youzify-wall-nav #activity-all a:before {
+	content: '\e959' !important;
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+	animation: none;
+}
+
+#youzify-wall-nav #activity-groups a:before {
+	content: '\e926' !important;
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 18px;
+	animation: none;
+}
+
+#youzify-wall-nav #activity-following a:before {
+	content: '\e96e' !important;
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+	animation: none;
+}
+
+#youzify-wall-nav #activity-favorites a:before {
+	content: '\e92b' !important;
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 18px;
+	animation: none;
+}
+
+#youzify-wall-nav #activity-mentions a:before {
+	content: '\e905' !important;
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 18px;
+	animation: none;
+}
+
+#youzify-wall-nav #activity-friends a:before {
+	content: '\e928' !important;
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+	animation: none;
+}
+
+.youzify .activity-header p .youzify-pinned-post-tag i.fa-thumbtack:before {
+	content: '\e94f';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 12px;
+}
+
+.youzify .activity-header .youzify-timestamp-area i.fa-globe-asia:before {
+	content: '\e959' !important;
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 13px;
+}
+
+#youzify .activity-meta a.delete-activity-single:before {
+	content: '\e97b' !important;
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 18px;
+	animation: none !important;
+}
+
+#youzify .activity-meta a.view:before {
+	content: '\e95c' !important;
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 24px;
+	animation: none !important;
+}
+
+#youzify .activity-meta a.delete-activity:before {
+	content: '\e97b' !important;
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 18px;
+	animation: none !important;
+}
+
+#youzify .activity-meta a.youzify-edit-activity:before {
+	content: '\e920' !important;
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+	animation: none !important;
+}
+
+.youzify .activity-meta .youzify-post-comments-nbr i.fa-comments:before {
+	content: '\e946' !important;
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 18px;
+	animation: none !important;
+}
+
+.youzify-wall-file-post .youzify-wall-file-icon.fa-cloud-download-alt:before {
+	content: '\e91e' !important;
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 84px;
+}
+
+.youzify-wall-file-post .youzify-wall-file-download i.fa-download:before {
+	content: '\e91e' !important;
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+}
+
+.youzify .activity-comments .acomment-meta a .fa-clock:before {
+	content: '\e916' !important;
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 13px;
+}
+
+.youzify-wall-options .youzify-wall-opts-item label i.fa-comment-dots:before {
+	content: '\e94c' !important;
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+}
+
+.youzify-wall-options .youzify-wall-opts-item label i.fa-camera-retro:before {
+	content: '\e910' !important;
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+}
+
+.youzify-wall-options .youzify-wall-opts-item label i.fa-film:before {
+	content: '\e94e' !important;
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+}
+
+.youzify-wall-options .youzify-wall-opts-item label i.fa-quote-right:before {
+	content: '\e95a' !important;
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+}
+
+.youzify-wall-options .youzify-wall-opts-item label i.fa-images:before {
+	content: '\e941' !important;
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+}
+
+.youzify-wall-options .youzify-wall-opts-item label i.fa-cloud-download-alt:before {
+	content: '\e97f';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+}
+
+.youzify-wall-options .youzify-wall-opts-item label i.fa-video:before {
+	content: '\e950';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+}
+
+.youzify-wall-options .youzify-wall-opts-item label i.fa-volume-up:before {
+	content: '\e92a';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 18px;
+}
+
+.youzify-wall-options .youzify-wall-opts-item label i.fa-link:before {
+	content: '\e935';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+}
+
+.youzify-form-tool i.fa-user-tag:before {
+	content: '\e926';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+}
+
+.youzify-wall-actions .youzify-wall-upload-btn i.fa-paperclip:before {
+	content: '\e92f';
+	font-family: olympus !important;
+	font-weight: 600;
+	font-size: 20px;
+}
+
+.youzify .youzify-wall-embed .youzify-embed-meta .youzify-embed-meta-item i.fa-globe-asia:before {
+	content: '\e959';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 15px;
+}
+
+.youzify .youzify-wall-embed .youzify-embed-meta .youzify-embed-meta-item i.fa-users:before {
+	content: '\e926';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 15px;
+}
+
+.youzify .youzify-wall-embed .youzify-embed-meta .youzify-embed-meta-item i.fa-lock:before {
+	content: '\e957';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 15px;
+}
+
+.youzify-form-tool.youzify-user-mood-tool i.fa-smile:before {
+	content: '\e927';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 18px;
+}
+
+.youzify-list-search-box .youzify-list-search-icon i.fa-search:before {
+	content: '\e939';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+}
+
+.youzify-list-search-box .youzify-list-close-icon i.fa-times:before {
+	content: '\e917';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+}
+
+.youzify-activity-privacy .current[data-value="onlyme"]:before,
+.youzify-activity-privacy div[data-value="onlyme"]:before {
+	content: '\e957';
+	font-family: olympus !important;
+	font-weight: 400;
+}
+
+.youzify-activity-privacy .current:before,
+.youzify-activity-privacy .current[data-value="public"]:before,
+.youzify-activity-privacy div[data-value="public"]:before {
+	content: '\e959';
+	font-family: olympus !important;
+	font-weight: 400;
+}
+
+.youzify-activity-privacy .current[data-value="friends"]:before,
+.youzify-activity-privacy div[data-value="friends"]:before {
+	content: '\e927';
+	font-family: olympus !important;
+	font-weight: 400;
+}
+
+.youzify-activity-privacy .current[data-value="members"]:before,
+.youzify-activity-privacy div[data-value="members"]:before {
+	content: '\e926';
+	font-family: olympus !important;
+	font-weight: 400;
+}
+
+#youzify div.item-list-tabs .youzify-activity-search i:before {
+	content: '\e939';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+}
+
+#youzify .youzify .wc-proceed-to-checkout a.checkout-button:before {
+	content: '\e913';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+}
+
+.youzify .woocommerce-Address-title a.edit:before {
+	content: '\e920';
+	font-family: olympus !important;
+	font-weight: 400;
+}
+
+.youzify .youzify-wc-box-title i.fa-address-card:before {
+	content: '\e970';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+}
+
+.youzify .youzify-wc-box-title i.fa-shopping-cart:before {
+	content: '\e949';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+}
+
+.youzify .youzify-wc-box-title i.fa-truck-moving:before {
+	content: '\e97a';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+}
+
+.youzify .youzify-wc-box-title i.fa-shipping-fast:before {
+	content: '\e97a';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+}
+
+.youzify .youzify-directory-filter #directory-show-filter a i,
+.youzify .youzify-directory-filter #directory-show-search a i,
+.youzify .youzify-directory-filter #directory-show-filter a:before,
+.youzify .youzify-directory-filter #directory-show-search a:before,
+.youzify .youzify-directory-filter .item-list-tabs li a:before {
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 16px;
+}
+
+.youzify-wp-activity-rss-box .fa-rss:before {
+	content: '\e960';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 16px;
+}
+
+.youzify-widget .youzify-widget-title i.fa-handshake:before {
+	font-weight: 400;
+	font-size: 20px;
+	font-family: olympus !important;
+	content: '\e927';
+}
+
+.youzify-widget .youzify-widget-title i.fa-group:before,
+.youzify-widget .youzify-widget-title i.fa-users:before {
+	font-weight: 400;
+	font-size: 20px;
+	font-family: olympus !important;
+	content: '\e926';
+}
+
+.youzify-widget .youzify-widget-title i.fa-trophy:before {
+	font-weight: 400;
+	font-size: 20px;
+	font-family: olympus !important;
+	content: '\e97c';
+}
+
+.youzify-widget .youzify-widget-title i.fa-user:before {
+	font-weight: 400;
+	font-size: 20px;
+	font-family: olympus !important;
+	content: '\e980';
+}
+
+.youzify-widget .youzify-widget-title i.fa-share-alt:before {
+	font-weight: 400;
+	font-size: 20px;
+	font-family: olympus !important;
+	content: '\e965';
+}
+
+.youzify-widget .youzify-widget-title i.fa-handshake:before {
+	font-weight: 400;
+	font-size: 20px;
+	font-family: olympus !important;
+	content: '\e928';
+}
+
+.youzify-widget .youzify-widget-title i.fa-newspaper:before {
+	font-weight: 400;
+	font-size: 20px;
+	font-family: olympus !important;
+	content: '\e946';
+}
+
+.youzify-widget .youzify-widget-title i.fa-photo-video:before {
+	font-weight: 400;
+	font-size: 20px;
+	font-family: olympus !important;
+	content: '\e907';
+}
+
+.youzify-widget .youzify-widget-title i.fa-gem:before {
+	font-family: "Font Awesome 5 Free" !important;
+}
+
+.youzify-media-filter .youzify-filter-item .youzify-filter-content i.fa-image:before {
+	content: "\e94e";
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-media-filter .youzify-filter-item .youzify-filter-content i.fa-film:before {
+	content: "\e950";
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-media-filter .youzify-filter-item .youzify-filter-content i.fa-volume-up:before {
+	content: "\e92a";
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-media-filter .youzify-filter-item .youzify-filter-content i.fa-cloud-download-alt:before {
+	content: "\e91e";
+	font-size: 20px;
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-media-small-box .youzify-media-item .youzify-media-item-tools i:before {
+	font-size: 13px;
+	font-family: olympus !important;
+	font-weight: 400;
+}
+
+.youzify-media-small-box .youzify-media-item .youzify-media-item-tools i.youzify-media-post-link:before {
+	content: "\e935";
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-media-small-box .youzify-media-item .youzify-media-item-tools i.youzify-media-zoom-photo:before {
+	content: "\e939";
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-media-small-box .youzify-media-item .youzify-media-item-tools i.youzify-media-video-play:before {
+	content: "\e950";
+	font-weight: 400;
+	font-family: olympus !important;
+}
+
+.youzify-media-item .youzify-media-item-img .fa-link:before {
+	content: '\e935';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 18px;
+}
+
+.youzify-media-item .youzify-media-item-img .youzify-media-video-play:before {
+	content: '\e950';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 18px;
+}
+
+.youzify-media-item .youzify-media-item-img .fa-search:before {
+	content: '\e939';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 18px;
+}
+
+.youzify-media .youzify-media-group-icon i.fa-image:before {
+	content: '\e94e';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+}
+
+.youzify-media .youzify-media-group-icon i.fa-film:before {
+	content: '\e950';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+}
+
+.youzify-media .youzify-media-group-icon i.fa-volume-up:before {
+	content: '\e92a';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+}
+
+.youzify-media .youzify-media-group-icon i.fa-file-import:before {
+	content: '\e91e';
+	font-family: olympus !important;
+	font-weight: 400;
+	font-size: 20px;
+}
+
+.youzify-media-filter .youzify-filter-item .youzify-filter-content:not(.youzify-current-filter):hover i {
+	color: #ff5e3a;
+	color: var(--primary-accent-color);
+}
+
+.youzify:not(.youzify-tabs-list-colorful):not(.youzify-tabs-list-gradient):not(.youzify-tabs-list-gray) div.item-list-tabs li a i {
+	background: none;
+}
+
+#youzify div.item-list-tabs .youzify-activity-search i {
+	color: #9a9fbf;
+	color: var(--ol-icon-color);
+}
+
+.youzify-tabs-list-white #directory-show-search a::before,
+.youzify-tabs-list-white .youzify-default-subnav li a i,
+.youzify-tabs-list-white div.item-list-tabs a i,
+.youzify-tabs-list-white div.item-list-tabs a::before {
+	color: #9a9fbf;
+	color: var(--ol-icon-color);
+	border-color: var(--ol-border-color);
+}
+
+.youzify-tabs-list-gray #directory-show-filter a::before,
+.youzify-tabs-list-gray #directory-show-search a::before,
+.youzify-tabs-list-gray .youzify-default-subnav li a i,
+.youzify-tabs-list-gray div.item-list-tabs a i,
+.youzify-tabs-list-gray div.item-list-tabs a::before {
+	background-color: #9a9fbf;
+	background-color: var(--ol-icon-color);
+}
+
+.youzify div.item-list-tabs li a i,
+.youzify div.item-list-tabs li a::before {
+	font-size: 16px;
+}
+
+.youzify-profile-navmenu .youzify-navbar-item a i.fa-trophy:before, .youzify-profile-navmenu .youzify-navbar-item a i.fa-shopping-cart:before, .youzify-profile-navmenu .youzify-navbar-item a i.fa-star:before, .youzify-profile-navmenu .youzify-navbar-item a i.fa-bookmark:before, .youzify-profile-navmenu .youzify-navbar-item a i.fa-photo-video:before, .youzify-profile-navmenu .youzify-navbar-item a i.fa-users:before, .youzify-profile-navmenu .youzify-navbar-item a i.fa-handshake:before, .youzify-profile-navmenu .youzify-navbar-item a i.fa-comments:before, .youzify-profile-navmenu .youzify-navbar-item a i.fa-bars:before, .youzify-profile-navmenu .youzify-navbar-item a i.fa-pencil-alt:before, .youzify-profile-navmenu .youzify-navbar-item a i.fa-address-card:before, .youzify-profile-navmenu .youzify-navbar-item a i.fa-globe-asia:before, .youzify-profile-navmenu .youzify-navbar-item a i.fa-info:before {
+	font-family: olympus !important;
+	font-weight: 400;
+}
+
+.youzify-profile-navmenu .youzify-navbar-item a i.fa-bars:before {
+	content: "\e93d";
+	font-size: 16px;
+}
+
+.youzify-profile-navmenu .youzify-navbar-item a[href*="overview"] i.fa-globe-asia:before {
+	content: '\e959';
+}
+
+.youzify-profile-navmenu .youzify-navbar-item a[href*="bp-messages"] i.fa-globe-asia:before {
+	content: '\e911';
+}
+
+.youzify-profile-navmenu .youzify-navbar-item a[href*="info"] i.fa-info:before {
+	content: '\e92d';
+}
+
+.youzify-profile-navmenu .youzify-navbar-item a[href*="user-media"] i.fa-globe-asia:before {
+	content: '\e941';
+}
+
+.youzify-profile-navmenu .youzify-navbar-item a[href*="media"] i.fa-photo-video:before {
+	content: '\e941';
+}
+
+.youzify-profile-navmenu .youzify-navbar-item a[href*="activity"] i.fa-address-card:before {
+	content: '\e901';
+}
+
+.youzify-profile-navmenu .youzify-navbar-item a[href*="posts"] i.fa-pencil-alt:before {
+	content: '\e90c';
+}
+
+.youzify-profile-navmenu .youzify-navbar-item a[href*="comments"] i.fa-comments:before {
+	content: '\e91a';
+}
+
+.youzify-profile-navmenu .youzify-navbar-item a[href*="friends"] i.fa-handshake:before {
+	content: '\e928';
+}
+
+.youzify-profile-navmenu .youzify-navbar-item a[href*="groups"] i.fa-users:before {
+	content: '\e926';
+}
+
+.youzify-profile-navmenu .youzify-navbar-item a[href*="community"] i.fa-globe-asia:before,
+.youzify-profile-navmenu .youzify-navbar-item a[href*="forums"] i.fa-comments:before {
+	content: '\e923';
+}
+
+.youzify-profile-navmenu .youzify-navbar-item a[href*="mycred-history"] i.fa-globe-asia:before {
+	content: '\e959';
+}
+
+.youzify-profile-navmenu .youzify-navbar-item a[href*="reviews"] i.fa-star:before {
+	content: '\e96e';
+}
+
+.youzify-profile-navmenu .youzify-navbar-item a[href*="bookmarks"] i.fa-bookmark:before {
+	content: '\e90e';
+}
+
+.youzify-profile-navmenu .youzify-navbar-item a[href*="badges"] i.fa-trophy:before {
+	content: '\e97c';
+}
+
+.youzify-profile-navmenu .youzify-navbar-item a[href*="shop"] i.fa-shopping-cart:before {
+	content: '\e966';
+}
+
+.youzify div.item-list-tabs li a i.fa-file-import:before, .youzify div.item-list-tabs li a i.fa-volume-up:before, .youzify div.item-list-tabs li a i.fa-image:before, .youzify div.item-list-tabs li a i.fa-user-circle:before, .youzify div.item-list-tabs li a i.fa-credit-card:before, .youzify div.item-list-tabs li a i.fa-address-card:before, .youzify div.item-list-tabs li a i.fa-download:before, .youzify div.item-list-tabs li a i.fa-shopping-basket:before, .youzify div.item-list-tabs li a i.fa-truck-moving:before, .youzify div.item-list-tabs li a i.fa-credit-card:before, .youzify div.item-list-tabs li a i.fa-shopping-cart:before, .youzify div.item-list-tabs li a i.fa-bell:before, .youzify div.item-list-tabs li a i.fa-thumbs-up:before, .youzify div.item-list-tabs li a i.fa-globe:before, .youzify div.item-list-tabs li a i.fa-comments:before, .youzify div.item-list-tabs li a i.fa-heart:before, .youzify div.item-list-tabs li a i.fa-at:before, .youzify div.item-list-tabs li a i.fa-user-circle:before, .youzify div.item-list-tabs li a i.fa-file-alt:before, .youzify div.item-list-tabs li a i.fa-handshake:before, .youzify div.item-list-tabs li a i.fa-users:before, .youzify div.item-list-tabs li a i.fa-file-import:before, .youzify div.item-list-tabs li a i.fa-volume-up:before, .youzify div.item-list-tabs li a i.fa-film:before, .youzify div.item-list-tabs li a i.fa-image:before, .youzify div.item-list-tabs li a i.fa-photo-video:before {
+	font-family: olympus !important;
+	font-weight: 400;
+}
+
+.youzify div.item-list-tabs li a i.fa-globe:before {
+	content: '\e959';
+}
+
+.youzify div.item-list-tabs li a[id="just-me"] i.fa-user-circle:before {
+	content: '\e900';
+}
+
+.youzify div.item-list-tabs li a[href*="mentions"] i.fa-at:before {
+	content: '\e935';
+}
+
+.youzify div.item-list-tabs li a[href*="favorites"] i.fa-heart:before {
+	content: '\e92b';
+}
+
+.youzify div.item-list-tabs li a[href*="friends"] i.fa-handshake:before {
+	content: '\e928';
+}
+
+.youzify div.item-list-tabs li a[href*="groups"] i.fa-users:before {
+	content: '\e926';
+}
+
+.youzify div.item-list-tabs li a[id="all"] i.fa-photo-video:before {
+	content: '\e941';
+}
+
+.youzify div.item-list-tabs li a[href*="photos"] i.fa-image:before {
+	content: '\e94e';
+}
+
+.youzify div.item-list-tabs li a[href*="friends"] i.fa-users:before {
+	content: '\e928';
+}
+
+.youzify div.item-list-tabs li a[href*="videos"] i.fa-film:before {
+	content: '\e950';
+}
+
+.youzify div.item-list-tabs li a[href*="audios"] i.fa-volume-up:before {
+	content: '\e92a';
+}
+
+.youzify div.item-list-tabs li a[href*="files"] i.fa-file-import:before {
+	content: '\e91e';
+}
+
+.youzify div.item-list-tabs li a[id="topics"] i.fa-file-alt:before {
+	content: '\e923';
+}
+
+.youzify div.item-list-tabs li a[href*="replies"] i.fa-comments:before {
+	content: '\e911';
+}
+
+.youzify div.item-list-tabs li a[href*="engagements"] i.fa-handshake:before {
+	content: '\e959';
+}
+
+.youzify div.item-list-tabs li a[href*="favorites"] i.fa-thumbs-up:before {
+	content: '\e934';
+}
+
+.youzify div.item-list-tabs li a[href*="shop"] i.fa-shopping-cart:before {
+	content: '\e966';
+}
+
+.youzify div.item-list-tabs li a[href*="checkout"] i.fa-credit-card:before {
+	content: '\e914';
+}
+
+.youzify div.item-list-tabs li a[href*="track"] i.fa-truck-moving:before {
+	content: '\e97a';
+}
+
+.youzify div.item-list-tabs li a[href*="orders"] i.fa-shopping-basket:before {
+	content: '\e949';
+}
+
+.youzify div.item-list-tabs li a[href*="downloads"] i.fa-download:before {
+	content: '\e91e';
+}
+
+.youzify div.item-list-tabs li a[href*="edit-address"] i.fa-address-card:before {
+	content: '\e904';
+}
+
+.youzify div.item-list-tabs li a[href*="payment-methods"] i.fa-credit-card:before {
+	content: '\e94c';
+}
+
+.youzify div.item-list-tabs li a[href*="edit-account"] i.fa-user-circle:before {
+	content: '\e900';
+}
+
+.youzify div.item-list-tabs li a[href*="requests"] i.fa-handshake:before {
+	content: '\e924';
+}
+
+.youzify div.item-list-tabs li a[href*="subscriptions"] i.fa-bell:before {
+	content: '\e974';
+}
+
+.youzify div.item-list-tabs li a i.fa-eye:before {
+	content: '\e95c';
+	font-family: olympus !important;
+	font-weight: 400;
+}
+
+.youzify div.item-list-tabs li a i.fa-eye-slash:before {
+	content: '\e97e';
+	font-family: olympus !important;
+	font-weight: 400;
+}
+
+.youzify-wall-upload-btn .olympus-icon-Multimedia-Icon:before {
+	content: "\f0c6" !important;
+	font-family: "Font Awesome 5 Free" !important;
+	font-weight: 700 !important;
+}
+
+.youzify-send-comment i:before {
+	content: "\f086" !important;
+	font-weight: 400 !important;
+}
+
+.youzify-wall-comments-buttons > div {
+	border: none;
+	background-color: transparent;
+}
+
+.youzify-wall-comments-buttons > div:hover {
+	background-color: transparent;
+}
+
+.youzify-wall-comments-buttons i {
+	color: #b2b2b2;
+}

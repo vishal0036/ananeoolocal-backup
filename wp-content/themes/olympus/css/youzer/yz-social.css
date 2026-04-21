@@ -1,0 +1,910 @@
+#youzify-profile-navmenu .youzify-settings-area,
+#youzify-profile-navmenu .youzify-social-buttons {
+	text-align: right;
+}
+
+#youzify-profile-navmenu .youzify-quick-buttons,
+.youzify-social-buttons .follow-button,
+.youzify-social-buttons .friendship-button,
+.youzify-social-buttons .message-button {
+	vertical-align: middle;
+}
+
+.youzify-social-buttons .follow-button a {
+	color: var(--white-color);
+}
+
+#youzify table.messages-notices tr, #youzify table.notifications tr{
+	border-color: var(--ol-border-color);
+}
+
+.youzify-social-buttons .friendship-button {
+	margin: 5px 0;
+}
+
+.my-friends .youzify #friend-list .action a.reject,
+.youzify-social-buttons .message-button .youzify-send-message {
+	border: none;
+}
+
+.my-friends .youzify #friend-list .action a.reject {
+	background-color: var(--ol-icon-color);
+	color: var(--white-color);
+}
+
+.youzify-social-buttons .message-button .youzify-send-message {
+	background-color: var(--third-accent-color);
+	color: var(--white-color);
+	display: -ms-inline-flexbox;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	opacity: .85;
+	border: none;
+}
+
+.youzify-social-buttons .message-button .youzify-send-message:hover {
+	opacity: 1;
+}
+
+.youzify .pagination .page-numbers {
+	font-weight: 500;
+}
+
+.youzify .pagination .pag-count {
+	color: var(--body-font-color);
+	font-size: 14px;
+}
+
+.my-groups .youzify #youzify-groups-list .item .item-title a {
+	color: var(--heading-font-color);
+	font-weight: 700;
+}
+
+.my-groups .youzify #youzify-groups-list .item .item-title a:hover {
+	color: var(--primary-accent-color);
+}
+
+.my-groups .youzify #youzify-groups-list .item .item-meta span {
+	color: var(--body-font-color);
+	font-size: 12px;
+	margin-top: 0;
+	font-weight: 500;
+	letter-spacing: 0;
+	text-transform: none;
+}
+
+.my-groups #buddypress.youzify #youzify-groups-list .action a,
+.my-groups .youzify #youzify-groups-list .action a {
+	font-size: 14px;
+	font-weight: 500;
+	display: -ms-inline-flexbox;
+	display: inline-flex;
+	-ms-flex-align: center;
+	align-items: center;
+	-ms-flex-pack: center;
+	justify-content: center;
+	text-transform: capitalize;
+}
+
+.my-groups .youzify #youzify-groups-list .action a.accept {
+	background-color: var(--secondary-accent-color);
+}
+
+.my-groups .youzify #youzify-groups-list .youzify-user-actions a.youzify-send-message {
+	background-color: var(--third-accent-color);
+}
+
+.mute #youzify-members-list .youzify-user-data {
+	width: 100%;
+	padding: 25px;
+	display: table;
+	position: relative;
+	margin-bottom: 20px;
+	background-color: var(--ol-main-bg-color);
+}
+
+.mute #youzify-members-list .youzify-user-data .youzify-item-avatar,
+.mute #youzify-members-list .youzify-user-data .item {
+	display: inline-block;
+	vertical-align: middle;
+}
+
+.mute #youzify-members-list .youzify-user-data .youzify-item-avatar {
+	margin-right: 15px;
+}
+
+.rtl.mute #youzify-members-list .youzify-user-data .youzify-item-avatar {
+	margin-right: 0;
+	margin-left: 15px;
+}
+
+.mute #youzify-members-list .youzify-user-data .youzify-item-avatar img {
+	width: 45px;
+	height: 45px;
+	display: block;
+}
+
+.follows .youzify #youzify-members-list .item .item-title a,
+.my-friends .youzify #youzify-members-list .item .item-title a,
+.mute #youzify-members-list .youzify-user-data .item .item-title a {
+	color: var(--heading-font-color);
+	font-weight: 700;
+}
+
+.follows .youzify #youzify-members-list .item .item-title a:hover,
+.my-friends .youzify #youzify-members-list .item .item-title a:hover,
+.mute #youzify-members-list .youzify-user-data .item .item-title a:hover {
+	color: var(--primary-accent-color);
+}
+
+.follows .youzify #youzify-members-list .item .item-meta span,
+.my-friends .youzify #youzify-members-list .item .item-meta span,
+.mute #youzify-members-list .youzify-user-data .item .item-meta span {
+	color: var(--body-font-color);
+	font-size: 12px;
+	margin-top: 0;
+	font-weight: 500;
+	letter-spacing: 0;
+	text-transform: none;
+}
+
+.mute #youzify-members-list .youzify-user-data .youzify-user-actions {
+	text-align: right;
+	display: table-cell;
+	vertical-align: middle;
+}
+
+.rtl.mute #youzify-members-list .youzify-user-data .youzify-user-actions {
+	text-align: left;
+}
+
+.mute #youzify-members-list .youzify-user-data .youzify-user-actions a i {
+	margin-right: 8px;
+}
+
+.youzify #friend-list .action a,
+.youzify #youzify-members-list .youzify-user-actions a {
+	color: var(--body-font-color);
+	font-size: 14px;
+	min-width: 100px;
+	font-weight: 500;
+	display: inline-flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.youzify #youzify-members-list .youzify-user-actions a.friendship-button {
+	opacity: .85;
+}
+
+.youzify #youzify-members-list .youzify-user-actions a.friendship-button:hover {
+	opacity: 1;
+}
+
+.youzify #youzify-members-list .youzify-user-actions a.youzify-send-message {
+	opacity: .85;
+	color: #fff;
+	border: none;
+}
+
+.youzify #youzify-members-list .youzify-user-actions a.youzify-send-message:hover {
+	opacity: 1;
+}
+
+.youzify #youzify-members-list .youzify-user-actions a.muted,
+.youzify #youzify-members-list .youzify-user-actions a.unmuted {
+	opacity: .85;
+	color: #fff;
+	padding: 12px 20px;
+}
+
+.youzify #youzify-members-list .youzify-user-actions a.muted:hover,
+.youzify #youzify-members-list .youzify-user-actions a.unmuted:hover {
+	opacity: 1;
+}
+
+.youzify #youzify-members-list .youzify-user-actions a.unmuted {
+	background-color: #08ddc1;
+}
+
+.youzify #youzify-members-list .youzify-user-actions a.muted {
+	background-color: var(--primary-accent-color);
+}
+
+.youzify #youzify-members-list .youzify-user-actions a.follow {
+	background-color: var(--third-accent-color);
+	opacity: .85;
+	color: #fff;
+}
+
+.youzify #youzify-members-list .youzify-user-actions a.follow:hover {
+	opacity: 1;
+}
+
+.youzify #friend-list .action a.remove {
+	background-color: var(--primary-accent-color);
+	border: none;
+	color: #fff;
+}
+
+.youzify #friend-list .action a.accept {
+	background-color: var(--secondary-accent-color) !important;
+}
+
+.my-account.follows .youzify #youzify-members-list .youzify-user-actions .follow-button a,
+.my-account.my-friends .youzify #youzify-members-list .youzify-user-actions .follow-button a,
+.follows .youzify #youzify-members-list .youzify-user-actions a.youzify-send-message,
+.my-friends .youzify #youzify-members-list .youzify-user-actions a.youzify-send-message {
+	color: #fff;
+	border: none;
+	background-color: var(--third-accent-color);
+	opacity: .85;
+}
+
+.my-account.follows .youzify #youzify-members-list .youzify-user-actions .follow-button a:hover,
+.my-account.my-friends .youzify #youzify-members-list .youzify-user-actions .follow-button a:hover,
+.follows .youzify #youzify-members-list .youzify-user-actions a.youzify-send-message:hover,
+.my-friends .youzify #youzify-members-list .youzify-user-actions a.youzify-send-message:hover {
+	opacity: 1;
+}
+
+.my-account.my-friends .youzify #youzify-members-list .youzify-user-actions .follow-button a.unfollow,
+.my-account.follows .youzify #youzify-members-list .youzify-user-actions .follow-button a.unfollow {
+	color: #fff;
+	background-color: var(--primary-accent-color);
+	opacity: .85;
+}
+
+.my-account.my-friends .youzify #youzify-members-list .youzify-user-actions .follow-button a.unfollow:hover,
+.my-account.follows .youzify #youzify-members-list .youzify-user-actions .follow-button a.unfollow:hover {
+	opacity: 1;
+}
+
+.follows .youzify #youzify-members-list .youzify-user-actions a.youzify-send-message {
+	color: #fff;
+	background-color: var(--secondary-accent-color);
+	opacity: .85;
+}
+
+.follows .youzify #youzify-members-list .youzify-user-actions a.youzify-send-message:hover {
+	opacity: 1;
+}
+
+.my-friends .youzify #youzify-members-list .youzify-user-actions a.youzify-send-message {
+	color: #fff;
+	background-color: var(--secondary-accent-color);
+}
+
+.youzify div.item-list-tabs li.current.selected a {
+	color: var(--heading-font-color);
+}
+
+.youzify div.item-list-tabs li.current.selected a span {
+	color: var(--primary-accent-color);
+}
+
+.youzify div.item-list-tabs li a {
+	display: inline-flex;
+	align-items: center;
+	font-size: 13px;
+	font-weight: 700;
+	text-transform: capitalize;
+}
+
+.youzify.youzify-tabs-list-gradient div.item-list-tabs li[id*='media'] a:before,
+.youzify.youzify-tabs-list-colorful div.item-list-tabs li[id*='media'] a:before {
+	background-color: var(--secondary-accent-color);
+}
+
+.youzify div.item-list-tabs li.current a {
+	color: var(--heading-font-color);
+}
+
+#buddypress.youzify div.item-list-tabs li a,
+#buddypress.youzify div.item-list-tabs:not(#subnav) ul li a,
+#buddypress.youzify div.item-list-tabs:not(#subnav) ul li > span,
+.youzify div.item-list-tabs li a {
+	color: var(--body-font-color);
+	display: -ms-inline-flexbox;
+	display: inline-flex;
+	text-transform: initial;
+	font-size: 13px;
+}
+
+#buddypress.youzify div.item-list-tabs li a:hover,
+#buddypress.youzify div.item-list-tabs:not(#subnav) ul li a:hover,
+#buddypress.youzify div.item-list-tabs:not(#subnav) ul li > span:hover,
+.youzify div.item-list-tabs li a:hover {
+	color: var(--heading-font-color);
+}
+
+#buddypress.youzify div.item-list-tabs li.selected a,
+#buddypress.youzify div.item-list-tabs:not(#subnav) ul li.selected a,
+#buddypress.youzify div.item-list-tabs:not(#subnav) ul li.selected > span,
+.youzify div.item-list-tabs li.selected a {
+	color: var(--heading-font-color);
+}
+
+.youzify div.item-list-tabs li a i.fa-search {
+	vertical-align: bottom;
+	margin-right: 7px;
+}
+
+.youzify div.item-list-tabs li a span {
+	min-width: 10px;
+	margin-left: 7px;
+	padding: 2px;
+	line-height: 18px;
+	text-align: center;
+}
+
+#youzify .youzify div.item-list-tabs li a:hover {
+	color: var(--heading-font-color);
+}
+
+.youzify div.item-list-tabs li a i,
+.youzify div.item-list-tabs li a:before {
+	transition: all .3s ease;
+}
+
+.my-friends .youzify #friend-list .item .item-title a {
+	color: var(--heading-font-color);
+	font-weight: 500;
+}
+
+.my-friends .youzify #friend-list .item .item-title a:hover {
+	color: var(--primary-accent-color);
+}
+
+.my-friends .youzify #friend-list .item .item-meta span {
+	color: var(--body-font-color);
+	font-size: 12px;
+	font-weight: 500;
+	text-transform: none;
+}
+
+.my-friends .youzify #friend-list .action {
+	font-size: 14px;
+	font-weight: 500;
+	color: var(--body-font-color);
+}
+
+.item-list-tabs #members-order-select {
+	margin-left: auto;
+}
+
+#youzify .item-list-tabs li label {
+	font-size: 14px;
+	margin-right: 8px;
+	display: inline-block;
+	margin-bottom: 0;
+	color: var(--body-font-color);
+	font-weight: 400;
+}
+
+.messages-notices .thread-options a span,
+.notifications .notification-actions a span {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.messages-notices thead,
+.notifications thead {
+	border-bottom: 1px solid var(--ol-border-color);
+	background-color: #fff;
+}
+
+#buddypress .messages-notices thead th,
+#buddypress .notifications thead th {
+	font-size: 14px;
+	font-weight: 500;
+}
+
+#buddypress table.messages-notices tr,
+#buddypress table.notifications tr {
+	border: none;
+	border-bottom: 1px solid var(--ol-border-color);
+}
+
+#buddypress .messages-notices tbody td,
+#buddypress .notifications tbody td {
+	padding: 8px;
+	border-color: var(--ol-border-color);
+}
+
+.notifications tbody td.notification-description a {
+	font-size: 14px;
+	color: var(--heading-font-color);
+	font-weight: 700;
+	display: block;
+	text-transform: none;
+}
+
+.notifications tbody td.notification-description {
+	text-align: left;
+}
+
+.notifications tbody td.notification-description a:hover {
+	color: var(--primary-accent-color);
+}
+
+.notifications tbody td.notification-since {
+	color: var(--body-font-color);
+	font-weight: 400;
+	text-transform: none;
+	font-size: 14px;
+	font-size: .875rem;
+	letter-spacing: 0;
+}
+
+.messages-notices .thread-options a span.deactivate-notice,
+.messages-notices .thread-options a span.activate-notice,
+.messages-notices .thread-options .unread span,
+.sitewide-notices .thread-options .deactivate-notice,
+.notifications .notification-actions .mark-unread span {
+	background-color: var(--primary-accent-color);
+}
+
+.messages-notices .thread-options .delete span,
+.notifications .notification-actions .delete span {
+	background-color: var(--primary-accent-color);
+	color: #fff;
+}
+
+.messages-options-nav,
+.notifications-options-nav {
+	display: -ms-flexbox;
+	display: flex;
+	-ms-flex-align: center;
+	align-items: center;
+	margin-bottom: 0;
+}
+
+.messages-options-nav .nice-select,
+.notifications-options-nav .nice-select {
+	margin-right: 15px;
+}
+
+.messages-options-nav select,
+.notifications-options-nav select {
+	font-size: 14px;
+	font-weight: 500;
+}
+
+.messages-options-nav #messages-bulk-manage,
+.notifications-options-nav #notification-bulk-manage {
+	font-size: 14px;
+	font-weight: 500;
+}
+
+.sitewide-notices .youzify-notice-msg-title {
+	font-weight: 500;
+	color: var(--heading-font-color);
+}
+
+.sitewide-notices .youzify-notice-head .youzify-notice-sent {
+	color: var(--body-font-color);
+}
+
+.sitewide-notices .youzify-notice-msg p {
+	color: var(--body-font-color);
+	font-size: 14px;
+}
+
+#sitewide-notice #message button {
+	font-weight: 500;
+}
+
+.item-list-tabs #search-message-form {
+	border-top: 1px solid var(--ol-border-color);
+}
+
+.item-list-tabs #search-message-form #messages_search {
+	color: var(--body-font-color);
+	font-size: 14px;
+	font-weight: 500;
+	border: 1px solid var(--ol-border-color);
+	width: calc(100% - 110px);
+}
+
+.item-list-tabs #search-message-form #messages_search::-webkit-input-placeholder {
+	/* WebKit, Blink, Edge */
+	font-family: inherit;
+}
+
+.item-list-tabs #search-message-form #messages_search:-moz-placeholder {
+	/* Mozilla Firefox 4 to 18 */
+	font-family: inherit;
+}
+
+.item-list-tabs #search-message-form #messages_search::-moz-placeholder {
+	/* Mozilla Firefox 19+ */
+	font-family: inherit;
+}
+
+.item-list-tabs #search-message-form #messages_search:-ms-input-placeholder {
+	/* Internet Explorer 10-11 */
+	font-family: inherit;
+}
+
+.item-list-tabs #search-message-form #messages_search::-ms-input-placeholder {
+	/* Microsoft Edge */
+	font-family: inherit;
+}
+
+.item-list-tabs #search-message-form #messages_search_submit {
+	font-weight: 500;
+	display: inline-block;
+}
+
+#send_message_form .submit #send {
+	font-size: 13px;
+	font-weight: 700;
+	text-transform: initial;
+}
+
+#send_message_form .youzify_membership_checkbox_field .youzify_field_indication::after {
+	top: 3px;
+	left: 6px;
+	width: 5px;
+	height: 9px;
+}
+
+#youzify .youzify-msg-form-item label {
+	color: #888da8;
+	color: var(--body-font-color);
+	font-size: 14px;
+	font-weight: 500;
+}
+
+.youzify-msg-form-item .emojionearea .emojionearea-editor,
+.youzify-msg-form-item textarea {
+	color: var(--body-font-color);
+	font-size: 14px;
+}
+
+#youzify .youzify-msg-form-item input[type="text"]:not(.search) {
+	color: var(--body-font-color);
+	font-size: 14px;
+	border-color: var(--ol-border-color);
+}
+
+.youzify-msg-form-item textarea:focus,
+.youzify-msg-form-item textarea:active,
+.youzify-msg-form-item input[type="text"]:focus,
+.youzify-msg-form-item input[type="text"]:active {
+	color: var(--body-font-color);
+}
+
+.youzify-msg-form-item .emojionearea .emojionearea-editor,
+.youzify-msg-form-item textarea,
+.youzify-msg-form-item input:not(.search) {
+	border: 1px solid var(--ol-border-color);
+	background: initial;
+}
+
+#message-recipients .highlight h2 {
+	color: var(--heading-font-color);
+}
+
+#message-recipients .highlight .highlight-meta {
+	color: var(--body-font-color);
+	margin-top: 2px;
+}
+
+#message-recipients .highlight .highlight-meta a {
+	font-weight: 500;
+}
+
+#message-recipients a.button {
+	font-size: 14px;
+	font-weight: 500;
+	border: 1px solid var(--ol-border-color);
+	display: inline-flex;
+	align-items: center;
+}
+
+#message-recipients a.button.confirm {
+	border: none;
+	color: #fff;
+	background-color: var(--primary-accent-color);
+}
+
+#message-thread .message-metadata a {
+	color: var(--heading-font-color);
+	font-weight: 500;
+}
+
+#message-thread .message-metadata a:hover {
+	color: var(--primary-accent-color);
+}
+
+#message-thread .message-metadata .activity {
+	display: block;
+	color: var(--body-font-color);
+	margin-top: 6px;
+	font-size: 10px;
+	font-weight: 500;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+}
+
+#message-thread .message-content {
+	color: var(--body-font-color);
+}
+
+#send-reply .emojionearea .emojionearea-editor,
+#send-reply textarea {
+	border: 1px solid var(--ol-border-color);
+}
+
+#send-reply #send_reply_button {
+	font-size: 14px;
+	font-weight: 700;
+	text-transform: initial;
+}
+
+
+.ac_results li {
+	font-size: 14px;
+}
+
+ul.acfb-holder li.friend-tab {
+	font-size: 14px;
+	background: #fff;
+	border: 1px solid var(--ol-border-color);
+}
+
+ul.acfb-holder li.friend-tab a {
+	color: var(--body-font-color);
+	font-weight: 500;
+}
+
+li.friend-tab span.p {
+	color: var(--body-font-color);
+	font-weight: 500;
+}
+
+.youzify_membership_checkbox_field input {
+	-ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=0)";
+}
+
+.youzify_membership_checkbox_field .youzify_field_indication {
+	border: 1px solid var(--ol-border-color);
+	transition: all .3s ease;
+	border-radius: 3px;
+}
+
+.youzify_membership_checkbox_field input:checked ~ .youzify_field_indication {
+	background-color: var(--primary-accent-color);
+	border-color: var(--primary-accent-color);
+}
+
+.youzify_membership_checkbox_field .youzify_field_indication:after {
+	top: 5px;
+	left: 8px;
+	border-color: #fff;
+}
+
+.youzify table .youzify_membership_checkbox_field .youzify_field_indication:after {
+	top: 4px;
+	left: 8px;
+}
+
+.youzify .thread-sender .thread-from .from {
+	font-size: 14px;
+	font-weight: 500;
+}
+
+.youzify .thread-sender .thread-from .from a {
+	color: var(--heading-font-color);
+}
+
+.youzify .thread-sender .thread-from .activity {
+	color: var(--body-font-color);
+}
+
+.youzify .thread-info a {
+	color: var(--heading-font-color);
+	font-size: 14px;
+	font-weight: 500;
+}
+
+.youzify .thread-info .thread-excerpt {
+	color: var(--body-font-color);
+	font-size: 14px;
+	margin-top: 3px;
+}
+
+.youzify .thread-sender .thread-avatars .youzify-more-recipients {
+	color: var(--body-font-color);
+	font-weight: 500;
+}
+
+#buddypress a.message-action-star,
+#buddypress a.message-action-unstar {
+	color: inherit;
+}
+
+.youzify-quick-buttons .youzify-button-item i,
+.youzify-quick-buttons .youzify-button-item span {
+	color: var(--ol-icon-color);
+	transition: all .3s ease;
+}
+
+.youzify-quick-buttons .youzify-button-item i:hover,
+.youzify-quick-buttons .youzify-button-item span:hover {
+	color: var(--primary-accent-color);
+}
+
+.youzify-quick-buttons .youzify-button-item .youzify-button-count {
+	font-weight: 500;
+}
+
+.youzify-quick-buttons .youzify-notification-btn .youzify-button-count {
+
+	background-color: var(--primary-accent-color);
+}
+
+.youzify-quick-buttons .youzify-notification-btn .youzify-button-count:hover {
+	opacity: 1;
+}
+
+.youzify-quick-buttons .youzify-messages-btn .youzify-button-count {
+	background-color: var(--third-accent-color);
+}
+
+.youzify-quick-buttons .youzify-messages-btn .youzify-button-count:hover {
+	opacity: 1;
+}
+
+.youzify-quick-buttons .youzify-friends-btn .youzify-button-count {
+	opacity: .85;
+
+	background-color: var(--secondary-accent-color);
+}
+
+.youzify-quick-buttons .youzify-friends-btn .youzify-button-count:hover {
+	opacity: 1;
+}
+
+#youzify .youzify select {
+	background-color: var(--body-bg-color);
+	padding-left: 15px;
+	padding-right: 10px;
+	font-size: 14px;
+	color: var(--heading-font-color);
+	font-weight: 500;
+}
+
+#youzify .youzify select.rtm-form-select.privacy {
+	padding-top: 0;
+	padding-bottom: 0;
+}
+
+#youzify .youzify select[multiple=multiple] option[selected=selected] {
+	font-weight: 500;
+}
+
+.mute #youzify-members-list .youzify-user-data,
+.mute #youzify-members-list .youzify-user-data .youzify-user-actions a {
+	border-radius: 3px;
+}
+
+.mute #youzify-members-list .youzify-user-data .youzify-item-avatar img {
+	border-radius: 100%;
+}
+
+.youzify-msg-form-item textarea,
+#send-reply #send_reply_button,
+#sitewide-notice #message button,
+.youzify-msg-form-item input[type="text"]:not(.search),
+.youzify-msg-form-item .emojionearea .emojionearea-editor,
+.item-list-tabs #search-message-form #messages_search,
+.item-list-tabs #search-message-form #messages_search_submit {
+	font-family: inherit;
+}
+
+.youzify div.item-list-tabs li#activity-filter-select .youzify-activity-show-filter i {
+	background-color: var(--third-accent-color);
+	color: #fff;
+}
+
+.youzify div.item-list-tabs li.youzify-activity-show-search .youzify-activity-show-search-form i {
+	background-color: var(--secondary-accent-color) !important;
+}
+
+.youzify div.item-list-tabs li .youzify-dropdown-area {
+	z-index: 999999;
+	top: calc(100% + 20px);
+}
+
+#youzify-wall-nav .item-list-tabs li#activity-filter-select label,
+#youzify-wall-nav .item-list-tabs li.youzify-activity-show-search label {
+	background-color: var(--secondary-accent-color) !important;
+}
+
+@media screen and (max-width: 1024px) {
+	.youzify:not(.youzify-group) .item-list-tabs:not(.activity-type-tabs-subnav) ul li.last {
+		margin-top: 10px;
+	}
+}
+
+@media screen and (max-width: 475px) {
+	#youzify .youzify select.rtm-form-select.privacy {
+		display: block;
+		width: 100%;
+		padding: 15px;
+		margin-top: 10px;
+	}
+
+	.follows .youzify #youzify-members-list .youzify-user-actions,
+	.follows .youzify #youzify-members-list .youzify-user-actions a,
+	.follows .youzify #youzify-members-list .youzify-user-actions div,
+	.item-list-tabs #members-order-select,
+	.my-friends .youzify #friend-list .action,
+	.my-friends .youzify #friend-list .action a,
+	.my-friends .youzify #friend-list li,
+	.my-friends .youzify #youzify-members-list .youzify-user-actions,
+	.my-friends .youzify #youzify-members-list .youzify-user-actions a,
+	.my-friends .youzify #youzify-members-list .youzify-user-actions div,
+	.my-friends .youzify #youzify-members-list li .youzify-user-data {
+		display: block;
+	}
+
+	.mute #youzify-members-list .youzify-user-data .youzify-item-avatar {
+		margin-right: 8px;
+	}
+
+	.my-groups .youzify #youzify-groups-list .action {
+		border-top: 1px solid var(--ol-border-color);
+	}
+
+	.mute #youzify-members-list .youzify-user-data,
+	.mute #youzify-members-list .youzify-user-data .youzify-user-actions,
+	.mute #youzify-members-list .youzify-user-data .youzify-user-actions div {
+		display: block;
+	}
+
+	.mute #youzify-members-list .youzify-user-data .youzify-user-actions a,
+	.my-friends .youzify #youzify-members-list .youzify-user-actions a,
+	.follows .youzify #youzify-members-list .youzify-user-actions a,
+	.my-friends .youzify #friend-list .action a {
+		display: flex;
+	}
+
+	.my-account .item-list-tabs #members-order-select {
+		border-top: 1px solid var(--ol-border-color);
+	}
+
+	.my-friends .youzify #friend-list .action,
+	.follows .youzify #youzify-members-list .youzify-user-actions,
+	.my-friends .youzify #youzify-members-list .youzify-user-actions,
+	.mute #youzify-members-list .youzify-user-data .youzify-user-actions {
+		border-top: 1px solid var(--ol-border-color);
+	}
+
+	.mute #youzify-members-list .youzify-user-data .youzify-user-actions a {
+		margin: 0;
+		padding: 15px;
+	}
+
+	.my-friends .youzify #youzify-members-list .youzify-user-actions .mute-button a {
+		margin-top: 15px;
+	}
+
+	.mute #youzify-members-list .youzify-user-data .youzify-user-actions a {
+		margin-top: 12px;
+	}
+
+	.mute #youzify-members-list .youzify-user-data {
+		padding: 20px;
+	}
+
+	.mute #youzify-members-list .youzify-user-data .youzify-user-actions {
+		margin-top: 20px;
+		padding-top: 20px;
+	}
+}

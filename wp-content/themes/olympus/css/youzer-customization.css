@@ -1,0 +1,350 @@
+/*------------- #YOUZER CUSTOMIZATION --------------*/
+.olympus-theme button[type="submit"]:not(.btn-lg) {
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -ms-flex-align: center;
+      align-items: center;
+  -ms-flex-pack: center;
+      justify-content: center;
+  border: none; }
+
+.olympus-theme #youzify-groups-list, .olympus-theme #youzify-members-directory {
+  max-width: 100%; }
+
+.olympus-theme .youzify .lp-prepost-wrap .lp-preview-title {
+  color: var(--heading-font-color); }
+
+.olympus-theme .lp-preview-canonical-url {
+  color: var(--heading-font-color); }
+
+.olympus-theme .lp-preview-no-thubmnail-text span {
+  top: 2px;
+  position: relative; }
+
+.olympus-theme .lp-preview-description {
+  color: #888da8; }
+
+.olympus-theme .youzify .ui-block div.item-list-tabs {
+  margin-bottom: 0; }
+
+.olympus-theme .lp-prepost:hover .lp-button-cancel {
+  opacity: 1 !important; }
+
+.olympus-theme .youzify .lp-button-cancel i {
+  line-height: 25px; }
+
+.olympus-theme .lp-button-cancel {
+  padding: 0 !important;
+  top: 10px !important;
+  right: 10px !important;
+  width: 25px !important;
+  border: none !important;
+  height: 25px !important;
+  line-height: 18px !important;
+  border-radius: 100% !important;
+  background-color: #f6f6f6 !important; }
+
+.olympus-theme .lp-preview-thubmnail-buttons button {
+  padding: 0 !important;
+  width: 20px;
+  height: 20px;
+  border: none !important;
+  background: #eee !important;
+  border-radius: 2px !important;
+  line-height: 20px !important; }
+
+.olympus-theme .youzify-loading .youzify_msg.wait_msg .youzify-msg-icon {
+  background-color: transparent; }
+
+.olympus-theme table > thead > tr > th,
+.olympus-theme table > tbody > tr > th,
+.olympus-theme table > tfoot > tr > th,
+.olympus-theme table > thead > tr > td,
+.olympus-theme table > tbody > tr > td,
+.olympus-theme table > tfoot > tr > td {
+  vertical-align: middle; }
+  .olympus-theme table > thead > tr > th.notification-actions,
+  .olympus-theme table > tbody > tr > th.notification-actions,
+  .olympus-theme table > tfoot > tr > th.notification-actions,
+  .olympus-theme table > thead > tr > td.notification-actions,
+  .olympus-theme table > tbody > tr > td.notification-actions,
+  .olympus-theme table > tfoot > tr > td.notification-actions {
+    text-align: center; }
+
+.olympus-theme input.button {
+  width: auto; }
+
+.olympus-theme .youzify .activity-header .time-since,
+.olympus-theme .youzify .activity-header a.activity-time-since span {
+  color: var(--heading-font-color);
+  font-size: 12px;
+  margin-top: 8px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none; }
+  .olympus-theme .youzify .activity-header .time-since:hover,
+  .olympus-theme .youzify .activity-header a.activity-time-since span:hover {
+    color: var(--primary-accent-color); }
+
+.olympus-theme.buddypress #content {
+  margin: 0;
+  z-index: 1; }
+
+.olympus-theme #bbpress-forums li.bbp-header {
+  background-color: var(--secondary-accent-color); }
+
+.olympus-theme .editfield .wp-editor-wrap button[type="button"] {
+  background-color: transparent;
+  padding: 4px 6px; }
+  .olympus-theme .editfield .wp-editor-wrap button[type="button"].wp-switch-editor {
+    padding: 3px 8px 4px; }
+
+.olympus-theme .quicktags-toolbar,
+.olympus-theme div.mce-toolbar-grp {
+  border-bottom: 1px solid var(--ol-border-color);
+  background: var(--body-bg-color); }
+
+.olympus-theme .html-active button[type="button"].switch-html,
+.olympus-theme .tmce-active button[type="button"].switch-tmce,
+.olympus-theme button[type="button"].wp-switch-editor {
+  background: var(--body-bg-color);
+  padding: 3px 8px;
+  opacity: 1;
+  border-radius: 5px 5px 0 0;
+  color: var(--heading-font-color); }
+
+.olympus-theme input.cmn-toggle-round-flat:checked + label {
+  background-color: var(--primary-accent-color); }
+
+.olympus-theme input.cmn-toggle-round-flat:checked + label::after {
+  background-color: var(--primary-accent-color); }
+
+.olympus-theme #youzify-directory-search-box form input[type=submit] {
+  padding: 0 15px;
+  background-color: var(--primary-accent-color); }
+
+.olympus-theme.page-has-header-social .youzify-settings-area {
+  display: none !important;
+  opacity: 0;
+  visibility: hidden; }
+
+.olympus-theme .youzify-profile-navmenu .youzify-navbar-item.youzify-active-menu {
+  border-right-color: var(--ol-border-color) !important;
+  border-left-color: var(--primary-accent-color) !important; }
+
+.olympus-theme #logy_signup_form .radio label .field-visibility-text {
+  position: relative;
+  left: auto;
+  top: -6px; }
+
+.olympus-theme #logy_signup_form .radio label {
+  padding-left: 35px; }
+
+.olympus-theme #logy_signup_form .field_type_datebox .radio label {
+  display: block;
+  margin-left: 0; }
+
+.olympus-theme .youzify-profile-navmenu > li,
+.olympus-theme .youzify-profile-navmenu > .youzify-navbar-item {
+  border-right: 1px solid var(--ol-border-color) !important; }
+
+.olympus-theme .youzify-profile-navmenu > li#home-groups-li {
+  border-left: 1px solid var(--ol-border-color) !important; }
+
+.olympus-theme .widget.buddypress .item-options,
+.olympus-theme .widget.buddypress .item-list {
+  padding: 0 25px;
+  margin: 15px 0; }
+
+.olympus-theme .youzify .yzpr-no-reaction i {
+  color: var(--ol-icon-color); }
+
+.olympus-theme .youzify .acomment-options .yzpr-reacto-post,
+.olympus-theme .youzify .activity-meta .yzpr-reacto-post {
+  font-size: 12px;
+  color: #888da8; }
+
+.olympus-theme .bp-messages-wrap .taggle_list .taggle .close {
+  color: var(--primary-accent-color);
+  top: 2px;
+  right: 5px; }
+
+.olympus-theme .mce-btn button {
+  padding: 4px 6px !important;
+  font-size: 14px !important;
+  line-height: 20px !important;
+  *line-height: 16px !important;
+  cursor: pointer !important;
+  color: #595959 !important;
+  text-align: center !important;
+  overflow: visible !important;
+  -webkit-appearance: none !important;
+  background-color: transparent !important; }
+
+.olympus-theme .youzify-media-filter .youzify-filter-item .youzify-filter-content {
+  background-color: var(--secondary-accent-color);
+  color: #fff; }
+
+.olympus-theme .youzify-media-filter .youzify-filter-item .youzify-filter-content.loading i {
+  animation: none; }
+
+.olympus-theme .youzify-media-filter .youzify-filter-item .youzify-current-filter {
+  background-color: var(--third-accent-color); }
+
+.olympus-theme #rtmedia_create_new_album {
+  padding: 1rem 3.5rem;
+  font-size: .75rem;
+  line-height: 1.5;
+  border-radius: .3rem;
+  display: inline-block;
+  text-align: center;
+  vertical-align: middle;
+  border: none;
+  color: #fff;
+  outline: none;
+  transition: all .15s ease-in-out;
+  font-weight: 700;
+  opacity: .9; }
+
+.olympus-theme .youzify-media-widget .youzify-media-view-all {
+  color: #fff;
+  background: #1ed760; }
+
+.olympus-theme .youzify-media-no-items {
+  background-color: var(--ol-card-bg-color);
+  color: var(--heading-font-color); }
+
+.olympus-theme #bbpress-forums ul.topic .bbp-topic-title .bbp-attachments-count {
+  float: none;
+  display: inline-block;
+  vertical-align: middle; }
+
+.olympus-theme #bbpress-forums .bbp-attachments-count + .youzify-forums-topic-item {
+  display: inline-block;
+  vertical-align: middle; }
+
+.olympus-theme #bbpress-forums .bbp-attachments-count + .youzify-forums-topic-item .youzify-forums-topic-head {
+  width: auto; }
+
+.olympus-theme .d4p-attachment-addfile {
+  background-color: var(--secondary-accent-color);
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -ms-flex-align: center;
+      align-items: center;
+  -ms-flex-pack: center;
+      justify-content: center;
+  border: none;
+  width: auto;
+  font-weight: 700;
+  opacity: .85;
+  padding: .8rem 2.1rem;
+  min-height: 45px;
+  border-radius: 3px;
+  margin-bottom: 15px;
+  color: #fff; }
+
+.olympus-theme .bbp-attachments-form input[type="file"] {
+  border: none;
+  padding: 0; }
+
+.olympus-theme .youzify-media-box {
+  background-color: var(--ol-border-color); }
+
+.olympus-theme.bbpress #content {
+  margin-top: 0;
+  margin-bottom: 0; }
+
+.olympus-theme #youzify-members-directory .bps_filters {
+  padding: 15px 20px;
+  margin: 0 17.5px 35px;
+  background-color: #fff; }
+  @media (max-width: 768px) {
+    .olympus-theme #youzify-members-directory .bps_filters {
+      margin: 0 0 25px 0; } }
+
+.olympus-theme #youzify-members-directory .bps-form {
+  padding: 25px 20px;
+  margin: 0 17.5px 35px;
+  background-color: #fff; }
+  @media (max-width: 768px) {
+    .olympus-theme #youzify-members-directory .bps-form {
+      margin: 0 0 25px 0; } }
+
+.olympus-theme .youzify-media-filter .youzify-filter-item .youzify-filter-content:not(.youzify-current-filter):hover i {
+  color: var(--primary-accent-color); }
+
+.olympus-theme .youzify-members-directory-shortcode #youzify-members-list {
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap; }
+
+.youzify-hdr-v1 .youzify-cover-content .youzify-inner-content,
+#youzify-profile-navmenu .youzify-inner-content,
+.youzify-vertical-layout .youzify-content,
+.youzify .youzify-boxed-navbar,
+.youzify .wild-content,
+#youzify-members-directory,
+#youzify-groups-list,
+.youzify-page-main-content,
+.youzify-header-content,
+.youzify-cover-content {
+  max-width: 1300px; }
+
+.youzify-column-content .widget_media_video .mejs-inner iframe{
+  max-width: 100%;
+}
+
+.youzify-account-verified {
+  background-color: #08ddc1; }
+
+.youzify-page {
+  background-color: var(--body-bg-color); }
+
+.youzify #activity-stream .ac-form textarea{
+  height: 50px !important;
+}
+a.youzify-profile-login {
+  margin-bottom: 0;
+}
+
+/*------------- Responsive mode styles --------------*/
+@media (max-width: 1350px) {
+  .olympus-theme .youzify-profile-navmenu > li:first-child,
+  .olympus-theme .youzify-profile-navmenu > .youzify-navbar-item:first-child {
+    border-left: 1px solid var(--ol-border-color) !important; }
+  .olympus-theme .youzify-profile-navmenu > li,
+  .olympus-theme .youzify-profile-navmenu > .youzify-navbar-item {
+    border-bottom: 1px solid var(--ol-border-color); } }
+
+@media (max-width: 768px) {
+  .olympus-theme .youzify-profile-navmenu > li,
+  .olympus-theme .youzify-profile-navmenu > .youzify-navbar-item {
+    border-right: none !important; }
+  .olympus-theme .youzify-profile-navmenu > li#home-groups-li:first-child,
+  .olympus-theme .youzify-profile-navmenu > li:first-child {
+    border-left: 4px solid transparent; }
+  .olympus-theme .youzify-profile-navmenu > .youzify-navbar-item:first-child {
+    border-left: 4px solid transparent !important; }
+  .olympus-theme .youzify-profile-navmenu > li,
+  .olympus-theme .youzify-profile-navmenu > .youzify-navbar-item {
+    border-bottom: none; }
+  .olympus-theme .youzify .activity-meta .youzify-post-reactors-list,
+  .olympus-theme.rtl .youzify .activity-meta .youzify-post-reactors-list {
+    position: relative;
+    left: initial;
+    top: initial;
+    right: initial;
+    display: block;
+    float: none;
+    overflow: hidden;
+    transform: initial;
+    padding: 10px 0; }
+  .youzify .activity-meta .youzify-post-reactors-list a {
+    float: none; }
+  .rtl .youzify .activity-meta .youzify-post-reactors-list,
+  .youzify .activity-meta .youzify-post-reactors-list {
+    overflow: visible; }
+  .olympus-theme.not-logged-in .youzify .activity-meta a.youzify-share-button {
+    margin-left: 0; } }

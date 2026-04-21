@@ -1,0 +1,265 @@
+.youzify-head-content .youzify-head-username,
+.youzify-head-content h2 {
+	color: var(--heading-font-color);
+}
+
+.youzify-head-content h3 {
+	font-size: 14px;
+}
+
+.youzify-head-content .youzify-head-meta {
+	font-size: 14px;
+}
+.youzify-author{
+	background-color: var(--ol-card-bg-color);
+}
+
+.youzify-author-box-widget, .youzify-post-author-box-widget, .youzify-smart-author-box-widget{
+	border-color: var(--ol-border-color);
+}
+.youzify-wp-author-widget ul {
+	padding: 0;
+}
+
+.youzify-head-content .youzify-head-meta,
+.youzify-head-content .youzify-head-meta a,
+.youzify-head-content .youzify-head-meta a:hover {
+	color: var(--body-font-color);
+}
+
+.youzify-author .youzify-social-buttons .youzify-follow-message-button .follow-button a {
+	background-color: var(--third-accent-color);
+	border-radius: 3px;
+}
+
+.youzify-author .youzify-social-buttons .follow-button a,
+.youzify-author .youzify-social-buttons .friendship-button a,
+.youzify-author .youzify-social-buttons .message-button a {
+	font-size: 14px;
+	font-weight: 500;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.youzify-social-buttons .follow-button a,
+.youzify-social-buttons .friendship-button a,
+.youzify-social-buttons .message-button a {
+	font-size: 14px;
+	font-weight: 500;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.youzify-author .youzify-social-buttons .follow-button a {
+	color: #fff;
+}
+
+.youzify-author .youzify-button {
+	font-size: 14px;
+	font-weight: 500;
+}
+
+.youzify-author .youzify-social-buttons .youzify-follow-message-button .youzify-send-message {
+	color: #fff;
+	border: none;
+}
+
+.youzify-social-buttons .youzify-follow-message-button .message-button .youzify-send-message {
+	border: none;
+}
+
+.youzify-author .youzify-user-ratings-details .youzify-user-ratings-rate,
+.youzify-author .youzify-user-ratings-details .youzify-user-ratings-total {
+	color: var(--body-font-color);
+}
+
+.youzify-author .youzify-use-borders li {
+	border-right: 1px solid var(--ol-border-color);
+}
+
+.youzify-author .youzify-user-statistics .youzify-snumber {
+	color: var(--heading-font-color);
+}
+
+.youzify-author .youzify-user-statistics .youzify-sdescription {
+	color: var(--body-font-color);
+	font-weight: 500;
+}
+
+.youzify-author-networks li a i,
+.youzify-header-networks li a i {
+	font-size: 18px;
+}
+
+.youzify .youzify-profile-header {
+	z-index: 9;
+}
+
+.youzify-icons-colorful li {
+	transition: all .3s ease;
+}
+
+.youzify-icons-silver li i {
+	background-color: var(--body-bg-color);
+	color: var(--ol-icon-color);
+}
+
+.youzify-hdr-v2 {
+	background-color: var(--ol-card-bg-color);
+}
+
+.youzify-author:not(.youzify-author-v6) .youzify-icons-no-bg i,
+.youzify-wg-networks.youzify-icons-no-bg i,
+.youzify-hdr-v2 .youzify-icons-no-bg i {
+	border: 1px solid var(--ol-border-color);
+}
+
+.youzify-author-v1 .youzify-header-cover {
+	border-radius: 2px 2px 0 0;
+}
+
+.youzify-head-content .youzify-head-meta,
+.youzify-user-statistics li h3,
+.youzify-head-content h2,
+.youzify-usermeta li span,
+.youzify-head-content h3,
+.youzify-account-menu a,
+.youzify-author-infos p,
+.youzify-name h2 {
+	font-family: inherit;
+}
+
+.youzify-header-pattern .youzify-header-cover:after {
+	background-image: url(../../images/dotted-bg.png);
+}
+
+.youzify-photo-border {
+	border: 6px solid transparent;
+	background-color: white;
+}
+
+.youzify-name h2 {
+	font-weight: 500;
+}
+
+.youzify-usermeta li {
+	font-weight: 500;
+}
+
+.youzify-user-statistics li {
+	color: inherit;
+}
+
+.youzify-user-statistics .youzify-snumber {
+	font-family: inherit;
+}
+
+.youzify-user-statistics .youzify-sdescription {
+	font-weight: 500;
+}
+
+.youzify-hdr-v1 .youzify-profile-photo {
+	height: 150px;
+	width: 150px;
+}
+
+.youzify-hdr-v1 .youzify-cover-content .youzify-inner-content {
+	max-width: 1300px;
+}
+
+.youzify-hdr-v2 .youzify-usermeta li span {
+	font-weight: 500;
+}
+
+.youzify-hdr-v2 .youzify-snumber {
+	color: var(--heading-font-color);
+}
+
+.youzify-hdr-v2 .youzify-sdescription {
+	color: var(--body-font-color);
+	font-weight: 400;
+}
+
+.youzify-hdr-v3 .youzify-inner-content:after {
+	background-image: url(../../images/dotted-bg.png);
+}
+
+.youzify-hdr-v7 .youzify-usermeta li span {
+	font-weight: 500;
+}
+
+.youzify-hdr-v7 .youzify-snumber {
+	color: var(--body-font-color);
+}
+
+.youzify-hdr-v2 .youzify-user-statistics .youzify-sdescription,
+.youzify-hdr-v7 .youzify-user-statistics .youzify-sdescription {
+	font-weight: 500;
+}
+
+.youzify-left-sidebar-layout .youzify-author,
+.youzify-right-sidebar-layout .youzify-author {
+	margin-bottom: 0;
+}
+
+.youzify-hdr-v2 .youzify-user-ratings-details,
+.youzify-hdr-v7 .youzify-user-ratings-details {
+	margin-top: 15px;
+}
+
+/**
+ * Media Query
+ */
+@media screen and (min-width: 769px) and (max-width: 1400px) {
+	/* Header Mobile CSS */
+	.youzify-cover-content {
+		padding: 0 35px;
+	}
+
+	.youzify-hdr-v3 .youzify-cover-content {
+		padding: 0;
+	}
+
+	/* Header Version 1 */
+	.youzify-hdr-v1 .youzify-cover-content .youzify-user-statistics {
+		padding-right: 35px;
+	}
+
+	/* Header Version 7 */
+	.youzify-hdr-v7 .youzify-header-head {
+		left: 220px;
+	}
+
+	.youzify-hdr-v7 .youzify-user-statistics {
+		padding-right: 25px;
+	}
+
+	/* Header Version 8 */
+	.youzify-hdr-v2 .youzify-header-networks {
+		padding-left: 225px;
+	}
+
+	.youzify-hdr-v2 .youzify-user-statistics {
+		padding-right: 25px;
+	}
+}
+
+@media screen and (max-width: 768px) {
+	.youzify .youzify-boxed-navbar {
+		width: 93%;
+	}
+
+	.rtl .youzify-hdr-v2 .youzify-header-networks,
+	.youzify-hdr-v2 .youzify-header-networks {
+		padding: 15px 0;
+		border-bottom: 1px solid var(--ol-border-color);
+	}
+
+	.rtl .youzify-hdr-v7 .youzify-header-head,
+	.youzify-hdr-v7 .youzify-header-head {
+		border-bottom: 1px solid var(--ol-border-color);
+	}
+}
+

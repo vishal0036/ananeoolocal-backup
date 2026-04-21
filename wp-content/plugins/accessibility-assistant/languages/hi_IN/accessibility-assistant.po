@@ -1,0 +1,3064 @@
+# Copyright (C) 2025 CartCoder
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Accessibility Assistant 1.3.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/accessibility-assistant\n"
+"POT-Creation-Date: 2025-06-02T12:23:15+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: hi_IN <hi_IN@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: accessibility-assistant\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+msgid "Accessibility Assistant"
+msgstr "सुलभता सहायक"
+
+#. Author of the plugin
+#: accessibility_assistant.php
+msgid "https://accessibility-assistant.cartcoders.com/"
+msgstr "https://accessibility-assistant.cartcoders.com/"
+
+#. Author URI of the plugin
+#: accessibility_assistant.php
+msgid ""
+"With Accessibility Assistant, blind and visually impaired people have the "
+"ease of access to become more independent and integration with the Digital "
+"world, which replicates their daily lives"
+msgstr ""
+"सुलभता सहायक के साथ, नेत्रहीन और दृष्टिबाधित लोगों को अधिक स्वतंत्र होने और "
+"डिजिटल दुनिया के साथ एकीकरण की सुविधा मिलती है, जो उनके दैनिक जीवन को "
+"दर्शाता है"
+
+#: accessibility_assistant.php:194
+msgid "CartCoder"
+msgstr "कार्टकोडर"
+
+#: admin/accessibility_assistant_admin.php:9
+#: admin/accessibility_assistant_admin.php:10
+msgid "https://cartcoders.com/"
+msgstr "https://cartcoders.com/"
+
+#: admin/accessibility_assistant_admin.php:20
+#: admin/accessibility_assistant_admin.php:21 admin/languages-listing.php:96
+#: admin/languages-listing.php:99
+msgid "Please uninstall this plugin and reinstall it."
+msgstr "कृपया इस प्लगइन को अनइंस्टॉल करें और फिर से इंस्टॉल करें।"
+
+#: admin/accessibility_assistant_admin.php:30
+#: admin/accessibility_assistant_admin.php:31
+msgid "Accessibility"
+msgstr "सुलभता"
+
+#: admin/accessibility_assistant_admin.php:40
+#: admin/accessibility_assistant_admin.php:41 admin/plan-list.php:100
+#: admin/plan-list.php:103
+msgid "Languages"
+msgstr "भाषाएँ"
+
+#: admin/accessibility_assistant_admin.php:50
+#: admin/accessibility_assistant_admin.php:51
+msgid "Edit Languages"
+msgstr "भाषाएँ संपादित करें"
+
+#: admin/accessibility_dashboard.php:499
+msgid "Plan"
+msgstr "योजना"
+
+#: admin/accessibility_dashboard.php:502 admin/edit-language.php:477
+#: admin/languages-listing.php:89 admin/plan-list.php:93
+#: admin/user-guide.php:60
+msgid "User Guide"
+msgstr "उपयोगकर्ता गाइड"
+
+#: admin/accessibility_dashboard.php:510 admin/edit-language.php:483
+msgid "Accessibility Assistant Logo"
+msgstr "सुलभता सहायक लोगो"
+
+#: admin/accessibility_dashboard.php:510 admin/accessibility_dashboard.php:514
+#: admin/edit-language.php:483 admin/edit-language.php:486
+msgid "Accessibility by CartCoders"
+msgstr "कार्टकोडर्स द्वारा सुलभता"
+
+#: admin/accessibility_dashboard.php:616 admin/user-guide.php:416
+msgid "pages"
+msgstr "पृष्ठ"
+
+#: admin/accessibility_dashboard.php:626 admin/user-guide.php:424
+msgid "Settings"
+msgstr "सेटिंग्स"
+
+#: admin/accessibility_dashboard.php:636 admin/user-guide.php:432
+msgid "Widget Option"
+msgstr "विजेट विकल्प"
+
+#: admin/accessibility_dashboard.php:638
+msgid "Enable /Disable"
+msgstr "सक्षम/अक्षम करें"
+
+#: admin/accessibility_dashboard.php:642
+#, php-format
+msgid "Do you want to put as link?"
+msgstr "क्या आप इसे लिंक के रूप में रखना चाहते हैं?"
+
+#: admin/accessibility_dashboard.php:651 admin/user-guide.php:466
+msgid "Accessibility Assistance"
+msgstr "सुलभता सहायता"
+
+#: admin/accessibility_dashboard.php:655
+msgid "you can placed %s as link"
+msgstr "आप %s को लिंक के रूप में रख सकते हैं"
+
+#: admin/accessibility_dashboard.php:658 admin/user-guide.php:489
+#: admin/user-guide.php:490 admin/user-guide.php:536 admin/user-guide.php:547
+msgid "Choose Design"
+msgstr "डिज़ाइन चुनें"
+
+#: admin/accessibility_dashboard.php:661
+msgid "Default Design"
+msgstr "डिफ़ॉल्ट डिज़ाइन"
+
+#: admin/accessibility_dashboard.php:675 admin/user-guide.php:526
+msgid "Custom Design"
+msgstr "कस्टम डिज़ाइन"
+
+#: admin/accessibility_dashboard.php:679 admin/user-guide.php:484
+#: admin/user-guide.php:531
+msgid "Mobile View Design"
+msgstr "मोबाइल व्यू डिज़ाइन"
+
+#: admin/accessibility_dashboard.php:683 admin/accessibility_dashboard.php:707
+msgid "Position"
+msgstr "स्थिति"
+
+#: admin/accessibility_dashboard.php:686 admin/accessibility_dashboard.php:710
+msgid "Desktop Position"
+msgstr "डेस्कटॉप स्थिति"
+
+#: admin/accessibility_dashboard.php:689 admin/accessibility_dashboard.php:713
+msgid "Top Left"
+msgstr "ऊपर बाएँ"
+
+#: admin/accessibility_dashboard.php:692 admin/accessibility_dashboard.php:716
+#: admin/user-guide.php:487 admin/user-guide.php:534
+msgid "Top Right"
+msgstr "ऊपर दाएँ"
+
+#: admin/accessibility_dashboard.php:695 admin/accessibility_dashboard.php:719
+#: admin/user-guide.php:545 admin/user-guide.php:570
+msgid "Middle Left"
+msgstr "मध्य बाएँ"
+
+#: admin/accessibility_dashboard.php:698 admin/accessibility_dashboard.php:722
+#: admin/user-guide.php:571
+msgid "Middle Right"
+msgstr "मध्य दाएँ"
+
+#: admin/accessibility_dashboard.php:703 admin/user-guide.php:542
+msgid "Bottom Left"
+msgstr "नीचे बाएँ"
+
+#: admin/accessibility_dashboard.php:727 admin/user-guide.php:553
+msgid "Bottom Right"
+msgstr "नीचे दाएँ"
+
+#: admin/accessibility_dashboard.php:739
+msgid "Mobile Position"
+msgstr "मोबाइल स्थिति"
+
+#: admin/accessibility_dashboard.php:750
+msgid "Padding"
+msgstr "पैडिंग"
+
+#: admin/accessibility_dashboard.php:759 admin/edit-language.php:624
+#: admin/edit-language.php:625
+msgid "This will be only Works on Position for \"Bottom Left\" and \"Bottom Right\""
+msgstr "यह केवल \"नीचे बाएँ\" और \"नीचे दाएँ\" स्थिति के लिए काम करेगा"
+
+#: admin/accessibility_dashboard.php:767
+msgid "Enable/Disable Features"
+msgstr "सुविधाएँ सक्षम/अक्षम करें"
+
+#: admin/accessibility_dashboard.php:775
+msgid "Keyboard Nav"
+msgstr "कीबोर्ड नेविगेशन"
+
+#: admin/accessibility_dashboard.php:783
+msgid "Cursor"
+msgstr "कर्सर"
+
+#: admin/accessibility_dashboard.php:791 admin/edit-language.php:667
+#: admin/edit-language.php:668
+msgid "Saturation Modes"
+msgstr "संतृप्ति मोड"
+
+#: admin/accessibility_dashboard.php:799 admin/edit-language.php:680
+#: admin/edit-language.php:681
+msgid "Contrast"
+msgstr "कंट्रास्ट"
+
+#: admin/accessibility_dashboard.php:809
+msgid "Bigger Text"
+msgstr "बड़ा टेक्स्ट"
+
+#: admin/accessibility_dashboard.php:819
+msgid "Highlight Links"
+msgstr "लिंक हाइलाइट करें"
+
+#: admin/accessibility_dashboard.php:829
+msgid "Font Readability"
+msgstr "फॉन्ट पठनीयता"
+
+#: admin/accessibility_dashboard.php:839 admin/edit-language.php:720
+#: admin/edit-language.php:721
+msgid "Focus Mask"
+msgstr "फोकस मास्क"
+
+#: admin/accessibility_dashboard.php:849 admin/edit-language.php:724
+#: admin/edit-language.php:725
+msgid "Title Highlighting"
+msgstr "शीर्षक हाइलाइटिंग"
+
+#: admin/accessibility_dashboard.php:859 admin/edit-language.php:823
+#: admin/edit-language.php:824
+msgid "Text Enhancer"
+msgstr "टेक्स्ट एन्हांसर"
+
+#: admin/accessibility_dashboard.php:869 admin/edit-language.php:684
+#: admin/edit-language.php:685
+msgid "Image Alt Tooltip"
+msgstr "छवि वैकल्पिक टूलटिप"
+
+#: admin/accessibility_dashboard.php:879 admin/edit-language.php:688
+#: admin/edit-language.php:689
+msgid "Stop Animation"
+msgstr "एनिमेशन रोकें"
+
+#: admin/accessibility_dashboard.php:889 admin/edit-language.php:692
+#: admin/edit-language.php:693
+msgid "Word Spacing"
+msgstr "शब्द रिक्ति"
+
+#: admin/accessibility_dashboard.php:899
+msgid "Letter Spacing"
+msgstr "अक्षर रिक्ति"
+
+#: admin/accessibility_dashboard.php:909
+msgid "Line Height"
+msgstr "पंक्ति ऊंचाई"
+
+#: admin/accessibility_dashboard.php:919 admin/edit-language.php:835
+#: admin/edit-language.php:836
+msgid "Alignment"
+msgstr "संरेखण"
+
+#: admin/accessibility_dashboard.php:929 admin/edit-language.php:728
+msgid "Image/Video Hide"
+msgstr "छवि/वीडियो छिपाएं"
+
+#: admin/accessibility_dashboard.php:939 admin/edit-language.php:733
+msgid "Text Speech"
+msgstr "टेक्स्ट स्पीच"
+
+#: admin/accessibility_dashboard.php:949 admin/edit-language.php:738
+msgid "Adjust Text Colors"
+msgstr "टेक्स्ट रंग समायोजित करें"
+
+#: admin/accessibility_dashboard.php:959 admin/edit-language.php:748
+#: admin/edit-language.php:749
+msgid "Adjust Title Colors"
+msgstr "शीर्षक रंग समायोजित करें"
+
+#: admin/accessibility_dashboard.php:969 admin/edit-language.php:753
+#: admin/edit-language.php:754
+msgid "Adjust Background Colors"
+msgstr "पृष्ठभूमि रंग समायोजित करें"
+
+#: admin/accessibility_dashboard.php:979 admin/edit-language.php:758
+#: admin/edit-language.php:759
+msgid "Mute Sounds"
+msgstr "ध्वनि बंद करें"
+
+#: admin/accessibility_dashboard.php:989 admin/edit-language.php:763
+#: admin/edit-language.php:764
+msgid "Content Scaling"
+msgstr "सामग्री स्केलिंग"
+
+#: admin/accessibility_dashboard.php:999 admin/edit-language.php:768
+#: admin/edit-language.php:769
+msgid "GIF Hide"
+msgstr "GIF छिपाएं"
+
+#: admin/accessibility_dashboard.php:1009 admin/edit-language.php:773
+#: admin/edit-language.php:774
+msgid "Read Mode"
+msgstr "पठन मोड"
+
+#: admin/accessibility_dashboard.php:1019 admin/edit-language.php:778
+#: admin/edit-language.php:779
+msgid "Useful Links"
+msgstr "उपयोगी लिंक"
+
+#: admin/accessibility_dashboard.php:1029 admin/edit-language.php:783
+msgid "Highlight Hover"
+msgstr "होवर हाइलाइट"
+
+#: admin/accessibility_dashboard.php:1039
+msgid "Highlight Focus"
+msgstr "फोकस हाइलाइट"
+
+#: admin/accessibility_dashboard.php:1049 admin/edit-language.php:793
+#: admin/edit-language.php:794
+msgid "Big Black Cursor"
+msgstr "बड़ा काला कर्सर"
+
+#: admin/accessibility_dashboard.php:1059 admin/edit-language.php:798
+msgid "Profile Options"
+msgstr "प्रोफ़ाइल विकल्प"
+
+#: admin/accessibility_dashboard.php:1069 admin/edit-language.php:803
+msgid "Voice Navigation"
+msgstr "वॉइस नेविगेशन"
+
+#: admin/accessibility_dashboard.php:1080
+msgid "Talk & Type"
+msgstr "बोलें और टाइप करें"
+
+#: admin/accessibility_dashboard.php:1085
+msgid "Color Blind Options"
+msgstr "वर्णांधता विकल्प"
+
+#: admin/accessibility_dashboard.php:1091
+msgid "Color Schema"
+msgstr "रंग योजना"
+
+#: admin/accessibility_dashboard.php:1097
+msgid "Controller Background"
+msgstr "नियंत्रक पृष्ठभूमि"
+
+#: admin/accessibility_dashboard.php:1105 admin/edit-language.php:867
+#: admin/thanyou-popup.php:41
+msgid "Text and Layout Font"
+msgstr "टेक्स्ट और लेआउट फॉन्ट"
+
+#: admin/accessibility_dashboard.php:1117 admin/edit-language.php:877
+#: admin/languages-listing.php:271
+#, php-format
+msgid "Accent and Logo Elements"
+msgstr "एक्सेंट और लोगो तत्व"
+
+#: admin/accessibility_dashboard.php:1118 admin/edit-language.php:878
+#: admin/languages-listing.php:272
+msgid "Save"
+msgstr "सहेजें"
+
+#: admin/edit-language.php:20
+msgid "Have questions or need assistance? %s"
+msgstr "प्रश्न हैं या सहायता चाहिए? %s"
+
+#: admin/edit-language.php:30
+msgid "Contact us"
+msgstr "हमसे संपर्क करें"
+
+#: admin/edit-language.php:37
+msgid "Sorry, You can not update...."
+msgstr "क्षमा करें, आप अपडेट नहीं कर सकते...."
+
+#: admin/edit-language.php:44
+msgid "Keyboard should not be empty."
+msgstr "कीबोर्ड खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:51
+msgid "Big Cursor should not be empty."
+msgstr "बड़ा कर्सर खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:58
+msgid "Reading Guide Color should not be empty."
+msgstr "पठन गाइड रंग खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:65
+msgid "High saturation should not be empty."
+msgstr "उच्च संतृप्ति खाली नहीं होनी चाहिए।"
+
+#: admin/edit-language.php:72
+msgid "Low saturation should not be empty."
+msgstr "कम संतृप्ति खाली नहीं होनी चाहिए।"
+
+#: admin/edit-language.php:79
+msgid "Desaturate should not be empty."
+msgstr "विसंतृप्ति खाली नहीं होनी चाहिए।"
+
+#: admin/edit-language.php:86
+msgid "Invert Colors should not be empty."
+msgstr "रंग उलटना खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:93
+msgid "Dark Contrast should not be empty."
+msgstr "गहरा कंट्रास्ट खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:101
+msgid "Light Contrast should not be empty."
+msgstr "हल्का कंट्रास्ट खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:108
+msgid "Bigger Text should not be empty."
+msgstr "बड़ा टेक्स्ट खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:115
+msgid "Highlight Links should not be empty."
+msgstr "लिंक हाइलाइट खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:122
+msgid "Word Spacing should not be empty."
+msgstr "शब्द रिक्ति खाली नहीं होनी चाहिए।"
+
+#: admin/edit-language.php:129
+msgid "Letter Spacing should not be empty."
+msgstr "अक्षर रिक्ति खाली नहीं होनी चाहिए।"
+
+#: admin/edit-language.php:136
+msgid "Line Height should not be empty."
+msgstr "पंक्ति ऊंचाई खाली नहीं होनी चाहिए।"
+
+#: admin/edit-language.php:143
+msgid "Left Alignment should not be empty."
+msgstr "बायां संरेखण खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:150
+msgid "Alignment should not be empty."
+msgstr "संरेखण खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:157
+msgid "Center should not be empty."
+msgstr "केंद्र खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:164
+msgid "Readable Fonts should not be empty."
+msgstr "पठनीय फॉन्ट खाली नहीं होने चाहिए।"
+
+#: admin/edit-language.php:171
+msgid "Reading Mask should not be empty."
+msgstr "पठन मास्क खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:178
+msgid "Highlight Titles should not be empty."
+msgstr "शीर्षक हाइलाइट खाली नहीं होने चाहिए।"
+
+#: admin/edit-language.php:185
+msgid "Text Enhancer should not be empty."
+msgstr "टेक्स्ट एन्हांसर खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:192
+msgid "Image Alt Tooltip should not be empty."
+msgstr "छवि वैकल्पिक टूलटिप खाली नहीं होनी चाहिए।"
+
+#: admin/edit-language.php:199
+msgid "Text Colors should not be empty."
+msgstr "टेक्स्ट रंग खाली नहीं होने चाहिए।"
+
+#: admin/edit-language.php:213
+msgid "Title Colors should not be empty."
+msgstr "शीर्षक रंग खाली नहीं होने चाहिए।"
+
+#: admin/edit-language.php:220
+msgid "Background Colors should not be empty."
+msgstr "पृष्ठभूमि रंग खाली नहीं होने चाहिए।"
+
+#: admin/edit-language.php:227
+msgid "Mute Sounds should not be empty."
+msgstr "ध्वनि बंद करना खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:234
+msgid "Content Scaling should not be empty."
+msgstr "सामग्री स्केलिंग खाली नहीं होनी चाहिए।"
+
+#: admin/edit-language.php:241
+msgid "GIF Hide should not be empty."
+msgstr "GIF छिपाना खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:248
+msgid "Read Mode should not be empty."
+msgstr "पठन मोड खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:255
+msgid "Useful Links should not be empty."
+msgstr "उपयोगी लिंक खाली नहीं होने चाहिए।"
+
+#: admin/edit-language.php:262
+msgid "Highlight Hover should not be empty."
+msgstr "होवर हाइलाइट खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:269
+msgid "Highlight Focus should not be empty."
+msgstr "फोकस हाइलाइट खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:276
+msgid "Big Black Cursor should not be empty."
+msgstr "बड़ा काला कर्सर खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:283
+msgid "Profile Settings should not be empty."
+msgstr "प्रोफ़ाइल सेटिंग्स खाली नहीं होनी चाहिए।"
+
+#: admin/edit-language.php:290
+msgid "Voice Commands should not be empty."
+msgstr "वॉइस कमांड खाली नहीं होनी चाहिए।"
+
+#: admin/edit-language.php:297
+msgid "Talk and Type should not be empty."
+msgstr "बोलें और टाइप करें खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:304
+msgid "Color Blind should not be empty."
+msgstr "वर्णांधता खाली नहीं होनी चाहिए।"
+
+#: admin/edit-language.php:311
+msgid "Image Hide should not be empty."
+msgstr "छवि छिपाना खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:318
+msgid "Video Hide should not be empty."
+msgstr "वीडियो छिपाना खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:325
+msgid "Stop Animation should not be empty."
+msgstr "एनिमेशन रोकना खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:332
+msgid "Text Speech should not be empty."
+msgstr "टेक्स्ट स्पीच खाली नहीं होनी चाहिए।"
+
+#: admin/edit-language.php:339
+msgid "Accessibility Assistant should not be empty."
+msgstr "सुलभता सहायक खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:346
+msgid "Reset All should not be empty."
+msgstr "सभी रीसेट करना खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:423 admin/edit-language.php:445
+#: admin/edit-language.php:450
+msgid "Statement should not be empty."
+msgstr "विवरण खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:441
+msgid "Hide Interface should not be empty."
+msgstr "इंटरफेस छिपाना खाली नहीं होना चाहिए।"
+
+#: admin/edit-language.php:589
+msgid "Error!"
+msgstr "त्रुटि!"
+
+#: admin/edit-language.php:590
+msgid "Success!"
+msgstr "सफलता!"
+
+#: admin/edit-language.php:602
+#, php-format
+msgid "Language Controllers"
+msgstr "भाषा नियंत्रक"
+
+#: admin/edit-language.php:614
+msgid "Back"
+msgstr "वापस"
+
+#: admin/edit-language.php:620
+msgid "Set %s Default Language"
+msgstr "%s को डिफ़ॉल्ट भाषा के रूप में सेट करें"
+
+#: admin/edit-language.php:628 admin/edit-language.php:629
+msgid "Show Language"
+msgstr "भाषा दिखाएं"
+
+#: admin/edit-language.php:632 admin/edit-language.php:633
+msgid "Navigation and Interaction Controllers"
+msgstr "नेविगेशन और इंटरैक्शन नियंत्रक"
+
+#: admin/edit-language.php:639
+msgid "Big Cursor"
+msgstr "बड़ा कर्सर"
+
+#: admin/edit-language.php:643 admin/edit-language.php:644
+msgid "Reading Guide"
+msgstr "पठन गाइड"
+
+#: admin/edit-language.php:647 admin/edit-language.php:648
+msgid "Visual Customization Controllers"
+msgstr "विज़ुअल कस्टमाइज़ेशन नियंत्रक"
+
+#: admin/edit-language.php:651 admin/edit-language.php:652
+msgid "High Saturation"
+msgstr "उच्च संतृप्ति"
+
+#: admin/edit-language.php:655 admin/edit-language.php:656
+msgid "Low Saturation"
+msgstr "कम संतृप्ति"
+
+#: admin/edit-language.php:659 admin/edit-language.php:660
+msgid "Desaturate"
+msgstr "विसंतृप्ति"
+
+#: admin/edit-language.php:663 admin/edit-language.php:664
+msgid "Invert Colors"
+msgstr "रंग उलटें"
+
+#: admin/edit-language.php:676
+msgid "Dark Contrast"
+msgstr "गहरा कंट्रास्ट"
+
+#: admin/edit-language.php:696 admin/edit-language.php:697
+msgid "Light Contrast"
+msgstr "हल्का कंट्रास्ट"
+
+#: admin/edit-language.php:700 admin/edit-language.php:701
+msgid "Text Customization Controllers"
+msgstr "टेक्स्ट कस्टमाइज़ेशन नियंत्रक"
+
+#: admin/edit-language.php:704 admin/edit-language.php:705
+msgid "Left Alignment"
+msgstr "बायां संरेखण"
+
+#: admin/edit-language.php:708 admin/edit-language.php:709
+msgid "Right Alignment"
+msgstr "दायां संरेखण"
+
+#: admin/edit-language.php:712 admin/edit-language.php:713
+msgid "Center"
+msgstr "केंद्र"
+
+#: admin/edit-language.php:716 admin/edit-language.php:717
+msgid "Readable Fonts"
+msgstr "पठनीय फॉन्ट"
+
+#: admin/edit-language.php:729
+msgid "Reading Mask"
+msgstr "पठन मास्क"
+
+#: admin/edit-language.php:734
+msgid "Highlight Titles"
+msgstr "शीर्षक हाइलाइट करें"
+
+#: admin/edit-language.php:739
+msgid "Text Colors"
+msgstr "टेक्स्ट रंग"
+
+#: admin/edit-language.php:784
+msgid "Title Colors"
+msgstr "शीर्षक रंग"
+
+#: admin/edit-language.php:788 admin/edit-language.php:789
+msgid "Background Colors"
+msgstr "पृष्ठभूमि रंग"
+
+#: admin/edit-language.php:799
+msgid "Bigblack Cursor"
+msgstr "बड़ा काला कर्सर"
+
+#: admin/edit-language.php:804
+msgid "Profile Settings"
+msgstr "प्रोफ़ाइल सेटिंग्स"
+
+#: admin/edit-language.php:811
+msgid "Talk And Type"
+msgstr "बोलें और टाइप करें"
+
+#: admin/edit-language.php:815 admin/edit-language.php:816
+msgid "Color Blind"
+msgstr "वर्णांधता"
+
+#: admin/edit-language.php:819 admin/edit-language.php:820
+msgid "Media Control"
+msgstr "मीडिया नियंत्रण"
+
+#: admin/edit-language.php:831
+msgid "Image Hide"
+msgstr "छवि छिपाएं"
+
+#: admin/edit-language.php:843
+msgid "Video Hide"
+msgstr "वीडियो छिपाएं"
+
+#: admin/edit-language.php:851 admin/edit-language.php:852
+msgid "Speech Support"
+msgstr "स्पीच सपोर्ट"
+
+#: admin/edit-language.php:855 admin/edit-language.php:856
+msgid "Utility Settings"
+msgstr "उपयोगिता सेटिंग्स"
+
+#: admin/edit-language.php:859 admin/edit-language.php:860
+msgid "Reset all"
+msgstr "सभी रीसेट करें"
+
+#: admin/installation-popup.php:12
+msgid "Statement"
+msgstr "कथन"
+
+#: admin/installation-popup.php:15
+msgid "Hide Interface"
+msgstr "इंटरफेस छिपाएं"
+
+#: admin/installation-popup.php:16
+msgid "Welcome Banner Image"
+msgstr "स्वागत बैनर छवि"
+
+#: admin/installation-popup.php:20
+msgid "Welcome to Accessibility by CartCoders"
+msgstr "कार्टकोडर्स द्वारा सुलभता में आपका स्वागत है"
+
+#: admin/installation-popup.php:24
+#, php-format
+msgid ""
+"Thanks for choosing our app! We're here to help make your website accessible"
+" to everyone."
+msgstr ""
+"हमारा ऐप चुनने के लिए धन्यवाद! हम आपकी वेबसाइट को सभी के लिए सुलभ बनाने में "
+"आपकी मदद करने के लिए यहां हैं।"
+
+#: admin/installation-popup.php:30
+msgid "Let's start by choosing a plan that fits your needs."
+msgstr "आइए आपकी आवश्यकताओं के अनुसार एक योजना चुनकर शुरू करें।"
+
+#. translators: %1$s: opening bold tag, %2$s: closing bold tag
+#: admin/installation-popup.php:34
+#, php-format
+msgid ""
+"Enjoy a %1$s5-day free trial%2$s with access to the selected plan's "
+"features:"
+msgstr ""
+"चयनित योजना की सुविधाओं के साथ %1$s5-दिन की निःशुल्क परीक्षण अवधि%2$s का "
+"आनंद लें:"
+
+#. translators: %1$s: opening bold tag, %2$s: closing bold tag
+#: admin/installation-popup.php:37
+#, php-format
+msgid "We have an Exciting Offer for you:"
+msgstr "हमारे पास आपके लिए एक रोमांचक ऑफर है:"
+
+#: admin/installation-popup.php:43
+msgid ""
+"Get a %1$s29%% discount%2$s on a yearly subscription when you select the "
+"%1$sProfessional Plan.%2$s"
+msgstr ""
+"जब आप %1$sप्रोफेशनल प्लान%2$s चुनते हैं तो वार्षिक सदस्यता पर %1$s29%% "
+"छूट%2$s प्राप्त करें"
+
+#: admin/installation-popup.php:50 admin/thanyou-popup.php:53
+#, php-format
+msgid ""
+"Get a %1$s40%% discount%2$s on a yearly subscription when you select the "
+"%1$sPremium Plan.%2$s"
+msgstr ""
+"जब आप %1$sप्रीमियम प्लान%2$s चुनते हैं तो वार्षिक सदस्यता पर %1$s40%% "
+"छूट%2$s प्राप्त करें"
+
+#: admin/installation-popup.php:52 admin/thanyou-popup.php:55
+#: admin/user-guide.php:67 admin/user-guide.php:70
+msgid "Let's Go"
+msgstr "चलिए शुरू करें"
+
+#: admin/languages-listing.php:86
+msgid ""
+"If you need further assistance, please contact us at %1$s. You can also "
+"check our %2$s for more information."
+msgstr ""
+"यदि आपको और सहायता की आवश्यकता है, तो कृपया %1$s पर हमसे संपर्क करें। अधिक "
+"जानकारी के लिए आप हमारे %2$s भी देख सकते हैं।"
+
+#: admin/languages-listing.php:96 admin/plan-list.php:100
+#: admin/user-guide.php:67
+msgid "Usage Guide"
+msgstr "उपयोग गाइड"
+
+#: admin/languages-listing.php:195
+msgid "CartCoders Logo"
+msgstr "कार्टकोडर्स लोगो"
+
+#: admin/languages-listing.php:202
+msgid "Pages"
+msgstr "पृष्ठ"
+
+#: admin/languages-listing.php:203
+msgid "Manage Languages"
+msgstr "भाषाएँ प्रबंधित करें"
+
+#: admin/languages-listing.php:204
+msgid "Name"
+msgstr "नाम"
+
+#: admin/languages-listing.php:205
+msgid "Code"
+msgstr "कोड"
+
+#: admin/languages-listing.php:206
+msgid "Default"
+msgstr "डिफ़ॉल्ट"
+
+#. translators: %s: language name (e.g. English, French)
+#: admin/languages-listing.php:219
+#, php-format
+msgid "Visible"
+msgstr "दृश्यमान"
+
+#: admin/languages-listing.php:230
+msgid "Action"
+msgstr "कार्रवाई"
+
+#: admin/languages-listing.php:232
+msgid "%s language flag"
+msgstr "%s भाषा का झंडा"
+
+#: admin/languages-listing.php:238
+msgid "Default language"
+msgstr "डिफ़ॉल्ट भाषा"
+
+#: admin/languages-listing.php:240
+msgid "Not default language"
+msgstr "डिफ़ॉल्ट भाषा नहीं"
+
+#. translators: %s: language name (e.g. English, French)
+#: admin/languages-listing.php:249
+#, php-format
+msgid "Language visible"
+msgstr "भाषा दृश्यमान"
+
+#: admin/plan-list.php:66 admin/user-guide.php:38
+msgid "Language hidden"
+msgstr "भाषा छिपी हुई"
+
+#: admin/plan-list.php:210 admin/user-guide.php:205
+msgid "Edit %s language"
+msgstr "%s भाषा संपादित करें"
+
+#: admin/plan-list.php:211 admin/user-guide.php:206
+msgid "You have admin access"
+msgstr "आपके पास प्रशासक पहुंच है"
+
+#: admin/plan-list.php:224 admin/plan-list.php:412 admin/plan-list.php:617
+#: admin/plan-list.php:798 admin/plan-list.php:978 admin/user-guide.php:219
+#: admin/user-guide.php:249 admin/user-guide.php:297 admin/user-guide.php:325
+#: admin/user-guide.php:354
+msgid "Yearly"
+msgstr "वार्षिक"
+
+#: admin/plan-list.php:225 admin/plan-list.php:799 admin/user-guide.php:220
+#: admin/user-guide.php:326
+msgid "Monthly"
+msgstr "मासिक"
+
+#: admin/plan-list.php:231 admin/user-guide.php:226
+msgid "5 days Free Trial"
+msgstr "5 दिन निःशुल्क परीक्षण"
+
+#: admin/plan-list.php:232 admin/plan-list.php:420 admin/user-guide.php:227
+#: admin/user-guide.php:257
+msgid "Professional"
+msgstr "प्रोफेशनल"
+
+#: admin/plan-list.php:235 admin/plan-list.php:423 admin/plan-list.php:628
+#: admin/plan-list.php:809 admin/plan-list.php:989 admin/user-guide.php:230
+#: admin/user-guide.php:260 admin/user-guide.php:308 admin/user-guide.php:336
+#: admin/user-guide.php:365
+msgid "59.88"
+msgstr "59.88"
+
+#: admin/plan-list.php:237 admin/plan-list.php:811 admin/user-guide.php:232
+#: admin/user-guide.php:338
+msgid "/ Yearly"
+msgstr "/ वार्षिक"
+
+#: admin/plan-list.php:238 admin/plan-list.php:812 admin/user-guide.php:233
+#: admin/user-guide.php:339
+msgid "What's included"
+msgstr "क्या शामिल है"
+
+#: admin/plan-list.php:239 admin/plan-list.php:813 admin/user-guide.php:234
+#: admin/user-guide.php:340
+msgid "All Basic Features"
+msgstr "सभी बुनियादी सुविधाएँ"
+
+#: admin/plan-list.php:240 admin/plan-list.php:814 admin/user-guide.php:235
+#: admin/user-guide.php:341
+msgid "Customise Widget Position and Padding"
+msgstr "विजेट स्थिति और पैडिंग कस्टमाइज़ करें"
+
+#: admin/plan-list.php:241 admin/plan-list.php:815 admin/user-guide.php:236
+#: admin/user-guide.php:342
+msgid "Readable Fonts, Reading Mask, and Highlight Titles"
+msgstr "पठनीय फॉन्ट, पठन मास्क, और शीर्षक हाइलाइट"
+
+#: admin/plan-list.php:247 admin/plan-list.php:448 admin/plan-list.php:640
+#: admin/plan-list.php:822 admin/plan-list.php:1015
+msgid "Text Enhancer, Image Alt Tooltip, and Stop Animation"
+msgstr "टेक्स्ट एन्हांसर, छवि वैकल्पिक टूलटिप, और एनिमेशन रोकें"
+
+#: admin/plan-list.php:413 admin/plan-list.php:979 admin/user-guide.php:250
+#: admin/user-guide.php:355
+msgid "Change the Color Schema of Widget"
+msgstr "विजेट का रंग योजना बदलें"
+
+#: admin/plan-list.php:419 admin/user-guide.php:256
+msgid "Selected"
+msgstr "चयनित"
+
+#: admin/plan-list.php:425 admin/plan-list.php:991 admin/user-guide.php:262
+#: admin/user-guide.php:367
+msgid "Premium"
+msgstr "प्रीमियम"
+
+#: admin/plan-list.php:426 admin/plan-list.php:992 admin/user-guide.php:263
+#: admin/user-guide.php:368
+msgid "71.88"
+msgstr "71.88"
+
+#: admin/plan-list.php:427 admin/plan-list.php:993 admin/user-guide.php:264
+#: admin/user-guide.php:369
+msgid "All Professional Features"
+msgstr "सभी प्रोफेशनल सुविधाएँ"
+
+#: admin/plan-list.php:428 admin/plan-list.php:994 admin/user-guide.php:265
+#: admin/user-guide.php:370
+msgid "Multiple Languages Support"
+msgstr "बहुभाषी समर्थन"
+
+#: admin/plan-list.php:429 admin/plan-list.php:995 admin/user-guide.php:266
+#: admin/user-guide.php:371
+msgid "Text to Speech"
+msgstr "टेक्स्ट से स्पीच"
+
+#: admin/plan-list.php:430 admin/plan-list.php:996 admin/user-guide.php:267
+#: admin/user-guide.php:372
+msgid "Adjust Word & Letter Space"
+msgstr "शब्द और अक्षर रिक्ति समायोजित करें"
+
+#: admin/plan-list.php:431 admin/plan-list.php:997 admin/user-guide.php:268
+#: admin/user-guide.php:373
+msgid "Enable/Disable Media"
+msgstr "मीडिया सक्षम/अक्षम करें"
+
+#: admin/plan-list.php:432 admin/plan-list.php:998 admin/user-guide.php:269
+#: admin/user-guide.php:374
+msgid "Line Height & Alignments"
+msgstr "पंक्ति ऊंचाई और संरेखण"
+
+#: admin/plan-list.php:433 admin/plan-list.php:999 admin/user-guide.php:270
+#: admin/user-guide.php:375
+msgid "Advanced Color Adjustments (Text, Titles, Backgrounds)"
+msgstr "उन्नत रंग समायोजन (टेक्स्ट, शीर्षक, पृष्ठभूमि)"
+
+#: admin/plan-list.php:434 admin/plan-list.php:1000 admin/user-guide.php:271
+#: admin/user-guide.php:376
+msgid "Smart Contrast for Better Readability"
+msgstr "बेहतर पठनीयता के लिए स्मार्ट कंट्रास्ट"
+
+#: admin/plan-list.php:435 admin/plan-list.php:1001 admin/user-guide.php:272
+#: admin/user-guide.php:377
+msgid "Content Scaling & Read Mode for Better Focus"
+msgstr "बेहतर फोकस के लिए सामग्री स्केलिंग और पठन मोड"
+
+#: admin/plan-list.php:436 admin/plan-list.php:1002 admin/user-guide.php:273
+#: admin/user-guide.php:378
+msgid "Sound Muting for Distraction-Free Browsing"
+msgstr "विचलन-मुक्त ब्राउज़िंग के लिए ध्वनि बंद करना"
+
+#: admin/plan-list.php:437 admin/plan-list.php:1003 admin/user-guide.php:274
+#: admin/user-guide.php:379
+msgid "Hide GIFs and Animations for Reduced Distraction"
+msgstr "कम विचलन के लिए GIF और एनिमेशन छिपाएं"
+
+#: admin/plan-list.php:438 admin/plan-list.php:1004 admin/user-guide.php:275
+#: admin/user-guide.php:380
+msgid "Highlight on Hover and Focus for Easier Navigation"
+msgstr "आसान नेविगेशन के लिए होवर और फोकस पर हाइलाइट"
+
+#: admin/plan-list.php:439 admin/plan-list.php:1005 admin/user-guide.php:276
+#: admin/user-guide.php:381
+msgid "Big Black Cursor for Better Visibility"
+msgstr "बेहतर दृश्यता के लिए बड़ा काला कर्सर"
+
+#: admin/plan-list.php:440 admin/plan-list.php:1006 admin/user-guide.php:277
+#: admin/user-guide.php:382
+msgid "Color Blind-Friendly Viewing Options"
+msgstr "वर्णांधता-अनुकूल देखने के विकल्प"
+
+#: admin/plan-list.php:441 admin/plan-list.php:1007 admin/user-guide.php:278
+#: admin/user-guide.php:383
+msgid "Voice Navigation and Talk & Type Controls"
+msgstr "वॉइस नेविगेशन और बोलें और टाइप करें नियंत्रण"
+
+#: admin/plan-list.php:442 admin/plan-list.php:1008 admin/user-guide.php:279
+#: admin/user-guide.php:384
+msgid "Quick Access Panel for Useful Accessibility Tools"
+msgstr "उपयोगी सुलभता उपकरणों के लिए त्वरित पहुंच पैनल"
+
+#: admin/plan-list.php:618 admin/user-guide.php:298
+msgid "Personalized User Accessibility Profile Settings"
+msgstr "व्यक्तिगत उपयोगकर्ता सुलभता प्रोफ़ाइल सेटिंग्स"
+
+#: admin/plan-list.php:624 admin/user-guide.php:304
+msgid "Enhanced Usability for All Accessibility Needs"
+msgstr "सभी सुलभता आवश्यकताओं के लिए बढ़ी हुई उपयोगिता"
+
+#: admin/plan-list.php:625 admin/plan-list.php:806 admin/plan-list.php:986
+#: admin/user-guide.php:305 admin/user-guide.php:333 admin/user-guide.php:362
+msgid "Basic"
+msgstr "बेसिक"
+
+#: admin/plan-list.php:630 admin/user-guide.php:310
+msgid "3.99"
+msgstr "3.99"
+
+#: admin/plan-list.php:631 admin/user-guide.php:311
+msgid "/monthly"
+msgstr "/मासिक"
+
+#: admin/plan-list.php:632 admin/user-guide.php:312
+msgid "Use Default Functionalities of Widget"
+msgstr "विजेट की डिफ़ॉल्ट कार्यक्षमताओं का उपयोग करें"
+
+#: admin/plan-list.php:633 admin/user-guide.php:313
+msgid "Cannot Customise Widget"
+msgstr "विजेट कस्टमाइज़ नहीं कर सकते"
+
+#: admin/plan-list.php:805 admin/user-guide.php:332
+msgid "Enable/Disable Widget"
+msgstr "विजेट सक्षम/अक्षम करें"
+
+#: admin/plan-list.php:985 admin/user-guide.php:361
+msgid "Support on Email"
+msgstr "ईमेल पर समर्थन"
+
+#: admin/plan-list.php:1182
+msgid "6.99"
+msgstr "6.99"
+
+#: admin/plan-list.php:1182
+msgid "9.99"
+msgstr "9.99"
+
+#: admin/plan-list.php:1183
+msgid "Note:"
+msgstr "नोट:"
+
+#: admin/plan-list.php:1195
+#, php-format
+msgid ""
+"Kindly note that upon opting for a subscription plan within our app, please "
+"be informed that refunds will not be applicable. This policy applies "
+"universally to all subscription plans offered, including both monthly and "
+"yearly options. We appreciate your understanding and cooperation in adhering"
+" to our policy, as we aim to ensure consistency and fairness in all aspects "
+"of our subscription services."
+msgstr ""
+"कृपया ध्यान दें कि हमारे ऐप में सदस्यता योजना चुनने पर, कृपया सूचित करें कि "
+"धनवापसी लागू नहीं होगी। यह नीति सभी सदस्यता योजनाओं पर सार्वभौमिक रूप से "
+"लागू होती है, जिसमें मासिक और वार्षिक दोनों विकल्प शामिल हैं। हम आपकी समझ और"
+" हमारी नीति का पालन करने में सहयोग की सराहना करते हैं, क्योंकि हम अपनी "
+"सदस्यता सेवाओं के सभी पहलुओं में निरंतरता और निष्पक्षता सुनिश्चित करना चाहते"
+" हैं।"
+
+#: admin/thanyou-popup.php:12
+msgid ""
+"If you require any further information or assistance, please do not hesitate"
+" to contact us. Our support team is readily available to address any queries"
+" or concerns you may have regarding our subscription plans or any other "
+"aspect of our app."
+msgstr ""
+"यदि आपको कोई अतिरिक्त जानकारी या सहायता की आवश्यकता है, तो कृपया हमसे संपर्क"
+" करने में संकोच न करें। हमारी सहायता टीम आपके सदस्यता योजनाओं या हमारे ऐप के"
+" किसी भी अन्य पहलू के बारे में आपके किसी भी प्रश्न या चिंता को संबोधित करने "
+"के लिए तैयार है।"
+
+#: admin/thanyou-popup.php:14
+msgid "Have questions or need assistance? %1$sContact us%2$s"
+msgstr "प्रश्न हैं या सहायता चाहिए? %1$sहमसे संपर्क करें%2$s"
+
+#: admin/thanyou-popup.php:15
+msgid "Thank You Banner Image"
+msgstr "धन्यवाद बैनर छवि"
+
+#: admin/thanyou-popup.php:22
+#, php-format
+msgid "Thank You for Choosing a Plan!"
+msgstr "एक योजना चुनने के लिए धन्यवाद!"
+
+#: admin/thanyou-popup.php:23 admin/thanyou-popup.php:30
+msgid ""
+"Get started with the Accessibility widget by enabling it in our Settings "
+"under the Widget Option section."
+msgstr ""
+"विजेट विकल्प खंड के तहत हमारी सेटिंग्स में इसे सक्षम करके सुलभता विजेट के "
+"साथ शुरू करें।"
+
+#: admin/thanyou-popup.php:28
+msgid "1. Navigate to Settings and switch on the Accessibility widget. %s"
+msgstr "1. सेटिंग्स पर जाएं और सुलभता विजेट को चालू करें। %s"
+
+#: admin/thanyou-popup.php:32
+msgid "toggle button"
+msgstr "टॉगल बटन"
+
+#: admin/thanyou-popup.php:32
+msgid "Widget Option:"
+msgstr "विजेट विकल्प:"
+
+#: admin/thanyou-popup.php:40
+#, php-format
+msgid "Enable"
+msgstr "सक्षम करें"
+
+#: admin/thanyou-popup.php:48
+msgid "Disable"
+msgstr "अक्षम करें"
+
+#: admin/user-guide.php:57
+msgid "2. Click Save to apply the changes. %s"
+msgstr "2. परिवर्तन लागू करने के लिए सहेजें पर क्लिक करें। %s"
+
+#: admin/user-guide.php:173
+msgid "Continue"
+msgstr "जारी रखें"
+
+#: admin/user-guide.php:179
+msgid "Accessibility Assistant Icon"
+msgstr "सुलभता सहायक आइकन"
+
+#: admin/user-guide.php:179
+msgid "Overview"
+msgstr "अवलोकन"
+
+#: admin/user-guide.php:187
+msgid ""
+"Accessibility Assistant, the trending product in the market which makes any "
+"disabled (deaf, blind, mute, visually impaired, mobility impaired) person "
+"can use this application for their requirements to get done."
+msgstr ""
+"सुलभता सहायक, बाजार में एक प्रचलित उत्पाद है जो किसी भी विकलांग (बधिर, "
+"नेत्रहीन, मूक, दृष्टिबाधित, गतिशीलता बाधित) व्यक्ति को अपनी आवश्यकताओं को "
+"पूरा करने के लिए इस एप्लिकेशन का उपयोग करने में सक्षम बनाता है।"
+
+#: admin/user-guide.php:193
+msgid ""
+"By keeping in mind- the main social goal, our innovative team had worked and"
+" introduced this application in the market. The main principle is \"Where "
+"Innovation meets Social Values\""
+msgstr ""
+"मुख्य सामाजिक लक्ष्य को ध्यान में रखते हुए, हमारी नवीन टीम ने काम किया और इस"
+" एप्लिकेशन को बाजार में पेश किया। मुख्य सिद्धांत है \"जहां नवाचार सामाजिक "
+"मूल्यों से मिलता है\""
+
+#: admin/user-guide.php:194
+msgid "Select Plan and Offers"
+msgstr "योजना और ऑफर चुनें"
+
+#: admin/user-guide.php:196
+msgid "Select Monthly Plan:"
+msgstr "मासिक योजना चुनें:"
+
+#: admin/user-guide.php:197
+msgid ""
+"Start by picking the monthly plan that suits your needs. Each plan offers "
+"different features and customization options. The plan you choose will "
+"determine which features you can access in the widget. Additionally, enjoy a"
+" free trial for 5-days to explore all the features and enhance your store's "
+"accessibility."
+msgstr ""
+"अपनी आवश्यकताओं के अनुकूल मासिक योजना चुनकर शुरू करें। प्रत्येक योजना अलग-"
+"अलग सुविधाएँ और कस्टमाइज़ेशन विकल्प प्रदान करती है। आप जिस योजना को चुनते "
+"हैं, वह निर्धारित करेगी कि आप विजेट में किन सुविधाओं का उपयोग कर सकते हैं। "
+"इसके अलावा, सभी सुविधाओं का अन्वेषण करने और अपनी दुकान की सुलभता बढ़ाने के "
+"लिए 5-दिन का निःशुल्क परीक्षण का आनंद लें।"
+
+#: admin/user-guide.php:403
+msgid "Select Yearly Plan:"
+msgstr "वार्षिक योजना चुनें:"
+
+#: admin/user-guide.php:410
+msgid ""
+"Choose the annual plan that best fits your needs. Each plan provides a "
+"variety of features and customization options. Your selected plan will "
+"determine the features available in the widget. Plus, take advantage of a "
+"complimentary year to explore all the features and boost your store's "
+"accessibility."
+msgstr ""
+"अपनी आवश्यकताओं के अनुकूल वार्षिक योजना चुनें। प्रत्येक योजना विभिन्न "
+"सुविधाएँ और कस्टमाइज़ेशन विकल्प प्रदान करती है। आपकी चयनित योजना विजेट में "
+"उपलब्ध सुविधाओं को निर्धारित करेगी। साथ ही, सभी सुविधाओं का अन्वेषण करने और "
+"अपनी दुकान की सुलभता बढ़ाने के लिए एक पूरक वर्ष का लाभ उठाएं।"
+
+#: admin/user-guide.php:440
+#, php-format
+msgid "How to Enable/Disable Widget"
+msgstr "विजेट को कैसे सक्षम/अक्षम करें"
+
+#: admin/user-guide.php:451 admin/user-guide.php:496 admin/user-guide.php:583
+msgid ""
+"Customers will be provided with the option of accessing the plugin for "
+"accessing the advanced features. Through which the customer can "
+"enable/disable the functionality and access the application on his system."
+msgstr ""
+"ग्राहकों को उन्नत सुविधाओं तक पहुंचने के लिए प्लगइन तक पहुंचने का विकल्प "
+"प्रदान किया जाएगा। जिसके माध्यम से ग्राहक कार्यक्षमता को सक्षम/अक्षम कर सकते"
+" हैं और अपने सिस्टम पर एप्लिकेशन का उपयोग कर सकते हैं।"
+
+#: admin/user-guide.php:454 admin/user-guide.php:586 admin/user-guide.php:613
+msgid "You can place %s as a link."
+msgstr "आप %s को लिंक के रूप में रख सकते हैं।"
+
+#: admin/user-guide.php:455 admin/user-guide.php:587 admin/user-guide.php:654
+msgid "This feature is available in:"
+msgstr "यह सुविधा इसमें उपलब्ध है:"
+
+#: admin/user-guide.php:456 admin/user-guide.php:499 admin/user-guide.php:588
+#: admin/user-guide.php:700
+msgid "Basic Plan"
+msgstr "बेसिक प्लान"
+
+#: admin/user-guide.php:475
+#, php-format
+msgid "Professional Plan"
+msgstr "प्रोफेशनल प्लान"
+
+#: admin/user-guide.php:488 admin/user-guide.php:535 admin/user-guide.php:546
+msgid "Premium Plan"
+msgstr "प्रीमियम प्लान"
+
+#: admin/user-guide.php:508
+msgid ""
+"The %1$s \"Choose Design\" %2$s option empowers merchants to select from a "
+"variety of design styles for our widget, tailoring it to their unique "
+"preferences and needs."
+msgstr ""
+"%1$s \"डिज़ाइन चुनें\" %2$s विकल्प व्यापारियों को हमारे विजेट के लिए विभिन्न"
+" डिज़ाइन शैलियों में से चयन करने का अधिकार देता है, जिससे वे इसे अपनी "
+"विशिष्ट प्राथमिकताओं और आवश्यकताओं के अनुसार अनुकूलित कर सकते हैं।"
+
+#: admin/user-guide.php:517
+#, php-format
+msgid "Mobile Design"
+msgstr "मोबाइल डिज़ाइन"
+
+#: admin/user-guide.php:569
+#, php-format
+msgid "Customise Position"
+msgstr "स्थिति कस्टमाइज़ करें"
+
+#: admin/user-guide.php:597
+msgid ""
+"The %1$s \"Customize Position\" %2$s feature enables merchants to tailor the"
+" exact placement of our widget, ensuring it perfectly fits their site layout"
+" and design vision."
+msgstr ""
+"%1$s \"स्थिति कस्टमाइज़ करें\" %2$s सुविधा व्यापारियों को हमारे विजेट के "
+"सटीक स्थान को अनुकूलित करने में सक्षम बनाती है, जिससे यह उनके साइट लेआउट और "
+"डिज़ाइन दृष्टि के साथ पूरी तरह से मेल खाता है।"
+
+#: admin/user-guide.php:612 admin/user-guide.php:653 admin/user-guide.php:699
+#, php-format
+msgid "This will only work on position for %1$s and %2$s"
+msgstr "यह केवल %1$s और %2$s की स्थिति के लिए काम करेगा"
+
+#: admin/user-guide.php:614 admin/user-guide.php:655 admin/user-guide.php:701
+msgid "Plan Specific Features"
+msgstr "योजना विशिष्ट सुविधाएँ"
+
+#: admin/user-guide.php:749
+msgid "%1$s - Features%2$s"
+msgstr "%1$s - सुविधाएँ%2$s"
+
+#: admin/user-guide.php:755
+msgid "Enable Disable Features"
+msgstr "सुविधाएँ सक्षम/अक्षम करें"
+
+#: admin/user-guide.php:771
+#, php-format
+msgid "Ease of access to change the background/font color"
+msgstr "पृष्ठभूमि/फॉन्ट रंग बदलने की आसान पहुंच"
+
+msgid ""
+"Finally, access the settings to change the background and font colors. This "
+"step lets you personalize the widget's appearance, ensuring it matches your "
+"brand's style or enhances readability for users. Select your preferred "
+"colors and apply them to make the widget visually appealing and accessible."
+msgstr ""
+"अंत में, पृष्ठभूमि और फॉन्ट रंग बदलने के लिए सेटिंग्स तक पहुंचें। यह कदम "
+"आपको विजेट की उपस्थिति को व्यक्तिगत बनाने की अनुमति देता है, जिससे यह आपके "
+"ब्रांड की शैली से मेल खाता है या उपयोगकर्ताओं के लिए पठनीयता बढ़ाता है। अपने"
+" पसंदीदा रंगों का चयन करें और विजेट को दृश्य रूप से आकर्षक और सुलभ बनाने के "
+"लिए उन्हें लागू करें।"
+
+msgid ""
+"Have questions or need assistance? <a href=\"%s\" target=\"_blank\">Contact "
+"us</a>"
+msgstr ""
+"प्रश्न हैं या सहायता चाहिए? <a href=\"%s\" target=\"_blank\">हमसे संपर्क "
+"करें</a>"
+
+msgid "Unlock full functionality by upgrading to a paid plan"
+msgstr "एक भुगतान योजना में अपग्रेड करके पूर्ण कार्यक्षमता अनलॉक करें"
+
+msgid "Unlock Full Accessibility Features"
+msgstr "पूर्ण पहुंच सुविधाएँ अनलॉक करें"
+
+msgid ""
+"To enable all accessibility widgets and features, you need to purchase a "
+"plan. Choose the perfect plan for your website needs."
+msgstr ""
+"सभी पहुंच विजेट और सुविधाओं को सक्षम करने के लिए, आपको एक योजना खरीदने की "
+"आवश्यकता है।अपनी वेबसाइट की जरूरतों के लिए सही योजना चुनें।"
+
+msgid "Get started with a plan that matches your requirements:"
+msgstr "एक योजना के साथ शुरू करें जो आपकी आवश्यकताओं से मेल खाता है:"
+
+msgid "Start with a %1$s5-day free trial%2$s to experience all features:"
+msgstr ""
+"सभी सुविधाओं का अनुभव करने के लिए एक %1 $ S5-D-D-D-D-D-DAY FREE ट्रायल %2 $ "
+"S के साथ शुरू करें:"
+
+msgid "Start Your Accessibility Journey:"
+msgstr "अपनी पहुंच यात्रा शुरू करें:"
+
+msgid "Full access to %1$sall accessibility widgets%2$s and features"
+msgstr "%1 $ Sall एक्सेसिबिलिटी विजेट्स %2 $ S और सुविधाओं के लिए पूर्ण पहुंच"
+
+msgid "Priority support and regular updates"
+msgstr "प्राथमिकता समर्थन और नियमित अपडेट"
+
+msgid ""
+"All widgets and advanced features require an active plan. %1$sCompare "
+"plans%2$s to find your perfect fit."
+msgstr ""
+"सभी विजेट और उन्नत सुविधाओं को एक सक्रिय योजना की आवश्यकता होती है।%1 $ "
+"scompare योजनाएँ%2 $ s को अपने सही फिट खोजने के लिए।"
+
+msgid "View Plans & Pricing"
+msgstr "योजनाएं और मूल्य निर्धारण देखें"
+
+msgid ""
+"Need help deciding? Contact us at %1$s or check our %2$s for detailed "
+"feature comparisons."
+msgstr ""
+"निर्णय लेने में मदद चाहिए?हमें %1 $ s पर संपर्क करें या विस्तृत सुविधा तुलना"
+" के लिए हमारे %2 $ S की जाँच करें।"
+
+msgid "Fast Chat Support during business hours"
+msgstr "व्यावसायिक घंटों के दौरान फास्ट चैट सपोर्ट"
+
+msgid "Startup Plan"
+msgstr "स्टार्टअप योजना"
+
+msgid "Growth Plan"
+msgstr "Growth Plan"
+
+msgid "All Features of Startup Plan"
+msgstr "स्टार्टअप प्लान की सभी विशेषताएं"
+
+msgid "Change Widget Color & Positioning"
+msgstr "विजेट रंग और स्थिति बदलें"
+
+msgid "Image alt Tooltip"
+msgstr "छवि अच्छी टूलटिप"
+
+msgid "All Features of Growth Plan"
+msgstr "विकास योजना की सभी विशेषताएं"
+
+msgid "Support for 100+ Languages"
+msgstr "100+ भाषाओं के लिए समर्थन"
+
+msgid "Widget Size Customization & Positioning"
+msgstr "विजेट आकार अनुकूलन और स्थिति"
+
+msgid "Accessibility Profiles & Settings"
+msgstr "एक्सेसिबिलिटी प्रोफाइल और सेटिंग्स"
+
+msgid "Content Scaling & Content Spacing"
+msgstr "सामग्री स्केलिंग और सामग्री रिक्ति"
+
+msgid "Content Adjustment & Color Blind Feature"
+msgstr "सामग्री समायोजन और रंग अंधा सुविधा"
+
+msgid "Text to Speech & Sounds Enable/Disable"
+msgstr "भाषण और ध्वनियों के लिए पाठ सक्षम/अक्षम करें"
+
+msgid "Image, Video & GIF Enable/Disable"
+msgstr "छवि, वीडियो और GIF सक्षम/अक्षम करें"
+
+msgid "Color Adjustments"
+msgstr "रंग समायोजन"
+
+msgid "Content Adjustments"
+msgstr "सामग्री समायोजन"
+
+msgid "Keyboard Navigation"
+msgstr "कीबोर्ड नेविगेशन"
+
+msgid "Accessibility Statement"
+msgstr "अभिगम्यता विवरण"
+
+msgid "Restricted Brand Customization"
+msgstr "प्रतिबंधित ब्रांड अनुकूलन"
+
+msgid "Plans"
+msgstr "योजनाओं"
+
+msgid ""
+"To discontinue using this plugin, please cancel your active subscription by "
+"clicking the button below."
+msgstr ""
+"इस प्लगइन का उपयोग करके बंद करने के लिए, कृपया नीचे दिए गए बटन पर क्लिक करके"
+" अपनी सक्रिय सदस्यता रद्द करें।"
+
+msgid "Startup"
+msgstr "चालू होना"
+
+msgid "Growth"
+msgstr "Growth"
+
+msgid "How to cancel your subscription"
+msgstr "अपनी सदस्यता कैसे रद्द करें"
+
+msgid "Navigate to the Plan page and click on the Cancel Subscription button"
+msgstr "प्लान पेज पर नेविगेट करें और रद्द करें सदस्यता बटन पर क्लिक करें"
+
+msgid "Cancel Plan"
+msgstr "रद्द योजना"
+
+msgid "Start a 5-Day Free Trial for"
+msgstr "के लिए 5-दिवसीय नि: शुल्क परीक्षण शुरू करें"
+
+msgid "Accessibility PRO-Widget"
+msgstr "अभिगम समर्थक छड़ें"
+
+msgid "Total Counts"
+msgstr "कुल गणना"
+
+msgid "Total Counts Icon"
+msgstr "कुल काउंट्स आइकन"
+
+msgid "Widget Opens"
+msgstr "विजेट खोलता है"
+
+msgid "Widget Opens Icon"
+msgstr "विजेट खोलता है आइकन"
+
+msgid "Events-Clicked"
+msgstr "इवेंट-क्लिक किया गया"
+
+msgid "Analysis Overview"
+msgstr "विश्लेषण अवलोकन"
+
+msgid "Most 5 Used Feature Analytics"
+msgstr "अधिकांश 5 उपयोग किए गए फीचर एनालिटिक्स"
+
+msgid "User Interaction with Features"
+msgstr "सुविधाओं के साथ उपयोगकर्ता बातचीत"
+
+msgid "Keyboard Nav Icon"
+msgstr "कीबोर्ड नौसेना आइकन"
+
+msgid "Cursor Icon"
+msgstr "कर्सर आइकन"
+
+msgid "High Saturation Icon"
+msgstr "उच्च संतृप्ति आइकन"
+
+msgid "Low Saturation Icon"
+msgstr "कम संतृप्ति आइकन"
+
+msgid "Desaturate Icon"
+msgstr "वंशावली आइकन"
+
+msgid "Contrast +"
+msgstr "कंट्रास्ट +"
+
+msgid "Contrast Icon"
+msgstr "विपरीत आइकन"
+
+msgid "Bigger Text Icon"
+msgstr "बड़ा पाठ आइकन"
+
+msgid "Dashboard"
+msgstr "चकरानेवाला"
+
+msgid "Big black Cursor"
+msgstr "बड़ा काला कर्सर"
+
+msgid "Upgrade your plan to enable this feature"
+msgstr "इस सुविधा को सक्षम करने के लिए अपनी योजना को अपग्रेड करें"
+
+msgid "Unlimited impressions and unrestricted widget visibility"
+msgstr "असीमित इंप्रेशन और अप्रतिबंधित विजेट दृश्यता"
+
+msgid ""
+"Save the changes to the <code>footer.php</code> or "
+"<code>functions.php</code> file."
+msgstr "परिवर्तन को <code> पाद"
+
+msgid "Scale"
+msgstr "Scale"
+
+msgid "Scale Plan"
+msgstr "Scale Plan"
+
+msgid "Seizure Safe"
+msgstr "सुरक्षित जब्ती"
+
+msgid "Seizure Safe should not be empty."
+msgstr "जब्ती सुरक्षित खाली नहीं होना चाहिए।"
+
+msgid ""
+"Simplifies the layout and focuses on text for easier reading, removing "
+"distractions like sidebars and ads."
+msgstr ""
+"लेआउट को सरल बनाता है और आसान पढ़ने के लिए पाठ पर ध्यान केंद्रित करता है, "
+"साइडबार और विज्ञापनों की तरह विकर्षणों को दूर करता है।"
+
+msgid "Smart Contrast"
+msgstr "स्मार्ट कंट्रास्ट"
+
+msgid "Smart Contrast should not be empty."
+msgstr "स्मार्ट कंट्रास्ट खाली नहीं होना चाहिए।"
+
+msgid "Standard support via email and live chat during business hours"
+msgstr "व्यावसायिक घंटों के दौरान ईमेल और लाइव चैट के माध्यम से मानक समर्थन"
+
+msgid "Start a 7-Day Free Trial for"
+msgstr "के लिए 7-दिवसीय नि: शुल्क परीक्षण शुरू करें"
+
+msgid "Supports 100+ languages with automatic translation"
+msgstr "स्वचालित अनुवाद के साथ 100+ भाषाओं का समर्थन करता है"
+
+msgid ""
+"Text enhancer for clarity, image alt tooltips, and option to stop animations"
+msgstr ""
+"स्पष्टता के लिए पाठ बढ़ाने, छवि alt टूलटिप्स, और एनिमेशन को रोकने के लिए "
+"विकल्प"
+
+msgid "Text-to-speech, voice navigation, and talk & type input"
+msgstr "टेक्स्ट-टू-स्पीच, वॉयस नेविगेशन, और टॉक एंड टाइप इनपुट"
+
+msgid ""
+"The <strong>Language Sorting</strong> feature allows you to customize the "
+"order in which languages appear on your Language page and in the Widget. "
+"Simply use the up and down arrows beside each language to rearrange them "
+"according to your preference. Once you're happy with the order, click Save "
+"Ranking to apply the changes. The languages will then appear in the same "
+"order across your storefront and Widget, providing a consistent experience "
+"for your users."
+msgstr ""
+"<strong> भाषा छँटाई </strong> सुविधा आपको उस क्रम को अनुकूलित करने की अनुमति"
+" देती है जिसमें भाषा आपके भाषा पृष्ठ पर और विजेट में दिखाई देती है।बस अपनी "
+"प्राथमिकता के अनुसार उन्हें पुनर्व्यवस्थित करने के लिए प्रत्येक भाषा के बगल "
+"में ऊपर और नीचे तीर का उपयोग करें।एक बार जब आप ऑर्डर से खुश हो जाते हैं, तो "
+"परिवर्तनों को लागू करने के लिए रैंकिंग सहेजें पर क्लिक करें।तब भाषाएं आपके "
+"स्टोरफ्रंट और विजेट में एक ही क्रम में दिखाई देंगी, जो आपके उपयोगकर्ताओं के "
+"लिए एक सुसंगत अनुभव प्रदान करती है।"
+
+msgid ""
+"The <strong>Language Variable</strong> feature allows your widget to "
+"automatically adapt to the language selected on your website. When enabled, "
+"the widget will detect and match the site's active language - ensuring a "
+"seamless and consistent experience for users navigating your site in "
+"different languages. This is especially helpful if your store already "
+"includes a language selector, as it improves accessibility and ensures that "
+"the widget content is always shown in the user’s preferred language without "
+"any extra configuration."
+msgstr ""
+"<strong> भाषा चर </strong> सुविधा आपके विजेट को आपकी वेबसाइट पर चयनित भाषा "
+"के लिए स्वचालित रूप से अनुकूलित करने की अनुमति देती है।सक्षम होने पर, विजेट "
+"साइट की सक्रिय भाषा का पता लगाएगा और मेल खाता है - विभिन्न भाषाओं में आपकी "
+"साइट को नेविगेट करने वाले उपयोगकर्ताओं के लिए एक सहज और सुसंगत अनुभव "
+"सुनिश्चित करना।यह विशेष रूप से उपयोगी है यदि आपके स्टोर में पहले से ही एक "
+"भाषा चयनकर्ता शामिल है, क्योंकि यह पहुंच में सुधार करता है और यह सुनिश्चित "
+"करता है कि विजेट सामग्री हमेशा उपयोगकर्ता की पसंदीदा भाषा में बिना किसी "
+"अतिरिक्त कॉन्फ़िगरेशन के दिखाया जाता है।"
+
+msgid ""
+"This feature aligns all text to the left, avoiding center or justified text "
+"which can be harder to read for people with dyslexia or cognitive "
+"challenges."
+msgstr ""
+"यह सुविधा सभी पाठ को बाईं ओर, केंद्र या न्यायसंगत पाठ से बचने के लिए संरेखित"
+" करती है, जो डिस्लेक्सिया या संज्ञानात्मक चुनौतियों वाले लोगों के लिए पढ़ना "
+"कठिन हो सकता है।"
+
+msgid ""
+"This feature creates a horizontal reading mask that follows the cursor to "
+"help users focus on one line of text at a time."
+msgstr ""
+"यह सुविधा एक क्षैतिज रीडिंग मास्क बनाती है जो उपयोगकर्ताओं को एक समय में पाठ"
+" की एक पंक्ति पर ध्यान केंद्रित करने में मदद करने के लिए कर्सर का अनुसरण "
+"करती है।"
+
+msgid ""
+"This feature disables the sound that plays when the accessibility widget is "
+"opened or closed."
+msgstr ""
+"यह सुविधा उस ध्वनि को निष्क्रिय कर देती है जो एक्सेसिबिलिटी विजेट खोली या "
+"बंद होने पर खेलती है।"
+
+msgid ""
+"This feature enables keyboard navigation using Tab, Shift+Tab, and Enter, "
+"along with shortcuts like M for menus, H for headings, F for forms, B for "
+"buttons, P for paragraphs, and G for graphics."
+msgstr ""
+"यह सुविधा टैब, शिफ्ट + टैब और एंटर का उपयोग करके कीबोर्ड नेविगेशन को सक्षम "
+"करती है, साथ ही मेनू के लिए एम, हेडिंग के लिए एच, फॉर्म के लिए एफ, बटन के "
+"लिए बी, पैराग्राफ के लिए पी और ग्राफिक्स के लिए जी जैसे शॉर्टकट भी सक्षम "
+"बनाती है।"
+
+msgid ""
+"This feature hides images and videos to help users who are easily distracted"
+" or sensitive to visual media focus better on the text."
+msgstr ""
+"यह सुविधा उन उपयोगकर्ताओं की मदद करने के लिए छवियों और वीडियो को छुपाती है "
+"जो आसानी से विचलित होते हैं या दृश्य मीडिया के प्रति संवेदनशील होते हैं, पाठ"
+" पर बेहतर ध्यान केंद्रित करते हैं।"
+
+msgid ""
+"This feature highlights all links on the page with a border or background, "
+"making them easier to identify and click."
+msgstr ""
+"यह सुविधा एक सीमा या पृष्ठभूमि के साथ पृष्ठ पर सभी लिंक को उजागर करती है, "
+"जिससे उन्हें पहचानना और क्लिक करना आसान हो जाता है।"
+
+msgid ""
+"This feature highlights headings and titles across the page, helping users "
+"quickly locate and navigate key content areas."
+msgstr ""
+"यह सुविधा पूरे पृष्ठ पर शीर्षकों और शीर्षक पर प्रकाश डालती है, जिससे "
+"उपयोगकर्ताओं को जल्दी से प्रमुख सामग्री क्षेत्रों का पता लगाने और नेविगेट "
+"करने में मदद मिलती है।"
+
+msgid ""
+"This feature increases space between letters, making text easier to "
+"distinguish and reducing visual crowding."
+msgstr ""
+"यह सुविधा अक्षरों के बीच की जगह को बढ़ाती है, जिससे पाठ को अलग करना और दृश्य"
+" भीड़ को कम करना आसान हो जाता है।"
+
+msgid ""
+"This feature increases spacing between words to improve readability for "
+"users with dyslexia or cognitive impairments."
+msgstr ""
+"यह सुविधा डिस्लेक्सिया या संज्ञानात्मक हानि वाले उपयोगकर्ताओं के लिए पठनीयता"
+" में सुधार करने के लिए शब्दों के बीच रिक्ति को बढ़ाती है।"
+
+msgid ""
+"This feature increases the contrast between text and background, making "
+"content easier to read for users with low vision."
+msgstr ""
+"यह सुविधा पाठ और पृष्ठभूमि के बीच विपरीत को बढ़ाती है, जिससे कम दृष्टि वाले "
+"उपयोगकर्ताओं के लिए सामग्री को पढ़ना आसान हो जाता है।"
+
+msgid ""
+"This feature increases the vertical spacing between lines of text, making "
+"content more readable and less dense."
+msgstr ""
+"यह सुविधा पाठ की लाइनों के बीच ऊर्ध्वाधर रिक्ति को बढ़ाती है, जिससे सामग्री "
+"अधिक पठनीय और कम घनी होती है।"
+
+msgid ""
+"This feature offers users multiple predefined accessibility profiles. Each "
+"profile includes a set of accessibility features tailored to specific needs."
+" When a user selects a profile, all the associated features are "
+"automatically enabled."
+msgstr ""
+"यह सुविधा उपयोगकर्ताओं को कई पूर्वनिर्धारित पहुंच प्रोफाइल प्रदान करती "
+"है।प्रत्येक प्रोफ़ाइल में विशिष्ट आवश्यकताओं के अनुरूप एक्सेसिबिलिटी फीचर्स "
+"का एक सेट शामिल है।जब कोई उपयोगकर्ता एक प्रोफ़ाइल का चयन करता है, तो सभी "
+"संबंधित सुविधाएँ स्वचालित रूप से सक्षम होती हैं।"
+
+msgid ""
+"This feature pauses animations, blinking, and flashing content to reduce "
+"motion sensitivity and distractions for users with vestibular disorders or "
+"ADHD."
+msgstr ""
+"यह सुविधा वेस्टिबुलर विकारों या एडीएचडी वाले उपयोगकर्ताओं के लिए गति "
+"संवेदनशीलता और विचलित करने के लिए एनिमेशन, ब्लिंकिंग और फ्लैशिंग सामग्री को "
+"रोकती है।"
+
+msgid ""
+"This feature provides a text magnifier that enlarges text under the cursor, "
+"helping users read small or dense text with ease."
+msgstr ""
+"यह सुविधा एक टेक्स्ट मैग्निफ़ायर प्रदान करती है जो कर्सर के तहत पाठ को "
+"बढ़ाता है, जिससे उपयोगकर्ताओं को आसानी से छोटे या घने पाठ पढ़ने में मदद "
+"मिलती है।"
+
+msgid ""
+"This feature removes color saturation from the site, creating a grayscale "
+"experience that can reduce distractions and assist users with color "
+"sensitivity or color blindness."
+msgstr ""
+"यह सुविधा साइट से रंग संतृप्ति को हटा देती है, एक ग्रेस्केल अनुभव बनाती है "
+"जो विकर्षण को कम कर सकती है और रंग संवेदनशीलता या रंग अंधापन के साथ "
+"उपयोगकर्ताओं की सहायता कर सकती है।"
+
+msgid ""
+"This feature replaces decorative or complex fonts with simpler, more "
+"readable ones to improve legibility."
+msgstr ""
+"यह सुविधा सुकून देने वाली या जटिल फोंट को सरल, अधिक पठनीय लोगों के साथ बदल "
+"देती है, जो कि सुर्खियों में सुधार करती है।"
+
+msgid ""
+"To make the widget visible, enable and save the accessibility settings."
+msgstr ""
+"विजेट को दृश्यमान बनाने के लिए, एक्सेसिबिलिटी सेटिंग्स को सक्षम और सहेजें।"
+
+msgid "Unlimited impressions on any plans and unrestricted widget visibility"
+msgstr "किसी भी योजना और अप्रतिबंधित विजेट दृश्यता पर असीमित छापें"
+
+msgid "Use language variables for seamless multilingual store integration"
+msgstr "सहज बहुभाषी स्टोर एकीकरण के लिए भाषा चर का उपयोग करें"
+
+msgid "Visual Enhancements"
+msgstr "दृश्य संवर्द्धन"
+
+msgid "Visually Impaired"
+msgstr "नेत्रहीन"
+
+msgid "Visually Impaired should not be empty."
+msgstr "नेत्रहीन बिगड़ा खाली नहीं होना चाहिए।"
+
+msgid "Welcome to Accessibility Assistant"
+msgstr "एक्सेसिबिलिटी असिस्टेंट में आपका स्वागत है"
+
+msgid "Widget Settings"
+msgstr "विजेट सेटिंग्स"
+
+msgid "Widget Size"
+msgstr "विजेट आकार"
+
+msgid "Your Current Plan"
+msgstr "आपकी वर्तमान योजना"
+
+msgid ""
+"This feature increases the size of the text throughout the website to help "
+"users with vision difficulties read content more comfortably."
+msgstr ""
+"यह सुविधा वेबसाइट पर पाठ के आकार को बढ़ाती है ताकि उपयोगकर्ताओं को दृष्टि "
+"कठिनाइयों के साथ सामग्री को अधिक आराम से पढ़ने में मदद मिल सके।"
+
+msgid ""
+"This feature shows image alt text as a tooltip, helping screen reader users "
+"and others understand the content of visual elements."
+msgstr ""
+"यह सुविधा एक टूलटिप के रूप में इमेज ऑल्ट टेक्स्ट को दिखाती है, जिससे स्क्रीन"
+" रीडर उपयोगकर्ताओं और अन्य लोगों को दृश्य तत्वों की सामग्री को समझने में मदद"
+" मिलती है।"
+
+msgid ""
+"Accessibility Assistant, the trending product in the market which makes any "
+"disabled (deaf, blind, mute, visually impaired, mobility impaired) person "
+"can use this application for their requirements to get done. By keeping in "
+"mind- the main social goal, our innovative team had worked and introduced "
+"this application in the market. The main principle is \"Where Innovation "
+"meets Social Values"
+msgstr ""
+"एक्सेसिबिलिटी असिस्टेंट, मार्केट में ट्रेंडिंग प्रोडक्ट जो किसी भी विकलांगों"
+" (बहरे, अंधे, मूक, नेत्रहीन बिगड़ा हुआ, गतिशीलता बिगड़ा हुआ) करता है, "
+"व्यक्ति इस एप्लिकेशन का उपयोग अपनी आवश्यकताओं के लिए कर सकता है।ध्यान में "
+"रखते हुए- मुख्य सामाजिक लक्ष्य, हमारी अभिनव टीम ने काम किया था और इस आवेदन "
+"को बाजार में पेश किया था।मुख्य सिद्धांत है \"जहां नवाचार सामाजिक मूल्यों को "
+"पूरा करता है"
+
+msgid "Customize the size of the accessibility widget to your preference\""
+msgstr "अपनी प्राथमिकता के लिए एक्सेसिबिलिटी विजेट के आकार को अनुकूलित करें \""
+
+msgid "Displays an on-screen keyboard for users who can't use a physical one."
+msgstr ""
+"उन उपयोगकर्ताओं के लिए एक ऑन-स्क्रीन कीबोर्ड प्रदर्शित करता है जो एक भौतिक "
+"का उपयोग नहीं कर सकते हैं।"
+
+msgid "Menu Settings"
+msgstr "मेनू सेटिंग्स"
+
+msgid "Enable/Disable Accessibility Features"
+msgstr "एक्सेसिबिलिटी फीचर्स को सक्षम/अक्षम करें"
+
+msgid "Navigation & Input"
+msgstr "नेविगेशन और इनपुट"
+
+msgid ""
+"Modifies background colors to reduce eye strain and improve content "
+"legibility."
+msgstr ""
+"आंखों के तनाव को कम करने और सामग्री की संस्था में सुधार करने के लिए "
+"पृष्ठभूमि के रंगों को संशोधित करता है।"
+
+msgid ""
+"Displays a panel with important and frequently used links for easier "
+"navigation."
+msgstr ""
+"आसान नेविगेशन के लिए महत्वपूर्ण और अक्सर उपयोग किए जाने वाले लिंक के साथ एक "
+"पैनल प्रदर्शित करता है।"
+
+msgid ""
+"Lets users control the site using voice commands for hands-free "
+"accessibility."
+msgstr ""
+"चलो उपयोगकर्ताओं को हाथों से मुक्त पहुंच के लिए वॉयस कमांड का उपयोग करके "
+"साइट को नियंत्रित करते हैं।"
+
+msgid "Virtual Keyboard"
+msgstr "आभासी कीबोर्ड"
+
+msgid "Display & Media Controls"
+msgstr "प्रदर्शन और मीडिया नियंत्रण"
+
+msgid "Disables all website sounds to assist users sensitive to audio."
+msgstr ""
+"ऑडियो के प्रति संवेदनशील उपयोगकर्ताओं की सहायता के लिए सभी वेबसाइट ध्वनियों "
+"को अक्षम करता है।"
+
+msgid ""
+"Highlights elements when hovered, helping users follow cursor movements."
+msgstr ""
+"हाइलाइट्स तत्वों को हाइलाइट किया जाता है, जब उपयोगकर्ताओं को कर्सर आंदोलनों "
+"का पालन करने में मदद मिलती है।"
+
+msgid ""
+"Allows speech-to-text typing to help users who have difficulty using "
+"keyboards."
+msgstr ""
+"उन उपयोगकर्ताओं की मदद करने के लिए स्पीच-टू-टेक्स्ट टाइपिंग की अनुमति देता "
+"है जिन्हें कीबोर्ड का उपयोग करने में कठिनाई होती है।"
+
+msgid "Disable Widget Sound"
+msgstr "विजेट साउंड को अक्षम करें"
+
+msgid "Content Customization"
+msgstr "सामग्री अनुकूलन"
+
+msgid ""
+"Reads selected text aloud for users with visual impairments or reading "
+"difficulties."
+msgstr ""
+"दृश्य हानि या पढ़ने की कठिनाइयों वाले उपयोगकर्ताओं के लिए चयनित पाठ जोर से "
+"पढ़ता है।"
+
+msgid ""
+"Enlarges or reduces content size without affecting layout, helping users "
+"with low vision"
+msgstr ""
+"लेआउट को प्रभावित किए बिना, कम दृष्टि वाले उपयोगकर्ताओं की मदद किए बिना "
+"सामग्री के आकार को बढ़ाता है या कम करता है"
+
+msgid ""
+"Highlights focused elements, enhancing accessibility for keyboard "
+"navigation."
+msgstr ""
+"कीबोर्ड नेविगेशन के लिए एक्सेसिबिलिटी को बढ़ाते हुए, ध्यान केंद्रित तत्वों "
+"पर प्रकाश डाला गया।"
+
+msgid ""
+"Applies color filters to assist users with different types of color "
+"blindness."
+msgstr ""
+"विभिन्न प्रकार के रंग अंधापन वाले उपयोगकर्ताओं की सहायता के लिए रंग फ़िल्टर "
+"लागू करता है।"
+
+msgid "Disable Report Problem"
+msgstr "रिपोर्ट समस्या अक्षम करें"
+
+msgid "Disables the ability for users to report problems through the app."
+msgstr ""
+"उपयोगकर्ताओं के लिए ऐप के माध्यम से समस्याओं की रिपोर्ट करने की क्षमता को "
+"अक्षम करता है।"
+
+msgid "Hide Search Bar"
+msgstr "खोज बार छिपाएं"
+
+msgid "Hides the search bar from the user interface."
+msgstr "उपयोगकर्ता इंटरफ़ेस से खोज बार को छुपाता है।"
+
+msgid "Hide Statement"
+msgstr "छिपाना"
+
+msgid "Hides the statement section from the user interface."
+msgstr "उपयोगकर्ता इंटरफ़ेस से कथन अनुभाग को छुपाता है।"
+
+msgid "Changes the color of general text for better visibility and contrast."
+msgstr "बेहतर दृश्यता और इसके विपरीत के लिए सामान्य पाठ का रंग बदल देता है।"
+
+msgid ""
+"Allows customization of heading/title colors to increase focus or contrast."
+msgstr ""
+"फोकस या कंट्रास्ट बढ़ाने के लिए हेडिंग/टाइटल रंगों के अनुकूलन की अनुमति देता"
+" है।"
+
+msgid "Hides GIF animations that can distract or trigger motion sensitivity."
+msgstr ""
+"GIF एनिमेशन को छिपाता है जो गति संवेदनशीलता को विचलित या ट्रिगर कर सकता है।"
+
+msgid ""
+"Enables a large black cursor to improve visibility for users with low "
+"vision."
+msgstr ""
+"कम दृष्टि वाले उपयोगकर्ताओं के लिए दृश्यता में सुधार करने के लिए एक बड़े "
+"काले कर्सर को सक्षम करता है।"
+
+msgid "Disable Branding"
+msgstr "ब्रांडिंग को अक्षम करें"
+
+msgid ""
+"Removes accessibility tool branding for a cleaner, white-labeled appearance."
+msgstr ""
+"एक क्लीनर, सफेद-लेबल वाली उपस्थिति के लिए एक्सेसिबिलिटी टूल ब्रांडिंग को "
+"हटाता है।"
+
+msgid "Language Variable"
+msgstr "भाषा चर"
+
+msgid ""
+"Enables multilingual support based on user language preferences or "
+"settings.Statement Link?"
+msgstr ""
+"उपयोगकर्ता भाषा वरीयताओं या सेटिंग्स के आधार पर बहुभाषी समर्थन को सक्षम करता"
+" है। लिंक?"
+
+msgid "Reset To Default"
+msgstr "वितथ पर ले जाएं"
+
+msgid "Do you want to put this widget as link?"
+msgstr "क्या आप इस विजेट को लिंक के रूप में रखना चाहते हैं?"
+
+msgid "You can place \"#add-aacc-link\" as link"
+msgstr "आप लिंक के रूप में \"#Add-AACC-लिंक\" रख सकते हैं"
+
+msgid ""
+"if you enable this option, your floating widget will be hidden and footer "
+"link option will be enabled though you need to add the link."
+msgstr ""
+"यदि आप इस विकल्प को सक्षम करते हैं, तो आपका फ्लोटिंग विजेट छिपा जाएगा और पाद"
+" लिंक विकल्प सक्षम हो जाएगा, हालांकि आपको लिंक जोड़ने की आवश्यकता है।"
+
+msgid ""
+"This is the default and most widely used design of the accessibility widget "
+"– tried, tested, and reliable across all devices."
+msgstr ""
+"यह एक्सेसिबिलिटी विजेट का डिफ़ॉल्ट और सबसे व्यापक रूप से उपयोग किया जाने "
+"वाला डिज़ाइन है - सभी उपकरणों में कोशिश की, परीक्षण, और विश्वसनीय।"
+
+msgid ""
+"A modernized version of the default design - visually polished, "
+"stylistically refined."
+msgstr ""
+"डिफ़ॉल्ट डिजाइन का एक आधुनिक संस्करण - नेत्रहीन पॉलिश, स्टाइलिस्टिक रूप से "
+"परिष्कृत।"
+
+msgid ""
+"Designed specifically for mobile - similar to the default but optimized for "
+"smaller screens and touch-friendly interaction."
+msgstr ""
+"विशेष रूप से मोबाइल के लिए डिज़ाइन किया गया - डिफ़ॉल्ट के समान लेकिन छोटी "
+"स्क्रीन और टच -फ्रेंडली इंटरैक्शन के लिए अनुकूलित।"
+
+msgid "Floating Widget Position"
+msgstr "अस्थायी विजेट स्थिति"
+
+msgid "Floating Widget Padding"
+msgstr "फ्लोटिंग विजेट पैडिंग"
+
+msgid "Floating Widget Size"
+msgstr "फ्लोटिंग विजेट का आकार"
+
+msgid "Accessibility Widget Color Schema"
+msgstr "पहुंच विजेट रंग स्कीमा"
+
+msgid "Widget Icon"
+msgstr "विजेट आइकन"
+
+msgid "Choose Widget Icon"
+msgstr "विजेट आइकन चुनें"
+
+msgid "Floating Widget Icon Color"
+msgstr "फ्लोटिंग विजेट आइकन रंग"
+
+msgid "Choose Widget Outer Color"
+msgstr "विजेट बाहरी रंग चुनें"
+
+msgid "Choose Widget Inner Color"
+msgstr "विजेट इनर कलर चुनें"
+
+msgid "Blind"
+msgstr "अंधा"
+
+msgid "Elderly"
+msgstr "बुज़ुर्ग"
+
+msgid "Motor Impaired"
+msgstr "मोटर"
+
+msgid "Dyslexia"
+msgstr "डिस्लेक्सिया"
+
+msgid "Cognitive and Learning"
+msgstr "संज्ञानात्मक और शिक्षण"
+
+msgid "ADHD"
+msgstr "एडीएचडी"
+
+msgid "Cancel"
+msgstr "रद्द करना"
+
+msgid "7 days Free Trial"
+msgstr "7 दिन नि: शुल्क परीक्षण"
+
+msgid "Year"
+msgstr "वर्ष"
+
+msgid "vs Monthly"
+msgstr "बनाम मासिक"
+
+msgid "Access to all core accessibility tools included in the widget"
+msgstr "विजेट में शामिल सभी कोर एक्सेसिबिलिटी टूल तक पहुंच"
+
+msgid "Basic customization options for layout and appearance"
+msgstr "लेआउट और उपस्थिति के लिए बुनियादी अनुकूलन विकल्प"
+
+msgid "Enable or disable the widget as needed"
+msgstr "आवश्यकतानुसार विजेट को सक्षम या अक्षम करें"
+
+msgid "Includes all features from the Startup Plan"
+msgstr "स्टार्टअप योजना से सभी सुविधाएँ शामिल हैं"
+
+msgid "Extended widget customization options including layout and branding"
+msgstr "लेआउट और ब्रांडिंग सहित विस्तारित विजेट अनुकूलन विकल्प"
+
+msgid "Option to display accessibility widget link in website footer"
+msgstr "वेबसाइट पाद में एक्सेसिबिलिटी विजेट लिंक प्रदर्शित करने का विकल्प"
+
+msgid "Enable readable fonts, reading mask, and title highlighting"
+msgstr "पठनीय फोंट, रीडिंग मास्क और शीर्षक हाइलाइटिंग सक्षम करें"
+
+msgid "Customize the widget color scheme to match your brand identity"
+msgstr ""
+"अपने ब्रांड की पहचान से मेल खाने के लिए विजेट रंग योजना को अनुकूलित करें"
+
+msgid "Includes all features from the Growth Plan"
+msgstr "विकास योजना से सभी सुविधाएँ शामिल हैं"
+
+msgid "Fully customizable widget with advanced control options"
+msgstr "उन्नत नियंत्रण विकल्पों के साथ पूरी तरह से अनुकूलन योग्य विजेट"
+
+msgid "Enable or disable media elements like audio, video, and GIFs"
+msgstr "ऑडियो, वीडियो और GIF जैसे मीडिया तत्वों को सक्षम या अक्षम करें"
+
+msgid "Personalized accessibility profiles for user-specific needs"
+msgstr "उपयोगकर्ता-विशिष्ट आवश्यकताओं के लिए व्यक्तिगत पहुंच प्रोफाइल"
+
+msgid "Priority chat support during business hours"
+msgstr "व्यावसायिक घंटों के दौरान प्राथमिकता चैट समर्थन"
+
+msgid "Includes all features from the Scale Plan"
+msgstr "स्केल प्लान से सभी फीचर्स शामिल हैं"
+
+msgid "Customize the widget launch icon and apply your own branding"
+msgstr "विजेट लॉन्च आइकन को अनुकूलित करें और अपनी खुद की ब्रांडिंग लागू करें"
+
+msgid "Remove default widget branding for a fully white-labeled experience"
+msgstr "पूरी तरह से सफेद-लेबल अनुभव के लिए डिफ़ॉल्ट विजेट ब्रांडिंग निकालें"
+
+msgid "Add a custom accessibility statement or external statement link"
+msgstr "एक कस्टम एक्सेसिबिलिटी स्टेटमेंट या बाहरी स्टेटमेंट लिंक जोड़ें"
+
+msgid "Prioritize and sort languages based on your customer base"
+msgstr "अपने ग्राहक आधार के आधार पर भाषाओं को प्राथमिकता और सॉर्ट करें"
+
+msgid "Dedicated account manager for priority onboarding and support"
+msgstr "प्राथमिकता वाले ऑनबोर्डिंग और समर्थन के लिए समर्पित खाता प्रबंधक"
+
+msgid "Language Sorting"
+msgstr "भाषा छंटाई"
+
+msgid "Established Plan"
+msgstr "Established Plan"
+
+msgid "Mobile view Design"
+msgstr "मोबाइल दृश्य डिजाइन"
+
+msgid ""
+"Enables multilingual support based on user language preferences or settings."
+msgstr ""
+"उपयोगकर्ता भाषा वरीयताओं या सेटिंग्स के आधार पर बहुभाषी समर्थन को सक्षम करता"
+" है।"
+
+msgid "Statement Link?"
+msgstr "कथन लिंक?"
+
+msgid ""
+"Enlarges or reduces content size without affecting layout, helping users "
+"with low vision."
+msgstr ""
+"लेआउट को प्रभावित किए बिना, कम दृष्टि वाले उपयोगकर्ताओं की मदद किए बिना "
+"सामग्री के आकार को बढ़ाता है या कम करता है।"
+
+msgid "You can place <strong>%s</strong> as link"
+msgstr "आप लिंक के रूप में <strong>%s </strong> रख सकते हैं"
+
+msgid "Established"
+msgstr "Established"
+
+msgid "Enter your statement page link here..."
+msgstr "अपना स्टेटमेंट पेज लिंक यहां दर्ज करें ..."
+
+msgid "Try Accessibility Assistant for free and instantly boost accessibility"
+msgstr ""
+"मुफ्त और तुरंत पहुंच को बढ़ावा देने के लिए एक्सेसिबिलिटी असिस्टेंट का प्रयास"
+" करें"
+
+msgid "Free"
+msgstr "Free"
+
+msgid "Standard support via email."
+msgstr "ईमेल के माध्यम से मानक समर्थन।"
+
+msgid ""
+"Please upgrade your plan to continue accessing premium accessibility "
+"features."
+msgstr ""
+"प्रीमियम एक्सेसिबिलिटी फीचर्स को जारी रखने के लिए कृपया अपनी योजना को "
+"अपग्रेड करें।"
+
+msgid ""
+"If you are on the Free plan, you can reach our support team by sending an "
+"email to"
+msgstr ""
+"यदि आप मुफ्त योजना पर हैं, तो आप एक ईमेल भेजकर हमारी सहायता टीम तक पहुँच "
+"सकते हैं"
+
+msgid "How to contact support if you are on the Free plan"
+msgstr "यदि आप मुफ्त योजना पर हैं तो समर्थन कैसे संपर्क करें"
+
+msgid "Upgrade Plan"
+msgstr "अपग्रेड योजना"
+
+msgid ""
+"You're on the Free plan! Unlock powerful accessibility tools by upgrading "
+"today."
+msgstr ""
+"आप मुफ्त योजना पर हैं!आज अपग्रेड करके शक्तिशाली पहुंच उपकरण अनलॉक करें।"
+
+msgid ""
+"You're on a Growth plan! Unlock even more features and customization options"
+" by upgrading today."
+msgstr ""
+"आप एक विकास योजना पर हैं!आज अपग्रेड करके और भी अधिक सुविधाओं और अनुकूलन "
+"विकल्पों को अनलॉक करें।"
+
+msgid ""
+"You're on a Scale plan! Unlock even more powerful features and tools by "
+"upgrading today."
+msgstr ""
+"आप एक स्केल प्लान पर हैं!आज अपग्रेड करके और भी अधिक शक्तिशाली सुविधाओं और "
+"उपकरणों को अनलॉक करें।"
+
+msgid ""
+"You're on the Premium plan! Enjoy priority support and exclusive advanced "
+"accessibility features by upgrading today."
+msgstr ""
+"आप प्रीमियम प्लान पर हैं!आज अपग्रेड करके प्राथमिकता समर्थन और अनन्य उन्नत "
+"पहुंच सुविधाओं का आनंद लें।"
+
+msgid ""
+"You're on the Established plan! You already have access to our top-tier "
+"features and tools."
+msgstr ""
+"आप स्थापित योजना पर हैं!आपके पास पहले से ही हमारी शीर्ष-स्तरीय सुविधाओं और "
+"उपकरणों तक पहुंच है।"
+
+msgid "<b>%s</b> / Year."
+msgstr "<b>%s</b> / Year."
+
+msgid "Save <b>%s</b> vs Monthly!"
+msgstr "Save <b>%s</b> vs Monthly!"
+
+msgid ""
+"Start by picking the monthly plan that suits your needs. Each plan offers "
+"different features and customization options. The plan you choose will "
+"determine which features you can access in the widget. Additionally, enjoy a"
+" free trial for 7-days to explore all the features and enhance your store's "
+"accessibility."
+msgstr ""
+"अपनी आवश्यकताओं के अनुरूप मासिक योजना चुनकर शुरू करें।प्रत्येक योजना विभिन्न"
+" सुविधाओं और अनुकूलन विकल्प प्रदान करती है।आपके द्वारा चुनी गई योजना यह "
+"निर्धारित करेगी कि आप किन सुविधाओं को विजेट में एक्सेस कर सकते हैं।इसके "
+"अतिरिक्त, सभी सुविधाओं का पता लगाने और अपने स्टोर की पहुंच को बढ़ाने के लिए "
+"7-दिनों के लिए एक नि: शुल्क परीक्षण का आनंद लें।"
+
+msgid "Try"
+msgstr "कोशिश"
+
+msgid "for free and instantly boost accessibility"
+msgstr "मुफ्त और तुरंत पहुंच को बढ़ावा देने के लिए"
+
+msgid "How to enable the Free plan"
+msgstr "मुफ्त योजना को कैसे सक्षम करें"
+
+msgid ""
+"To enable the Free plan, go to the Plan page and click on the Free button. "
+"Once clicked, a form will appear. Fill in all the required details, and the "
+"widget will automatically be displayed on the front end."
+msgstr ""
+"मुफ्त योजना को सक्षम करने के लिए, योजना पृष्ठ पर जाएं और मुफ्त बटन पर क्लिक "
+"करें।एक बार क्लिक करने के बाद, एक फॉर्म दिखाई देगा।सभी आवश्यक विवरणों को "
+"भरें, और विजेट स्वचालित रूप से सामने के छोर पर प्रदर्शित किया जाएगा।"
+
+msgid "Accessibility Scanner"
+msgstr "अभिगम्यता स्कैनर"
+
+msgid "Check Accessibility Free"
+msgstr "एक्सेसिबिलिटी फ्री की जाँच करें"
+
+msgid "Scan Your site"
+msgstr "अपनी साइट को स्कैन करें"
+
+msgid "Accessibility Score"
+msgstr "अभिगम्यता"
+
+msgid "Compliant"
+msgstr "अनुरूप"
+
+msgid "Automated Accessibility score has limitations"
+msgstr "स्वचालित पहुंच स्कोर की सीमाएँ हैं"
+
+msgid "Failed Checks"
+msgstr "असफल चेक"
+
+msgid "Compliant under WCAG 2.0, 2.1 & 2.2"
+msgstr "WCAG 2.0, 2.1 और 2.2 के तहत आज्ञाकारी"
+
+msgid "Categories detailed information"
+msgstr "श्रेणियां विस्तृत जानकारी"
+
+msgid "Not Applicable or It May Require Manual Audit"
+msgstr "लागू नहीं है या इसे मैनुअल ऑडिट की आवश्यकता हो सकती है"
+
+msgid "One Click to Make Your Website Accessible Today"
+msgstr "आज ही अपनी वेबसाइट को सुलभ बनाने के लिए एक क्लिक करें"
+
+msgid "Start My Compliance Plan"
+msgstr "मेरी अनुपालन योजना शुरू करें"
+
+msgid "Go Beyond Automation with Expert Audits"
+msgstr "विशेषज्ञ ऑडिट के साथ स्वचालन से परे जाएं"
+
+msgid ""
+"Automated scans can identify many accessibility issues, but they can’t "
+"capture every WCAG 2.1 and 2.2 requirement. Our expert manual audits close "
+"these gaps by providing in-depth reviews, actionable insights, and tailored "
+"remediation recommendations."
+msgstr ""
+"स्वचालित स्कैन कई एक्सेसिबिलिटी मुद्दों की पहचान कर सकते हैं, लेकिन वे "
+"प्रत्येक WCAG 2.1 और 2.2 की आवश्यकता पर कब्जा नहीं कर सकते हैं।हमारे "
+"विशेषज्ञ मैनुअल ऑडिट इन अंतरालों को गहराई से समीक्षा, कार्रवाई योग्य "
+"अंतर्दृष्टि और सिलवाया रीमेडिएशन सिफारिशों को प्रदान करके इन अंतरालों को बंद"
+" करते हैं।"
+
+msgid "Get a Detailed Expert Audit Report"
+msgstr "एक विस्तृत विशेषज्ञ ऑडिट रिपोर्ट प्राप्त करें"
+
+msgid "Detailed information by category"
+msgstr "श्रेणी द्वारा विस्तृत जानकारी"
+
+msgid "Free Accessibility Check"
+msgstr "नि: शुल्क पहुंच की जाँच"
+
+msgid ""
+"Unlock insights and free access to our accessibility plugin by submitting "
+"your details below."
+msgstr ""
+"नीचे अपना विवरण सबमिट करके हमारे एक्सेसिबिलिटी प्लगइन तक इनसाइट्स और फ्री "
+"एक्सेस अनलॉक करें।"
+
+msgid ""
+"The free widget is only available for use on the specific website URL you "
+"provided."
+msgstr ""
+"मुफ्त विजेट केवल आपके द्वारा प्रदान की गई विशिष्ट वेबसाइट URL पर उपयोग के "
+"लिए उपलब्ध है।"
+
+msgid "Verify your email"
+msgstr "अपना ईमेल सत्यापित करें"
+
+msgid "Enter the 6-digit OTP sent to your email address."
+msgstr "अपने ईमेल पते पर भेजे गए 6-अंकीय OTP दर्ज करें।"
+
+msgid "Submit"
+msgstr "जमा करना"
+
+msgid "Verify"
+msgstr "सत्यापित करें"
+
+msgid "Didn't receive the code?"
+msgstr "कोड प्राप्त नहीं किया?"
+
+msgid "Resend OTP"
+msgstr "OTP का पुनर्निर्माण करें"
+
+msgid "Already Registered"
+msgstr "पहले से ही पंजीकृत"
+
+msgid "The email or phone number you entered is already in use."
+msgstr "आपके द्वारा दर्ज किया गया ईमेल या फ़ोन नंबर पहले से ही उपयोग में है।"
+
+msgid "Close"
+msgstr "बंद करना"
+
+msgid "Your Name"
+msgstr "आपका नाम"
+
+msgid "Your Email"
+msgstr "आपका ईमेल"
+
+msgid "Your Mobile Number"
+msgstr "आपका मोबाइल नंबर"
+
+msgid "Your Website URL"
+msgstr "आपकी वेबसाइट का URL"
+
+msgid "Enter OTP"
+msgstr "OTP दर्ज करें"
+
+msgid "vs Monthly!"
+msgstr "बनाम मासिक!"
+
+msgid "Filter Content"
+msgstr "फ़िल्टर सामग्री"
+
+msgid ""
+"Quick navigation tool showing all Headings, Landmarks, and Links in one "
+"place."
+msgstr ""
+"त्वरित नेविगेशन टूल सभी शीर्षकों, स्थलों और लिंक को एक स्थान पर दिखाते हुए।"
+
+msgid "Want to remove branding for free?"
+msgstr "मुफ्त में ब्रांडिंग निकालना चाहते हैं?"
+
+msgid "Start a 7-Day Free Trial"
+msgstr "7-दिवसीय नि: शुल्क परीक्षण शुरू करें"
+
+msgid "Need help or want to remove branding?"
+msgstr "मदद चाहिए या ब्रांडिंग को हटाना चाहते हैं?"
+
+msgid "Start Free Trial"
+msgstr "निशुल्क आजमाइश शुरु करें"
+
+msgid "No relevant data is available for the specified range"
+msgstr "निर्दिष्ट सीमा के लिए कोई प्रासंगिक डेटा उपलब्ध नहीं है"
+
+msgid "Events Clicked"
+msgstr "घटनाओं पर क्लिक किया"
+
+msgid "No Significant Most Features Usage Found"
+msgstr "कोई महत्वपूर्ण सबसे अधिक सुविधाओं का उपयोग नहीं मिला"
+
+msgid ""
+"To ensure your site is accessible and user-friendly, add an Accessibility "
+"Assistance link to your footer menu:"
+msgstr ""
+"यह सुनिश्चित करने के लिए कि आपकी साइट सुलभ और उपयोगकर्ता के अनुकूल है, अपने "
+"पाद लेख मेनू में एक्सेसिबिलिटी असिस्टेंस लिंक जोड़ें:"
+
+msgid ""
+"Open your active theme’s <code>footer.php</code> or "
+"<code>functions.php</code> file (usually found in <code>/wp-"
+"content/themes/your-theme/</code>)."
+msgstr "अपने सक्रिय थीम का <कोड> पाद"
+
+msgid ""
+"Locate the place where you want to add the link (typically just before the "
+"closing <code>&lt;/footer&gt;</code> or <code>&lt;/body&gt;</code> tag)."
+msgstr ""
+"उस स्थान का पता लगाएं जहां आप लिंक जोड़ना चाहते हैं (आमतौर पर समापन "
+"<code>&lt;/footer &gt;</code> या <codes>&lt;/head&gt;</code> टैग से ठीक "
+"पहले)।"
+
+msgid "Add the following HTML code to insert the link:"
+msgstr "लिंक डालने के लिए निम्नलिखित HTML कोड जोड़ें:"
+
+msgid "Refresh your website to see the link appear in the footer."
+msgstr "फ़ुट्स में लिंक दिखाई देने के लिए अपनी वेबसाइट को रिफ्रेश करें।"
+
+msgid ""
+"Note: It is recommended to use a child theme to prevent your changes from "
+"being lost during theme updates."
+msgstr ""
+"नोट: थीम अपडेट के दौरान आपके परिवर्तनों को खो जाने से बचाने के लिए चाइल्ड "
+"थीम का उपयोग करने की अनुशंसा की जाती है।"
+
+msgid "If you need further assistance, please contact us at"
+msgstr "यदि आपको और सहायता की आवश्यकता है, तो कृपया हमसे संपर्क करें"
+
+msgid "Get Started: Activate Widget and Add Footer Link"
+msgstr "शुरू करें: विजेट को सक्रिय करें और पाद लिंक जोड़ें"
+
+msgid "Navigate to Settings and switch on the Accessibility widget."
+msgstr "सेटिंग्स पर नेविगेट करें और एक्सेसिबिलिटी विजेट पर स्विच करें।"
+
+msgid "How to Add an Accessibility Link to Your Footer"
+msgstr "अपने फ़ुटर में एक्सेसिबिलिटी लिंक कैसे जोड़ें"
+
+msgid "Enable/"
+msgstr "सक्षम करना/"
+
+msgid ""
+"Enjoy a %1$s7-day free trial%2$s with access to the selected plan's "
+"features."
+msgstr ""
+"चयनित योजना की सुविधाओं तक पहुंच के साथ %1$s7-दिन के निःशुल्क परीक्षण%2$s का"
+" आनंद लें।"
+
+msgid ""
+"Get a %1$s15%% discount%2$s on a yearly subscription when you select the "
+"%1$sGrowth Plan.%2$s"
+msgstr ""
+"जब आप %1$sग्रोथ प्लान चुनते हैं तो वार्षिक सदस्यता पर %1$s15%% छूट%2$s "
+"प्राप्त करें।%2$s"
+
+msgid ""
+"Get a %1$s20%% discount%2$s on a yearly subscription when you select the "
+"%1$sScale Plan.%2$s"
+msgstr ""
+"जब आप %1$sस्केल प्लान चुनते हैं तो वार्षिक सदस्यता पर %1$s20%% छूट%2$s "
+"प्राप्त करें।%2$s"
+
+msgid ""
+"Get a %1$s25%% discount%2$s on a yearly subscription when you select the "
+"%1$sEstablished Plan.%2$s"
+msgstr ""
+"जब आप %1$sस्थापित योजना का चयन करते हैं तो वार्षिक सदस्यता पर %1$s25%% "
+"छूट%2$s प्राप्त करें।%2$s"
+
+msgid ""
+"Enjoy a %1$s7-day free trial%2$s with access to the selected plan's "
+"features:"
+msgstr ""
+"चयनित योजना की सुविधाओं तक पहुंच के साथ %1$s7-दिन के निःशुल्क परीक्षण%2$s का"
+" आनंद लें:"
+
+msgid "Widget Title on Hover"
+msgstr "होवर पर विजेट शीर्षक"
+
+msgid "Disable Hover text on widget and widget Loader"
+msgstr "विजेट और विजेट लोडर पर होवर टेक्स्ट अक्षम करें"
+
+msgid "Verify Widget & Remove Branding"
+msgstr "विजेट सत्यापित करें और ब्रांडिंग हटाएँ"
+
+msgid ""
+"Once the accessibility widget’s functionality is verified, we’ll proceed to "
+"remove all branding for your white-label configuration."
+msgstr ""
+"एक बार एक्सेसिबिलिटी विजेट की कार्यक्षमता सत्यापित हो जाने के बाद, हम आपके "
+"व्हाइट-लेबल कॉन्फ़िगरेशन के लिए सभी ब्रांडिंग को हटाने के लिए आगे बढ़ेंगे।"
+
+msgid "Contact Us"
+msgstr "हमसे संपर्क करें"
+
+msgid ""
+"Open your active theme's <code>footer.php</code> or "
+"<code>functions.php</code> file (usually found in <code>/wp-"
+"content/themes/your-theme/</code>)."
+msgstr ""
+"अपनी सक्रिय थीम की <code>footer.php</code> या <code>functions.php</code> "
+"फ़ाइल खोलें (आमतौर पर <code>/wp-content/themes/your-theme/</code> में पाई "
+"जाती है)।"
+
+msgid "Disable Hover Text"
+msgstr "होवर टेक्स्ट अक्षम करें"
+
+msgid "Search"
+msgstr "खोज"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid "Save Rankings"
+msgstr "रैंकिंग सहेजें"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid "Rank"
+msgstr "पद"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid ""
+"You're on the %s plan! Unlock powerful accessibility tools by upgrading "
+"today."
+msgstr ""
+"आप %s योजना पर हैं! आज ही अपग्रेड करके शक्तिशाली एक्सेसिबिलिटी टूल अनलॉक "
+"करें।"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid ""
+"You're on a %s plan! Unlock even more features and customization options by "
+"upgrading today."
+msgstr ""
+"आप %s योजना पर हैं! आज ही अपग्रेड करके और भी अधिक सुविधाएँ और अनुकूलन विकल्प"
+" अनलॉक करें।"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid ""
+"You're on the %s plan! Enjoy priority support and exclusive advanced "
+"accessibility features by upgrading today."
+msgstr ""
+"आप %s योजना पर हैं! आज ही अपग्रेड करके प्राथमिकता समर्थन और विशिष्ट उन्नत "
+"पहुंच सुविधाओं का आनंद लें।"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid "Includes all features from the %s Plan"
+msgstr "%s योजना की सभी सुविधाएँ शामिल हैं"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid ""
+"Get a %1$s15%% discount%2$s on a yearly subscription when you select the "
+"%1$s%3$s Plan.%2$s"
+msgstr ""
+"जब आप %1$s%3$s योजना चुनते हैं तो वार्षिक सदस्यता पर %1$s15%% छूट%2$s "
+"प्राप्त करें।%2$s"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid ""
+"Get a %1$s20%% discount%2$s on a yearly subscription when you select the "
+"%1$s%3$s Plan.%2$s"
+msgstr ""
+"जब आप %1$s%3$s योजना का चयन करते हैं तो वार्षिक सदस्यता पर %1$s20%% छूट%2$s "
+"प्राप्त करें।%2$s"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid ""
+"Get a %1$s25%% discount%2$s on a yearly subscription when you select the "
+"%1$s%3$s Plan.%2$s"
+msgstr ""
+"जब आप %1$s%3$s योजना का चयन करते हैं तो वार्षिक सदस्यता पर %1$s25%% छूट%2$s "
+"प्राप्त करें।%2$s"
+
+msgid "5 out of 5 stars"
+msgstr "5 में से 5 स्टार"
+
+msgid "ADHD should not be empty."
+msgstr "एडीएचडी खाली नहीं होना चाहिए."
+
+msgid "AI Easy LLMs.txt Generator"
+msgstr "एआई आसान LLMs.txt जेनरेटर"
+
+msgid "AI Fit Finder"
+msgstr "एआई फिट फाइंडर"
+
+msgid "AI Fit Finder Size Recommender"
+msgstr "एआई फ़िट खोजक आकार अनुशंसाकर्ता"
+
+msgid ""
+"Access quick and detailed answers across all categories, helping you "
+"understand your accessibility tools without confusion."
+msgstr ""
+"सभी श्रेणियों में त्वरित और विस्तृत उत्तरों तक पहुंचें, जिससे आपको बिना किसी"
+" भ्रम के अपने एक्सेसिबिलिटी टूल को समझने में मदद मिलेगी।"
+
+msgid "Accessibility Features Overview"
+msgstr "अभिगम्यता सुविधाओं का अवलोकन"
+
+msgid "Accessibility Fixes Applied"
+msgstr "अभिगम्यता सुधार लागू"
+
+msgid "Accessibility Profiles"
+msgstr "अभिगम्यता प्रोफ़ाइल"
+
+msgid "Accessibility Scanner History"
+msgstr "अभिगम्यता स्कैनर इतिहास"
+
+msgid "Accessibility Scanner Result"
+msgstr "अभिगम्यता स्कैनर परिणाम"
+
+msgid "Accessibility Usage Insights"
+msgstr "अभिगम्यता उपयोग अंतर्दृष्टि"
+
+msgid "Activate App"
+msgstr "ऐप सक्रिय करें"
+
+msgid "Admin"
+msgstr "व्यवस्थापक"
+
+msgid "All Page"
+msgstr "सभी पेज"
+
+msgid "Also Available On Other Platforms"
+msgstr "अन्य प्लेटफ़ॉर्म पर भी उपलब्ध है"
+
+msgid "Analytics Overview"
+msgstr "विश्लेषिकी अवलोकन"
+
+msgid "Analytics overview"
+msgstr "विश्लेषिकी सिंहावलोकन"
+
+msgid "App Status"
+msgstr "ऐप स्थिति"
+
+msgid "Are plans feature-gated?"
+msgstr "क्या योजनाएँ सुविधायुक्त हैं?"
+
+msgid "Automated scans can't catch everything. Get a full manual audit."
+msgstr ""
+"स्वचालित स्कैन सब कुछ नहीं पकड़ सकता। पूर्ण मैन्युअल ऑडिट प्राप्त करें."
+
+msgid "Automated score has limitations"
+msgstr "स्वचालित स्कोर की सीमाएँ हैं"
+
+msgid ""
+"Automatic scans to ensure your store stays compliant with accessibility "
+"standards over time"
+msgstr ""
+"यह सुनिश्चित करने के लिए स्वचालित स्कैन कि आपका स्टोर समय के साथ पहुंच "
+"मानकों के अनुरूप बना रहे"
+
+msgid "Bargain App"
+msgstr "सौदा ऐप"
+
+msgid "Bargain App by CartCoders"
+msgstr "कार्टकोडर्स द्वारा सौदा ऐप"
+
+msgid "Blind should not be empty."
+msgstr "अंधा खाली नहीं होना चाहिए."
+
+msgid "Can I use this with multilingual stores?"
+msgstr "क्या मैं इसका उपयोग बहुभाषी स्टोरों के साथ कर सकता हूँ?"
+
+msgid "Cancel should not be empty."
+msgstr "रद्द करना खाली नहीं होना चाहिए."
+
+msgid "Chat With Us"
+msgstr "हमारे साथ चैट करें"
+
+msgid "Chat with our support team for quick help and instant guidance."
+msgstr ""
+"त्वरित सहायता और त्वरित मार्गदर्शन के लिए हमारी सहायता टीम से चैट करें।"
+
+msgid "Cognitive and Learning should not be empty."
+msgstr "संज्ञानात्मक और सीखना खाली नहीं होना चाहिए."
+
+msgid "Collect offers and increase conversions on product pages."
+msgstr "उत्पाद पृष्ठों पर ऑफ़र एकत्र करें और रूपांतरण बढ़ाएँ।"
+
+msgid "Completed"
+msgstr "पुरा होना।"
+
+msgid "Configure accessibility menu controls and behavior."
+msgstr "पहुंच-योग्यता मेनू नियंत्रण और व्यवहार कॉन्फ़िगर करें."
+
+msgid "Contact Us."
+msgstr "हमसे संपर्क करें"
+
+msgid "Contact us."
+msgstr "हमसे संपर्क करें"
+
+msgid "Contrast should not be empty."
+msgstr "कंट्रास्ट खाली नहीं होना चाहिए."
+
+msgid "Control AI crawler access to low-value and sensitive pages."
+msgstr "कम-मूल्य और संवेदनशील पृष्ठों तक एआई क्रॉलर पहुंच को नियंत्रित करें।"
+
+msgid "Current Plan: %s"
+msgstr "वर्तमान योजना: %s"
+
+msgid "Cursor should not be empty."
+msgstr "कर्सर खाली नहीं होना चाहिए."
+
+msgid "Customize icon, position, and appearance settings."
+msgstr "आइकन, स्थिति और उपस्थिति सेटिंग्स को अनुकूलित करें।"
+
+msgid "Customize the size of the accessibility widget to your preference"
+msgstr "Customise the size of the accessibility widget to your preference"
+
+msgid "Daily"
+msgstr "दैनिक"
+
+msgid "Day Of Week"
+msgstr "सप्ताह का दिन"
+
+msgid "Default should not be empty."
+msgstr "डिफ़ॉल्ट खाली नहीं होना चाहिए."
+
+msgid "Detailed Information By Category"
+msgstr "श्रेणी के अनुसार विस्तृत जानकारी"
+
+msgid "Disabled"
+msgstr "अक्षम"
+
+msgid "Dyslexia should not be empty."
+msgstr "डिस्लेक्सिया खाली नहीं होना चाहिए."
+
+msgid "Elderly should not be empty."
+msgstr "बुजुर्गों को खाली नहीं रहना चाहिए."
+
+msgid "Enable / Disable"
+msgstr "अक्षम सक्षम"
+
+msgid "Enable or disable features that improve your website's accessibility."
+msgstr ""
+"उन सुविधाओं को सक्षम या अक्षम करें जो आपकी वेबसाइट की पहुंच में सुधार करती "
+"हैं।"
+
+msgid "Enable our plugin to see it visible on your website."
+msgstr "इसे अपनी वेबसाइट पर दृश्यमान देखने के लिए हमारा प्लगइन सक्षम करें।"
+
+msgid "Enabled"
+msgstr "सक्रिय"
+
+msgid "FAQs"
+msgstr "पूछे जाने वाले प्रश्न"
+
+msgid "Feature Activity Highlights"
+msgstr "फ़ीचर गतिविधि हाइलाइट्स"
+
+msgid "Features & Functionality"
+msgstr "विशेषताएं एवं कार्यक्षमता"
+
+msgid "Filter Content should not be empty."
+msgstr "फ़िल्टर सामग्री खाली नहीं होनी चाहिए."
+
+msgid "Find your best fit with guided size recommendations."
+msgstr "निर्देशित आकार अनुशंसाओं के साथ अपना सर्वश्रेष्ठ फिट ढूंढें।"
+
+msgid "Free Plan"
+msgstr "Free Plan"
+
+msgid "Friday"
+msgstr "शुक्रवार"
+
+msgid "Get Expert Audit Report."
+msgstr "विशेषज्ञ ऑडिट रिपोर्ट प्राप्त करें।"
+
+msgid "Get Live Chat Support"
+msgstr "लाइव चैट सहायता प्राप्त करें"
+
+msgid "Gif Hide"
+msgstr "GIF छिपाएं"
+
+msgid "Go Beyond Automation With Expert Audits"
+msgstr "विशेषज्ञ ऑडिट के साथ स्वचालन से आगे बढ़ें"
+
+msgid "Group Of Pages"
+msgstr "पेजों का समूह"
+
+msgid "Have Questions Or Need Assistance? %s"
+msgstr "प्रश्न हैं या सहायता चाहिए? %s"
+
+msgid "Hello %s"
+msgstr "नमस्कार %s"
+
+msgid "How do I get help if I face issues?"
+msgstr "यदि मुझे समस्याओं का सामना करना पड़ता है तो मुझे सहायता कैसे मिलेगी?"
+
+msgid ""
+"It helps store owners offer a more accessible browsing experience with "
+"controls for text, contrast, navigation, media, and language support."
+msgstr ""
+"यह स्टोर मालिकों को टेक्स्ट, कंट्रास्ट, नेविगेशन, मीडिया और भाषा समर्थन के "
+"नियंत्रण के साथ अधिक सुलभ ब्राउज़िंग अनुभव प्रदान करने में मदद करता है।"
+
+msgid "LLMs.txt Generator"
+msgstr "LLMs.txt जेनरेटर"
+
+msgid "Language Settings"
+msgstr "भाषा सेटिंग्स"
+
+msgid "Last 30 Days"
+msgstr "पिछले 30 दिन"
+
+msgid "Last 7 Days"
+msgstr "पिछले 7 दिन"
+
+msgid "Last Month"
+msgstr "पिछला महीना"
+
+msgid "Lawful Risk"
+msgstr "वैध जोखिम"
+
+msgid "Limited Scan Notice"
+msgstr "सीमित स्कैन सूचना"
+
+msgid "Manage Features"
+msgstr "सुविधाओं को प्रबंधित करें"
+
+msgid "Monday"
+msgstr "सोमवार"
+
+msgid "Motor Impaired should not be empty."
+msgstr "मोटर इंपेयरड खाली नहीं होना चाहिए।"
+
+msgid "Multi-Language Support"
+msgstr "बहु-भाषा समर्थन"
+
+msgid "Need Any Help?"
+msgstr "किसी मदद की ज़रूरत?"
+
+msgid "Next"
+msgstr "अगला"
+
+msgid "No scan history found (or API response is empty)."
+msgstr "कोई स्कैन इतिहास नहीं मिला (या एपीआई प्रतिक्रिया खाली है)।"
+
+msgid "Not Sure Which Plan Fits Best?"
+msgstr "निश्चित नहीं कि कौन सी योजना सबसे उपयुक्त है?"
+
+msgid "One Click To Make Your Website Accessible Today"
+msgstr "अपनी वेबसाइट को आज ही सुलभ बनाने के लिए एक क्लिक"
+
+msgid ""
+"Only the first page of your website will be scanned. To request a full-site "
+"accessibility scan, please reach out to our team."
+msgstr ""
+"आपकी वेबसाइट का केवल पहला पृष्ठ ही स्कैन किया जाएगा। पूर्ण-साइट "
+"एक्सेसिबिलिटी स्कैन का अनुरोध करने के लिए, कृपया हमारी टीम से संपर्क करें।"
+
+msgid "Open"
+msgstr "खुला"
+
+msgid ""
+"Our team can help you choose the right plan based on your store size, "
+"accessibility goals, and support needs."
+msgstr ""
+"हमारी टीम आपके स्टोर के आकार, पहुंच लक्ष्यों और समर्थन आवश्यकताओं के आधार पर"
+" सही योजना चुनने में आपकी मदद कर सकती है।"
+
+msgid "Page URL"
+msgstr "पेज यूआरएल"
+
+msgid "Platform & Integration"
+msgstr "प्लेटफार्म एवं एकीकरण"
+
+msgid "Please enter a valid URL to scan."
+msgstr "कृपया स्कैन करने के लिए एक वैध यूआरएल दर्ज करें।"
+
+msgid "Prev"
+msgstr "पिछला"
+
+msgid "Pro Plan"
+msgstr "प्रो योजना"
+
+msgid "Quickstart"
+msgstr "त्वरित शुरुआत"
+
+msgid "Real Customer Questions"
+msgstr "वास्तविक ग्राहक प्रश्न"
+
+msgid "Recommended Apps"
+msgstr "अनुशंसित ऐप्स"
+
+msgid "Refresh"
+msgstr "ताज़ा करना"
+
+msgid "Report Date"
+msgstr "रिपोर्ट दिनांक"
+
+msgid "Run scans and review accessibility findings."
+msgstr "स्कैन चलाएं और पहुंच संबंधी निष्कर्षों की समीक्षा करें।"
+
+msgid "Saturday"
+msgstr "शनिवार"
+
+msgid "Scan"
+msgstr "स्कैन"
+
+msgid "Scan Interval"
+msgstr "स्कैन अंतराल"
+
+msgid "Scan Queued"
+msgstr "स्कैन कतारबद्ध"
+
+msgid "Scan Queued â Waiting To Startâ¦"
+msgstr "स्कैन कतारबद्ध - प्रारंभ होने की प्रतीक्षा में..."
+
+msgid "Scan Scope"
+msgstr "स्कैन का दायरा"
+
+msgid "Scan To Check Compliance Of Accessibility"
+msgstr "अभिगम्यता के अनुपालन की जांच करने के लिए स्कैन करें"
+
+msgid "Scanner Result"
+msgstr "स्कैनर परिणाम"
+
+msgid "Schedule a Call"
+msgstr "कॉल शेड्यूल करें"
+
+msgid "Scheduled Scan"
+msgstr "अनुसूचित स्कैन"
+
+msgid "Search should not be empty."
+msgstr "खोज खाली नहीं होनी चाहिए."
+
+msgid "Select Language"
+msgstr "भाषा चुने"
+
+msgid "Set up translation visibility and language priorities."
+msgstr "अनुवाद दृश्यता और भाषा प्राथमिकताएँ निर्धारित करें।"
+
+msgid "Set wholesale rules and simplify B2B pricing."
+msgstr "थोक नियम निर्धारित करें और B2B मूल्य निर्धारण को सरल बनाएं।"
+
+msgid "Shopify"
+msgstr "Shopify"
+
+msgid "Shopline"
+msgstr "दुकान"
+
+msgid "Showing"
+msgstr "दिखा"
+
+msgid "Specific Page"
+msgstr "विशिष्ट पृष्ठ"
+
+msgid "Start Live Chat"
+msgstr "लाइव चैट प्रारंभ करें"
+
+msgid "Start with a %1$s7-day free trial%2$s to experience all features:"
+msgstr ""
+"सभी सुविधाओं का अनुभव लेने के लिए %1$s7-दिवसीय निःशुल्क परीक्षण%2$s से "
+"शुरुआत करें:"
+
+msgid "Status"
+msgstr "स्थिति"
+
+msgid "Sunday"
+msgstr "रविवार"
+
+msgid "Support & Partnership"
+msgstr "समर्थन एवं साझेदारी"
+
+msgid "The site url you entered is already registered."
+msgstr "आपके द्वारा दर्ज किया गया साइट यूआरएल पहले से ही पंजीकृत है।"
+
+msgid "This Month"
+msgstr "इस महीने"
+
+msgid "Thursday"
+msgstr "गुरुवार"
+
+msgid "Time Of Day"
+msgstr "अपना समय"
+
+msgid "To Scan All Page Or Group Of Pages, Please"
+msgstr "कृपया सभी पेज या पेजों के समूह को स्कैन करने के लिए"
+
+msgid "Total Accessibility Scans"
+msgstr "कुल अभिगम्यता स्कैन"
+
+msgid "Tuesday"
+msgstr "मंगलवार"
+
+msgid "Unable to render audit result."
+msgstr "ऑडिट परिणाम प्रस्तुत करने में असमर्थ."
+
+msgid "Upgrade your plan to enable these features."
+msgstr "इन सुविधाओं को सक्षम करने के लिए अपनी योजना को अपग्रेड करें।"
+
+msgid "Use this guide to quickly set up your Accessibility Assistant widget."
+msgstr ""
+"अपने एक्सेसिबिलिटी असिस्टेंट विजेट को तुरंत सेट करने के लिए इस गाइड का उपयोग"
+" करें।"
+
+msgid "View Analytics"
+msgstr "विश्लेषिकी देखें"
+
+msgid "View Result"
+msgstr "परिणाम देखें"
+
+msgid "Virtual Keyboard should not be empty."
+msgstr "वर्चुअल कीबोर्ड खाली नहीं होना चाहिए."
+
+msgid "Website screenshot"
+msgstr "वेबसाइट स्क्रीनशॉट"
+
+msgid "Wednesday"
+msgstr "बुधवार"
+
+msgid "Weekly"
+msgstr "साप्ताहिक"
+
+msgid "Welcome to: Accessibility Assistant"
+msgstr "एक्सेसिबिलिटी असिस्टेंट में आपका स्वागत है"
+
+msgid "What does this plugin help with?"
+msgstr "यह प्लगइन किसमें मदद करता है?"
+
+msgid "Wholesale App"
+msgstr "थोक ऐप"
+
+msgid "Wholesale Price & B2B Solution"
+msgstr "थोक मूल्य और B2B समाधान"
+
+msgid "Widget Content / Appearance"
+msgstr "विजेट सामग्री/उपस्थिति"
+
+msgid "Widget Engagements"
+msgstr "विजेट संलग्नक"
+
+msgid "Wix"
+msgstr "विक्स"
+
+msgid ""
+"Yes. Each plan unlocks additional controls and customization. Your current "
+"plan determines what appears as enabled in admin pages."
+msgstr ""
+"हाँ। प्रत्येक योजना अतिरिक्त नियंत्रण और अनुकूलन को अनलॉक करती है। आपकी "
+"वर्तमान योजना यह निर्धारित करती है कि व्यवस्थापक पृष्ठों में क्या सक्षम "
+"दिखाई देगा।"
+
+msgid ""
+"Yes. Higher plans support broad language coverage, language controls, and "
+"easier multilingual storefront accessibility."
+msgstr ""
+"हाँ। उच्च योजनाएं व्यापक भाषा कवरेज, भाषा नियंत्रण और आसान बहुभाषी "
+"स्टोरफ्रंट पहुंच का समर्थन करती हैं।"
+
+msgid ""
+"You can reach the support team through the contact link in the footer. Paid "
+"plans include stronger support options based on tier."
+msgstr ""
+"आप पाद लेख में संपर्क लिंक के माध्यम से सहायता टीम तक पहुंच सकते हैं। भुगतान"
+" योजनाओं में स्तर के आधार पर मजबूत समर्थन विकल्प शामिल हैं।"
+
+msgid "You have member access"
+msgstr "आपके पास सदस्य पहुंच है"
+
+msgid "Your scan is in the queue and will start soon."
+msgstr "आपका स्कैन कतार में है और जल्द ही शुरू हो जाएगा।"
+
+msgid "of"
+msgstr "का"
+
+msgid "records"
+msgstr "अभिलेख"
+
+msgid "result"
+msgstr "परिणाम"
+
+msgid "warning sign"
+msgstr "चेतावनी का संकेत"
+
+msgid "Chat With Our Support Team For Quick Help And Instant Guidance."
+msgstr ""
+"त्वरित सहायता और त्वरित मार्गदर्शन के लिए हमारी सहायता टीम से चैट करें।"
+
+msgid "Customize Icon, Position, And Appearance Settings."
+msgstr "आइकन, स्थिति और उपस्थिति सेटिंग्स को अनुकूलित करें।"
+
+msgid "Enable Our Plugin To See It Visible On Your Website."
+msgstr "इसे अपनी वेबसाइट पर देखने के लिए हमारे प्लगइन को सक्षम करें।"
+
+msgid ""
+"Only The First Page Of Your Website Will Be Scanned. To Request A Full-Site "
+"Accessibility Scan, Please Reach Out To Our Team."
+msgstr ""
+"आपकी वेबसाइट का केवल पहला पृष्ठ ही स्कैन किया जाएगा। पूर्ण-साइट "
+"एक्सेसिबिलिटी स्कैन का अनुरोध करने के लिए, कृपया हमारी टीम से संपर्क करें।"
+
+msgid "Sepcific Page"
+msgstr "सेपसिफिक पेज"
+
+msgid "Set Up Translation Visibility And Language Priorities."
+msgstr "अनुवाद दृश्यता और भाषा प्राथमिकताएँ निर्धारित करें।"

@@ -1,0 +1,3378 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: gpt-po v1.1.2\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-03-12T20:46:18+00:00\n"
+"PO-Revision-Date: 2025-03-12T20:46:18+00:00\n"
+"Language: \n"
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+#: suremembers.php
+#: admin/admin-menu.php:167
+#: admin/admin-menu.php:168
+#: integrations/buddyboss/buddyboss.php:60
+#: integrations/surecart-integration.php:54
+#: integrations/woocommerce.php:390
+msgid "SureMembers"
+msgstr "SureMembers"
+
+#. Description of the plugin
+#: suremembers.php
+msgid "A simple yet powerful way to add content restriction to your website."
+msgstr "Una forma simple pero poderosa de añadir restricciones de contenido a tu sitio web."
+
+#: admin/admin-menu.php:517
+#: admin/settings-screen.php:315
+#: assets/build/suremembers.js:7
+msgid "Administrator"
+msgstr "Administrador"
+
+#: assets/build/suremembers.js:19
+#: assets/build/suremembers.js:25
+#: assets/build/suremembers.js:27
+#: assets/build/suremembers.js:39
+msgid "Active"
+msgstr "Activo"
+
+#: assets/build/suremembers.js:25
+#: assets/build/suremembers.js:27
+msgid "Priority"
+msgstr "Prioridad"
+
+#: admin/admin-menu.php:198
+#: admin/admin-menu.php:199
+#: assets/build/suremembers.js:1
+#: assets/build/suremembers.js:38
+msgid "Users"
+msgstr "Usuarios"
+
+#: assets/build/suremembers.js:1
+msgid "Unlicensed"
+msgstr "Sin licencia"
+
+#: assets/build/suremembers.js:1
+msgid "Licensed"
+msgstr "Con licencia"
+
+#: admin/admin-menu.php:1132
+msgid "Missing Post ID."
+msgstr "Falta el ID de la publicación."
+
+#: admin/admin-menu.php:1136
+msgid "Missing Post status data."
+msgstr "Faltan datos de estado de la publicación."
+
+#: admin/admin-menu.php:1066
+#: admin/admin-menu.php:1168
+#: inc/routers/members.php:42
+msgid "Invalid data."
+msgstr "Datos no válidos."
+
+#: admin/admin-menu.php:1059
+msgid "Invalid post id."
+msgstr "Id de publicación no válido."
+
+#: admin/admin-menu.php:1077
+msgid "Published successfully"
+msgstr "Publicado con éxito"
+
+#: admin/admin-menu.php:1088
+msgid "Updating failed"
+msgstr "La actualización falló"
+
+#: admin/admin-menu.php:1090
+msgid "Archived successfully"
+msgstr "Archivado con éxito"
+
+#: admin/admin-menu.php:1097
+msgid "Deleted successfully"
+msgstr "Eliminado con éxito"
+
+#: admin/admin-menu.php:1099
+msgid "Delete operation failed"
+msgstr "La operación de eliminación falló"
+
+#: admin/admin-menu.php:1104
+msgid "Invalid status."
+msgstr "Estado no válido."
+
+#: admin/admin-menu.php:1120
+msgid "Status updating failed"
+msgstr "Error al actualizar el estado"
+
+#: admin/admin-menu.php:1164
+#: admin/admin-menu.php:1597
+#: admin/gutenberg-admin-bar.php:111
+#: admin/menu-restriction.php:130
+#: admin/restrictions.php:132
+#: admin/settings-screen.php:375
+#: admin/settings-screen.php:429
+#: admin/settings-screen.php:476
+#: admin/settings-screen.php:514
+#: admin/settings-screen.php:642
+#: admin/settings-screen.php:681
+#: admin/user-access.php:426
+#: admin/user-access.php:576
+#: admin/user-access.php:607
+#: admin/user-access.php:642
+#: inc/admin-bar.php:133
+#: inc/downloads.php:404
+#: inc/routers/members.php:154
+#: inc/routers/users.php:476
+#: modules/base-module.php:59
+msgid "Current user does not have required permission."
+msgstr "El usuario actual no tiene el permiso requerido."
+
+#: admin/admin-menu.php:1181
+#: inc/routers/members.php:61
+msgid "No post available for this post type."
+msgstr "No hay publicaciones disponibles para este tipo de publicación."
+
+#: admin/admin-menu.php:1210
+#: admin/admin-menu.php:1377
+#: admin/admin-menu.php:1409
+#: admin/admin-menu.php:1441
+msgid "No data received."
+msgstr "No se recibieron datos."
+
+#: admin/admin-menu.php:1241
+msgid "Title can't be empty."
+msgstr "El título no puede estar vacío."
+
+#: admin/admin-menu.php:1363
+msgid "Rule saved successfully."
+msgstr "Regla guardada con éxito."
+
+#: admin/admin-menu.php:1430
+msgid "Changes updated."
+msgstr "Cambios actualizados."
+
+#: admin/admin-menu.php:1469
+msgid "Basic"
+msgstr "Básico"
+
+#: admin/admin-menu.php:1471
+msgid "Entire Website"
+msgstr "Sitio web completo"
+
+#: admin/admin-menu.php:1509
+msgid "Specific Target"
+msgstr "Objetivo específico"
+
+#: admin/admin-menu.php:1511
+msgid "Specific Pages / Posts / Taxonomies, etc."
+msgstr "Páginas específicas / Publicaciones / Taxonomías, etc."
+
+#: admin/admin-menu.php:1517
+msgid "Specific Url"
+msgstr "Url específica"
+
+#: admin/admin-menu.php:1519
+msgid "URL matching"
+msgstr "Coincidencia de URL"
+
+#. translators: %s post label
+#. translators: %1$s: Post type name.
+#. Translators: %s Post Type Label
+#: admin/admin-menu.php:1562
+#: inc/utils.php:191
+#: modules/base-module.php:225
+#, php-format
+msgid "All %s"
+msgstr "Todos %s"
+
+#. translators: %s taxonomy label
+#: admin/admin-menu.php:1570
+#, php-format
+msgid "All %s Archive"
+msgstr "Todo el archivo de %s"
+
+#. translators: %s title.
+#. translators: %s label.
+#: admin/admin-menu.php:1659
+#: admin/admin-menu.php:1679
+#: inc/utils.php:219
+#: modules/base-module.php:249
+#, php-format
+msgid "Child of %s"
+msgstr "Hijo de %s"
+
+#: admin/gutenberg-admin-bar.php:118
+msgid "Post ID missing"
+msgstr "Falta el ID de la publicación"
+
+#: admin/gutenberg-admin-bar.php:122
+msgid "Post Type missing"
+msgstr "Falta el tipo de publicación"
+
+#: admin/login-redirect.php:83
+msgid "This functionality has been deactivated due to the URL redirection settings of SureMembers."
+msgstr "Esta funcionalidad ha sido desactivada debido a la configuración de redirección de URL de SureMembers."
+
+#: admin/menu-restriction.php:136
+#: admin/settings-screen.php:612
+msgid "No search result found"
+msgstr "No se encontraron resultados de búsqueda"
+
+#: admin/restrictions.php:170
+msgid "No post available for this keyword."
+msgstr "No hay publicaciones disponibles para esta palabra clave."
+
+#: admin/rules-engine.php:61
+#: admin/rules-engine.php:63
+#: assets/build/suremembers.js:27
+msgid "Add New"
+msgstr "Agregar nuevo"
+
+#. Translators: post count
+#: admin/rules-engine.php:428
+#, php-format
+msgid "Archive <span class=\"count\">(%s)</span>"
+msgid_plural "Archive <span class=\"count\">(%s)</span>"
+msgstr[0] "Archivo <span class=\"count\">(%s)</span>"
+msgstr[1] ""
+
+#: admin/rules-engine.php:105
+#: admin/rules-engine.php:168
+#: admin/rules-engine.php:219
+msgid "Something wrong is happening.."
+msgstr "Algo malo está sucediendo.."
+
+#: admin/rules-engine.php:170
+msgid "The password field is empty."
+msgstr "El campo de la contraseña está vacío."
+
+#: admin/rules-engine.php:173
+msgid "The username field is empty."
+msgstr "El campo de nombre de usuario está vacío."
+
+#. translators: %s will be entered user's name.
+#: admin/rules-engine.php:195
+#, php-format
+msgid "The username <strong>%s</strong> is not registered on this site. If you are unsure of your username, try your email address instead."
+msgstr "El nombre de usuario <strong>%s</strong> no está registrado en este sitio. Si no estás seguro de tu nombre de usuario, intenta con tu dirección de correo electrónico en su lugar."
+
+#. translators: %s will be entered user's name.
+#: admin/rules-engine.php:198
+#, php-format
+msgid "The password you entered for the username <strong>%s</strong> is incorrect."
+msgstr "La contraseña que ingresaste para el nombre de usuario <strong>%s</strong> es incorrecta."
+
+#: admin/rules-engine.php:227
+msgid "Something went wrong. Reload the page and try again."
+msgstr "Algo salió mal. Recarga la página e inténtalo de nuevo."
+
+#: admin/settings-screen.php:57
+#: admin/settings-screen.php:113
+#: admin/settings-screen.php:274
+msgid "Current user does not have the required permission."
+msgstr "El usuario actual no tiene el permiso requerido."
+
+#: admin/settings-screen.php:65
+#: admin/settings-screen.php:383
+msgid "Settings cannot be empty."
+msgstr "La configuración no puede estar vacía."
+
+#: admin/settings-screen.php:72
+#: admin/settings-screen.php:379
+msgid "Setting key is required to save data."
+msgstr "Se requiere la clave de configuración para guardar los datos."
+
+#: admin/settings-screen.php:91
+msgid "Email template updated successfully."
+msgstr "Plantilla de correo electrónico actualizada con éxito."
+
+#: inc/routers/settings.php:558
+msgid "No user data found."
+msgstr "No se encontraron datos de usuario."
+
+#: inc/routers/settings.php:575
+msgid "Invalid user data."
+msgstr "Datos de usuario no válidos."
+
+#. translators:  %s The username of the user.
+#: admin/settings-screen.php:184
+#, php-format
+msgid "Username %s already exists."
+msgstr "El nombre de usuario %s ya existe."
+
+#. translators:  %1$s: The user's username and %2$s: the error message.
+#: admin/settings-screen.php:197
+#, php-format
+msgid "Username %1$s is not imported due to error occurred. Error: %2$s"
+msgstr "El nombre de usuario %1$s no se ha importado debido a un error. Error: %2$s"
+
+#. translators:  %s: The username of the current user
+#: admin/settings-screen.php:230
+#, php-format
+msgid "Onboarding email to username %s not sent."
+msgstr "Correo electrónico de incorporación al usuario %s no enviado."
+
+#. translators:  %s: The username of the processing user
+#: admin/settings-screen.php:241
+#, php-format
+msgid "Reset password email to username %s not sent."
+msgstr "No se envió el correo electrónico de restablecimiento de contraseña al nombre de usuario %s."
+
+#: admin/settings-screen.php:254
+msgid "User Created Successfully"
+msgstr "Usuario creado con éxito"
+
+#: inc/routers/settings.php:640
+msgid "No email template data found."
+msgstr "No se encontraron datos de la plantilla de correo electrónico."
+
+#: inc/routers/settings.php:657
+msgid "Invalid template data."
+msgstr "Datos de plantilla no válidos."
+
+#: admin/settings-screen.php:282
+msgid "No email template type or email ID found."
+msgstr "No se encontró ningún tipo de plantilla de correo electrónico ni ID de correo electrónico."
+
+#: admin/settings-screen.php:290
+msgid "Test Email Sent Successfully"
+msgstr "Correo de prueba enviado con éxito"
+
+#: admin/settings-screen.php:296
+msgid "No email notification is send."
+msgstr "No se envía notificación por correo electrónico."
+
+#: admin/admin-menu.php:208
+#: admin/admin-menu.php:209
+#: assets/build/suremembers.js:1
+#: assets/build/suremembers.js:19
+msgid "Settings"
+msgstr "Configuración"
+
+#: admin/settings-screen.php:400
+msgid "Settings Saved"
+msgstr "Ajustes guardados"
+
+#: admin/settings-screen.php:457
+msgid "User role addition failed"
+msgstr "Error al añadir el rol de usuario"
+
+#: admin/settings-screen.php:497
+msgid "User role update failed"
+msgstr "Error al actualizar el rol del usuario"
+
+#: admin/settings-screen.php:665
+msgid "License Activated Successfully"
+msgstr "Licencia activada con éxito"
+
+#: admin/settings-screen.php:697
+msgid "License Deactivated Successfully"
+msgstr "Licencia desactivada con éxito"
+
+#: admin/templates.php:36
+msgid "Show menu when user"
+msgstr "Mostrar menú cuando el usuario"
+
+#: admin/templates.php:38
+msgid "is in"
+msgstr "está en"
+
+#: admin/templates.php:39
+msgid "is not in"
+msgstr "no está en"
+
+#: admin/templates.php:131
+#: admin/user-access.php:675
+msgid "Bulk Edit"
+msgstr "Edición masiva"
+
+#: admin/templates.php:163
+#: admin/user-access-table.php:118
+#: admin/user-access.php:552
+msgid "Grant Access"
+msgstr "Conceder acceso"
+
+#: admin/templates.php:164
+#: admin/user-access-table.php:115
+#: admin/user-access.php:552
+msgid "Revoke Access"
+msgstr "Revocar acceso"
+
+#: admin/templates.php:165
+#: assets/build/suremembers.js:7
+#: assets/build/suremembers.js:19
+#: assets/build/suremembers.js:25
+#: assets/build/suremembers.js:27
+#: assets/build/suremembers.js:39
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. translators: %1$s main website URL.
+#: admin/templates.php:234
+#, php-format
+msgid "This e-mail was sent from %1$s"
+msgstr "Este correo electrónico fue enviado desde %1$s"
+
+#: admin/user-access-table.php:68
+#: assets/build/suremembers.js:27
+msgid "Edit"
+msgstr "Editar"
+
+#. translators:  %1$s Time created.
+#: admin/user-access-table.php:85
+#: admin/user-access.php:548
+#, php-format
+msgid "Created %1$s ago"
+msgstr "Creado hace %1$s"
+
+#. translators:  %1$s Time modified.
+#: admin/user-access-table.php:93
+#: admin/user-access.php:550
+#, php-format
+msgid "Updated %1$s ago"
+msgstr "Actualizado hace %1$s"
+
+#: admin/user-access-table.php:230
+#: assets/build/suremembers.js:27
+#: assets/build/suremembers.js:38
+#: assets/build/suremembers.js:39
+msgid "Status"
+msgstr "Estado"
+
+#: admin/user-access-table.php:231
+#: assets/build/suremembers.js:38
+msgid "Created On"
+msgstr "Creado el"
+
+#: admin/user-access-table.php:232
+#: assets/build/suremembers.js:38
+msgid "Updated On"
+msgstr "Actualizado el"
+
+#: admin/user-access-table.php:233
+#: assets/build/suremembers.js:38
+msgid "Integration"
+msgstr "Integración"
+
+#: admin/user-access-table.php:234
+#: assets/build/suremembers.js:38
+msgid "Action"
+msgstr "Acción"
+
+#: admin/user-access-table.php:235
+#: assets/build/suremembers.js:25
+msgid "Expiration"
+msgstr "Vencimiento"
+
+#: admin/user-access.php:174
+msgid "Filter"
+msgstr "Filtro"
+
+#: admin/user-access.php:421
+#: admin/user-access.php:494
+#: admin/user-access.php:571
+#: admin/user-access.php:611
+#: admin/user-access.php:635
+msgid "AJAX validation failed"
+msgstr "La validación AJAX falló"
+
+#: admin/user-access.php:434
+#: admin/user-access.php:501
+#: admin/user-access.php:585
+#: admin/user-access.php:620
+#: admin/user-access.php:651
+msgid "Missing required parameters."
+msgstr "Faltan parámetros requeridos."
+
+#: admin/user-access.php:596
+msgid "Invalid data format."
+msgstr "Formato de datos no válido."
+
+#: admin/user-access.php:638
+#: inc/routers/members.php:32
+#: inc/routers/members.php:96
+#: inc/routers/members.php:144
+#: inc/routers/members.php:213
+#: inc/routers/members.php:271
+#: inc/routers/members.php:330
+#: inc/routers/members.php:388
+#: inc/routers/members.php:444
+#: inc/routers/members.php:502
+#: inc/routers/settings.php:37
+#: inc/routers/settings.php:89
+#: inc/routers/settings.php:150
+#: inc/routers/settings.php:208
+#: inc/routers/users.php:466
+msgid "Nonce validation failed"
+msgstr "La validación del nonce falló"
+
+#. translators: %1$s Current content type.
+#: inc/admin-bar.php:106
+#: admin/assets/build/blockedit.js:190
+#, php-format,js-format
+msgid "Restrict this %1$s"
+msgstr "Restringir este %1$s"
+
+#. translators: %1$s Current content type.
+#: inc/admin-bar.php:106
+msgid "Restrict this content"
+msgstr "Restringir este contenido"
+
+#. translators: %1$s Post type singular label.
+#: inc/admin-bar.php:253
+#: admin/assets/build/blockedit.js:215
+#, php-format,js-format
+msgid "%1$s is not restricted"
+msgstr "%1$s no está restringido"
+
+#. translators: %1$s Post type singular label.
+#: inc/admin-bar.php:253
+msgid "Page is Not Restricted"
+msgstr "La página no está restringida"
+
+#: inc/admin-bar.php:289
+msgid "Popup Holder"
+msgstr "Contenedor emergente"
+
+#: inc/block-restriction.php:79
+msgid "Preview"
+msgstr "Vista previa"
+
+#: inc/downloads.php:233
+msgid "Private: "
+msgstr "Privado:"
+
+#: inc/downloads.php:376
+msgid "Irks! Error when creating a new private folder for private media"
+msgstr "¡Uf! Error al crear una nueva carpeta privada para medios privados"
+
+#: inc/downloads.php:410
+msgid "No files found for upload."
+msgstr "No se encontraron archivos para subir."
+
+#: inc/downloads.php:437
+msgid "Files uploaded successfully"
+msgstr "Archivos subidos con éxito"
+
+#: inc/content-restriction.php:75
+#: inc/content-restriction.php:83
+#: inc/restricted.php:445
+#: inc/template-redirect.php:269
+#: inc/template-redirect.php:340
+#: inc/template-redirect.php:343
+msgid "This content is restricted"
+msgstr "Este contenido está restringido"
+
+#: inc/restricted.php:490
+msgid "Hide password"
+msgstr "Ocultar contraseña"
+
+#: inc/restricted.php:567
+msgid "Log Out"
+msgstr "Cerrar sesión"
+
+#: inc/restricted.php:568
+msgid "Logging out"
+msgstr "Cerrando sesión"
+
+#: inc/settings.php:291
+#: inc/utils/global-settings.php:261
+msgid "Custom template heading"
+msgstr "Encabezado de plantilla personalizada"
+
+#: inc/settings.php:294
+#: inc/utils/global-settings.php:264
+msgid "Content for Archive Page / Search Result"
+msgstr "Contenido para la página de archivo / resultado de búsqueda"
+
+#. translators: HTML tags.
+#: inc/template-redirect.php:222
+#, php-format
+msgid "This content will be available in %1$s%2$s"
+msgstr "Este contenido estará disponible en %1$s%2$s"
+
+#: inc/template-redirect.php:392
+msgid "Day"
+msgstr "Día"
+
+#: inc/template-redirect.php:393
+msgid "Hour"
+msgstr "Hora"
+
+#: inc/template-redirect.php:394
+msgid "Minute"
+msgstr "Minuto"
+
+#. translators: %s term name.
+#: inc/utils.php:209
+#: modules/base-module.php:239
+#, php-format
+msgid "All singulars from %s"
+msgstr "Todos los singulares de %s"
+
+#: integrations/woocommerce.php:444
+msgid "Discount label"
+msgstr "Etiqueta de descuento"
+
+#: integrations/woocommerce.php:445
+msgid "Label to displayed on order summary."
+msgstr "Etiqueta para mostrar en el resumen del pedido."
+
+#: integrations/woocommerce.php:447
+msgid "Membership discount"
+msgstr "Descuento de membresía"
+
+#: integrations/woocommerce.php:454
+msgid "Discount Message"
+msgstr "Mensaje de descuento"
+
+#: integrations/woocommerce.php:455
+msgid "Add text to override coupon added notice on cart / checkout page."
+msgstr "Agrega texto para anular el aviso de cupón añadido en la página del carrito/checkout."
+
+#: integrations/woocommerce.php:457
+msgid "Membership coupon applied."
+msgstr "Se aplicó el cupón de membresía."
+
+#: integrations/woocommerce.php:736
+msgid "Invalid coupon code"
+msgstr "Código de cupón no válido"
+
+#. translators: $1$s All Posts Label
+#: modules/base-module.php:73
+#, php-format
+msgid "All %1$s"
+msgstr "Todos los %1$s"
+
+#: modules/elementor/classes/add-controls.php:71
+msgid "Restrict This Block"
+msgstr "Restringir este bloque"
+
+#: modules/elementor/classes/add-controls.php:87
+msgid "Show block when user "
+msgstr "Mostrar bloque cuando el usuario"
+
+#: modules/elementor/classes/add-controls.php:91
+msgid "Is In"
+msgstr "Está en"
+
+#: modules/elementor/classes/add-controls.php:95
+msgid "Is Not In"
+msgstr "No está en"
+
+#: modules/learndash/learndash.php:141
+msgid "LearnDash"
+msgstr "LearnDash"
+
+#: modules/learndash/learndash.php:143
+#: assets/build/suremembers.js:25
+msgid "LearnDash Courses"
+msgstr "Cursos de LearnDash"
+
+#: modules/learndash/learndash.php:144
+#: assets/build/suremembers.js:25
+msgid "LearnDash Groups"
+msgstr "Grupos de LearnDash"
+
+#: modules/tutorlms/tutorlms.php:133
+msgid "Tutor LMS"
+msgstr "Tutor LMS"
+
+#: modules/tutorlms/tutorlms.php:135
+#: assets/build/suremembers.js:25
+msgid "Tutor LMS Courses"
+msgstr "Cursos de Tutor LMS"
+
+#: modules/tutorlms/tutorlms.php:136
+#: assets/build/suremembers.js:25
+msgid "Tutor LMS Lessons"
+msgstr "Lecciones de Tutor LMS"
+
+#: admin/assets/build/adminbar.js:166
+#: admin/assets/build/blockedit.js:97
+msgid "Access Settings"
+msgstr "Configuración de acceso"
+
+#: assets/build/suremembers.js:7
+#: assets/build/suremembers.js:27
+#: assets/build/suremembers.js:34
+#: assets/build/suremembers.js:35
+msgid "Delete"
+msgstr "Eliminar"
+
+#: assets/build/suremembers.js:25
+msgid "Pick a Date"
+msgstr "Elige una fecha"
+
+#: assets/build/suremembers.js:22
+#: assets/build/suremembers.js:35
+#: assets/build/suremembers.js:38
+msgid "Clear"
+msgstr "Claro"
+
+#: assets/build/suremembers.js:25
+msgid "Copied to clipboard."
+msgstr "Copiado al portapapeles."
+
+#: assets/build/suremembers.js:25
+msgid "Error copying to clipboard."
+msgstr "Error al copiar al portapapeles."
+
+#: assets/build/suremembers.js:25
+msgid "Copy"
+msgstr "Copiar"
+
+#: assets/build/suremembers.js:25
+msgid "Downloads"
+msgstr "Descargas"
+
+#: assets/build/suremembers.js:25
+msgid "Add Downloads"
+msgstr "Agregar descargas"
+
+#: assets/build/suremembers.js:25
+msgid "Date Type"
+msgstr "Tipo de fecha"
+
+#: assets/build/suremembers.js:25
+msgid "Relative Date"
+msgstr "Fecha relativa"
+
+#: assets/build/suremembers.js:25
+msgid "Specific Date"
+msgstr "Fecha específica"
+
+#: assets/build/suremembers.js:25
+msgid "Duration"
+msgstr "Duración"
+
+#: assets/build/suremembers.js:25
+msgid "Days"
+msgstr "Días"
+
+#: assets/build/suremembers.js:27
+msgid "Private"
+msgstr "Privado"
+
+#: assets/build/suremembers.js:25
+msgid "Copy Link"
+msgstr "Copiar enlace"
+
+#: admin/user-access-table.php:69
+#: assets/build/suremembers.js:7
+#: assets/build/suremembers.js:38
+msgid "Remove"
+msgstr "Eliminar"
+
+#: assets/build/suremembers.js:25
+msgid "None"
+msgstr "Ninguno"
+
+#: assets/build/suremembers.js:7
+#: assets/build/suremembers.js:26
+msgid "Title can't be empty"
+msgstr "El título no puede estar vacío"
+
+#: assets/build/suremembers.js:26
+msgid "Choose an action for unauthorized access"
+msgstr "Elige una acción para el acceso no autorizado"
+
+#: assets/build/suremembers.js:26
+msgid "URL can't be empty"
+msgstr "La URL no puede estar vacía"
+
+#: assets/build/suremembers.js:26
+msgid "Expiration specific date can't be empty"
+msgstr "La fecha específica de vencimiento no puede estar vacía"
+
+#: assets/build/suremembers.js:26
+msgid "Expiration relative date value can't be empty"
+msgstr "El valor de la fecha relativa de vencimiento no puede estar vacío"
+
+#: assets/build/suremembers.js:26
+msgid "Expiration relative date value should at least be 1."
+msgstr "El valor de la fecha de vencimiento relativa debe ser al menos 1."
+
+#: assets/build/suremembers.js:38
+msgid "Name"
+msgstr "Nombre"
+
+#: assets/build/suremembers.js:7
+#: assets/build/suremembers.js:25
+msgid "Protected Content"
+msgstr "Contenido protegido"
+
+#: assets/build/suremembers.js:25
+msgid "Specific Pages / Posts / Taxonomies,etc."
+msgstr "Páginas / Publicaciones / Taxonomías específicas, etc."
+
+#: assets/build/suremembers.js:25
+msgid "Exclude Pages / Posts / Taxonomies, etc."
+msgstr "Excluir páginas / publicaciones / taxonomías, etc."
+
+#: assets/build/suremembers.js:25
+msgid "Restrict URL(s)"
+msgstr "Restringir URL(s)"
+
+#: assets/build/suremembers.js:25
+msgid "Regular Expression"
+msgstr "Expresión regular"
+
+#: assets/build/suremembers.js:25
+msgid "Verify regular expression at regex101.com"
+msgstr "Verifica la expresión regular en regex101.com"
+
+#: assets/build/suremembers.js:25
+msgid "Drip Content"
+msgstr "Contenido por goteo"
+
+#: assets/build/suremembers.js:25
+msgid "Add Drip Content"
+msgstr "Agregar contenido por goteo"
+
+#: assets/build/suremembers.js:25
+msgid "Show this content"
+msgstr "Muestra este contenido"
+
+#: assets/build/suremembers.js:25
+msgid "After Duration"
+msgstr "Después de la duración"
+
+#: assets/build/suremembers.js:25
+msgid "After"
+msgstr "Después"
+
+#: assets/build/suremembers.js:25
+msgid "Select time"
+msgstr "Seleccionar hora"
+
+#: assets/build/suremembers.js:25
+msgid "AM"
+msgstr "AM"
+
+#: assets/build/suremembers.js:25
+msgid "PM"
+msgstr "PM"
+
+#: assets/build/suremembers.js:39
+msgid "Access Group is active"
+msgstr "El Grupo de Acceso está activo"
+
+#: assets/build/suremembers.js:25
+msgid "Unauthorized Access"
+msgstr "Acceso no autorizado"
+
+#: assets/build/suremembers.js:25
+msgid "Select an action"
+msgstr "Selecciona una acción"
+
+#: assets/build/suremembers.js:25
+msgid "Redirect"
+msgstr "Redirigir"
+
+#: assets/build/suremembers.js:25
+msgid "Message"
+msgstr "Mensaje"
+
+#: assets/build/suremembers.js:25
+msgid "In Content mode works only for Blog posts."
+msgstr "En el modo de contenido funciona solo para publicaciones de blog."
+
+#: assets/build/suremembers.js:25
+msgid "In Content"
+msgstr "En contenido"
+
+#: assets/build/suremembers.js:25
+msgid "Enable Excerpt"
+msgstr "Habilitar extracto"
+
+#: assets/build/suremembers.js:25
+msgid "This content will be shown to unauthorized user."
+msgstr "Este contenido se mostrará al usuario no autorizado."
+
+#: assets/build/suremembers.js:25
+msgid "Button Text"
+msgstr "Texto del botón"
+
+#: assets/build/suremembers.js:7
+#: assets/build/suremembers.js:25
+msgid "Redirect URL"
+msgstr "Redirigir URL"
+
+#: assets/build/suremembers.js:25
+msgid "Button URL"
+msgstr "URL del botón"
+
+#: assets/build/suremembers.js:25
+msgid "Enable Login Button"
+msgstr "Habilitar botón de inicio de sesión"
+
+#: assets/build/suremembers.js:25
+msgid "Options"
+msgstr "Opciones"
+
+#: assets/build/suremembers.js:25
+msgid "User Role Sync"
+msgstr "Sincronización de roles de usuario"
+
+#: assets/build/suremembers.js:25
+msgid "Users added to this group will also be given this user role."
+msgstr "A los usuarios añadidos a este grupo también se les asignará este rol de usuario."
+
+#: assets/build/suremembers.js:25
+msgid "Shortcode"
+msgstr "Código corto"
+
+#: assets/build/suremembers.js:25
+msgid "Optionally used to show or hide content on pages throughout your site."
+msgstr "Opcionalmente se utiliza para mostrar u ocultar contenido en las páginas de su sitio."
+
+#: assets/build/suremembers.js:7
+#: assets/build/suremembers.js:25
+msgid "Search…"
+msgstr "Buscar…"
+
+#: assets/build/suremembers.js:25
+msgid "Please add at least 1 character to search"
+msgstr "Por favor, añade al menos 1 carácter para buscar"
+
+#: assets/build/suremembers.js:19
+msgid "Admin Settings"
+msgstr "Configuración de administrador"
+
+#: assets/build/suremembers.js:19
+msgid "Create User Roles"
+msgstr "Crear roles de usuario"
+
+#: assets/build/suremembers.js:19
+msgid "Redirection Rules"
+msgstr "Reglas de redirección"
+
+#: assets/build/suremembers.js:19
+msgid "Login Customizer"
+msgstr "Personalizador de inicio de sesión"
+
+#: assets/build/suremembers.js:7
+#: assets/build/suremembers.js:19
+msgid "Login Restrictions"
+msgstr "Restricciones de inicio de sesión"
+
+#: assets/build/suremembers.js:19
+msgid "Text Labels"
+msgstr "Etiquetas de texto"
+
+#: assets/build/suremembers.js:19
+msgid "Email Templates"
+msgstr "Plantillas de correo electrónico"
+
+#: assets/build/suremembers.js:19
+msgid "Import"
+msgstr "Importar"
+
+#: assets/build/suremembers.js:19
+msgid "Licensing"
+msgstr "Licencias"
+
+#: assets/build/suremembers.js:7
+msgid "Update Role"
+msgstr "Actualizar rol"
+
+#: assets/build/suremembers.js:7
+msgid "Create Role"
+msgstr "Crear rol"
+
+#: assets/build/suremembers.js:7
+msgid "Confirm Remove"
+msgstr "Confirmar eliminación"
+
+#: assets/build/suremembers.js:7
+msgid "Confirm"
+msgstr "Confirmar"
+
+#: assets/build/suremembers.js:19
+msgid "Please enter the valid email ID to send the test email"
+msgstr "Por favor, introduce el ID de correo electrónico válido para enviar el correo de prueba"
+
+#: assets/build/suremembers.js:19
+msgid "Test email send successfully"
+msgstr "Correo de prueba enviado con éxito"
+
+#: assets/build/suremembers.js:19
+msgid "From Name"
+msgstr "De Nombre"
+
+#: assets/build/suremembers.js:19
+msgid "From Email"
+msgstr "De correo electrónico"
+
+#: assets/build/suremembers.js:19
+msgid "Send Test Email"
+msgstr "Enviar correo electrónico de prueba"
+
+#: assets/build/suremembers.js:19
+msgid "Note:"
+msgstr "Nota:"
+
+#: assets/build/suremembers.js:19
+msgid "Shortcodes used in the template will be updated with actual values for live emails."
+msgstr "Los códigos cortos utilizados en la plantilla se actualizarán con valores reales para los correos electrónicos en vivo."
+
+#: assets/build/suremembers.js:19
+msgid "Send Now"
+msgstr "Enviar ahora"
+
+#: assets/build/suremembers.js:7
+msgid "Display SureMembers Icon on Block Editor"
+msgstr "Mostrar el icono de SureMembers en el editor de bloques"
+
+#: assets/build/suremembers.js:7
+msgid "Toggle this option to enable/disable the SureMembers icon display on the post/page edit Gutenberg screen."
+msgstr "Alterna esta opción para habilitar/deshabilitar la visualización del icono de SureMembers en la pantalla de edición de publicaciones/páginas de Gutenberg."
+
+#: assets/build/suremembers.js:7
+msgid "Restrict content in search result"
+msgstr "Restringir contenido en el resultado de búsqueda"
+
+#: assets/build/suremembers.js:7
+msgid "Restricting content in search result can be performance intensive. It is recommended to keep search results paginated."
+msgstr "Restringir el contenido en los resultados de búsqueda puede ser intensivo en rendimiento. Se recomienda mantener los resultados de búsqueda paginados."
+
+#: assets/build/suremembers.js:7
+msgid "Hide WooCommerce coupon input field"
+msgstr "Ocultar el campo de entrada de cupones de WooCommerce"
+
+#: assets/build/suremembers.js:7
+msgid "If enabled, hides WooCommerce coupon input field on cart / checkout page ."
+msgstr "Si está habilitado, oculta el campo de entrada de cupones de WooCommerce en la página del carrito / pago."
+
+#: assets/build/suremembers.js:7
+msgid "User Roles to Decline Admin Access"
+msgstr "Roles de usuario para rechazar el acceso de administrador"
+
+#: assets/build/suremembers.js:19
+msgid "Unknown error occurred."
+msgstr "Ocurrió un error desconocido."
+
+#: assets/build/suremembers.js:7
+msgid "Import CSV"
+msgstr "Importar CSV"
+
+#: assets/build/suremembers.js:7
+msgid "Import Users CSV gives you a powerful tool that lets you effortlessly bring in a bunch of users to your WordPress site from a CSV file. It's perfect for times when you need to add multiple users all at once!"
+msgstr "Importar Usuarios CSV te ofrece una herramienta poderosa que te permite incorporar sin esfuerzo a un grupo de usuarios a tu sitio de WordPress desde un archivo CSV. ¡Es perfecto para cuando necesitas agregar múltiples usuarios de una sola vez!"
+
+#: assets/build/suremembers.js:7
+msgid "License Key"
+msgstr "Clave de licencia"
+
+#: assets/build/suremembers.js:7
+msgid "Please Enter your License Key."
+msgstr "Por favor, introduzca su clave de licencia."
+
+#: assets/build/suremembers.js:7
+msgid "Activate License"
+msgstr "Activar licencia"
+
+#: assets/build/suremembers.js:7
+msgid "License Successfully Activated."
+msgstr "Licencia activada con éxito."
+
+#: assets/build/suremembers.js:7
+msgid "Deactivate License"
+msgstr "Desactivar licencia"
+
+#: assets/build/suremembers.js:7
+msgid "Login URL"
+msgstr "URL de inicio de sesión"
+
+#: assets/build/suremembers.js:7
+msgid "Customize Login URL"
+msgstr "Personalizar URL de inicio de sesión"
+
+#: assets/build/suremembers.js:7
+msgid "Primary Color"
+msgstr "Color primario"
+
+#: assets/build/suremembers.js:7
+msgid "Secondary Color"
+msgstr "Color secundario"
+
+#: assets/build/suremembers.js:7
+msgid "Text Color"
+msgstr "Color del texto"
+
+#: assets/build/suremembers.js:7
+msgid "Links Color"
+msgstr "Color de los enlaces"
+
+#: assets/build/suremembers.js:7
+msgid "Disable Logo"
+msgstr "Desactivar logotipo"
+
+#: assets/build/suremembers.js:7
+msgid "Custom Logo"
+msgstr "Logotipo personalizado"
+
+#: assets/build/suremembers.js:7
+msgid "Logo Width"
+msgstr "Ancho del logotipo"
+
+#: assets/build/suremembers.js:7
+msgid "Logo Height"
+msgstr "Altura del logotipo"
+
+#: assets/build/suremembers.js:7
+msgid "Logo Image"
+msgstr "Imagen del logotipo"
+
+#: assets/build/suremembers.js:7
+msgid "Enable Background Image"
+msgstr "Habilitar imagen de fondo"
+
+#: assets/build/suremembers.js:7
+msgid "Background Repeat:"
+msgstr "Repetir fondo:"
+
+#: assets/build/suremembers.js:7
+msgid "Repeat"
+msgstr "Repetir"
+
+#: assets/build/suremembers.js:7
+msgid "No Repeat"
+msgstr "No repetir"
+
+#: assets/build/suremembers.js:7
+msgid "Initial"
+msgstr "Inicial"
+
+#: assets/build/suremembers.js:7
+msgid "Inherit"
+msgstr "Heredar"
+
+#: assets/build/suremembers.js:7
+msgid "Select Position:"
+msgstr "Seleccionar posición:"
+
+#: assets/build/suremembers.js:7
+msgid "Left Top"
+msgstr "Superior izquierdo"
+
+#: assets/build/suremembers.js:7
+msgid "Left Center"
+msgstr "Centro Izquierdo"
+
+#: assets/build/suremembers.js:7
+msgid "Left Bottom"
+msgstr "Inferior izquierdo"
+
+#: assets/build/suremembers.js:7
+msgid "Right Top"
+msgstr "Parte superior derecha"
+
+#: assets/build/suremembers.js:7
+msgid "Right Center"
+msgstr "Centro Derecho"
+
+#: assets/build/suremembers.js:7
+msgid "Right Bottom"
+msgstr "Inferior derecho"
+
+#: assets/build/suremembers.js:7
+msgid "Center Top"
+msgstr "Centro Superior"
+
+#: assets/build/suremembers.js:7
+msgid "Center"
+msgstr "Centro"
+
+#: assets/build/suremembers.js:7
+msgid "Center Bottom"
+msgstr "Centro Inferior"
+
+#: assets/build/suremembers.js:7
+msgid "Background Image Size:"
+msgstr "Tamaño de la imagen de fondo:"
+
+#: assets/build/suremembers.js:7
+msgid "Auto"
+msgstr "Auto"
+
+#: assets/build/suremembers.js:7
+msgid "Cover"
+msgstr "Cubrir"
+
+#: assets/build/suremembers.js:7
+msgid "Contain"
+msgstr "Contener"
+
+#: assets/build/suremembers.js:7
+msgid "Background Image"
+msgstr "Imagen de fondo"
+
+#: assets/build/suremembers.js:7
+msgid "Type to search existing posts or copy paste external URL."
+msgstr "Escribe para buscar publicaciones existentes o copia y pega la URL externa."
+
+#: assets/build/suremembers.js:7
+msgid "Login Redirect"
+msgstr "Redirección de inicio de sesión"
+
+#: assets/build/suremembers.js:7
+msgid "Type to search existing posts or copy paste external URL"
+msgstr "Escribe para buscar publicaciones existentes o copia y pega una URL externa"
+
+#: assets/build/suremembers.js:7
+msgid "Logout Redirect"
+msgstr "Redirección de cierre de sesión"
+
+#: assets/build/suremembers.js:7
+msgid "All Roles"
+msgstr "Todos los roles"
+
+#: assets/build/suremembers.js:7
+msgid "Are you sure you want to delete this restriction?"
+msgstr "¿Está seguro de que desea eliminar esta restricción?"
+
+#: assets/build/suremembers.js:7
+msgid "User Roles"
+msgstr "Roles de usuario"
+
+#: assets/build/suremembers.js:7
+msgid "Login Logic"
+msgstr "Lógica de inicio de sesión"
+
+#: assets/build/suremembers.js:7
+msgid "Choose \"Allow\" to allow new login by terminating all other old sessions when the limit is reached OR choose \"Block\" to not allow new login if the limit is reached. Users need to wait for the old login sessions to expire."
+msgstr "Elige \"Permitir\" para permitir un nuevo inicio de sesión terminando todas las demás sesiones antiguas cuando se alcance el límite O elige \"Bloquear\" para no permitir un nuevo inicio de sesión si se alcanza el límite. Los usuarios deben esperar a que las sesiones de inicio de sesión antiguas expiren."
+
+#: assets/build/suremembers.js:7
+msgid "Allow New User Login"
+msgstr "Permitir el inicio de sesión de nuevos usuarios"
+
+#: assets/build/suremembers.js:7
+msgid "Block New User Login"
+msgstr "Bloquear el inicio de sesión de nuevos usuarios"
+
+#: assets/build/suremembers.js:7
+msgid "Toggle this option to allow users to logout from all other devices."
+msgstr "Activa esta opción para permitir que los usuarios cierren sesión en todos los demás dispositivos."
+
+#: assets/build/suremembers.js:7
+msgid "Add Login Restriction"
+msgstr "Agregar restricción de inicio de sesión"
+
+#: admin/rules-engine.php:125
+#: inc/login-page.php:320
+msgid "Please complete the Turnstile verification."
+msgstr "Por favor, complete la verificación de Turnstile."
+
+#: admin/rules-engine.php:153
+#: inc/login-page.php:347
+msgid "Unable to verify Turnstile. Please try again."
+msgstr "No se puede verificar el torniquete. Por favor, inténtelo de nuevo."
+
+#: admin/rules-engine.php:160
+#: inc/login-page.php:353
+msgid "Turnstile verification failed. Please try again."
+msgstr "La verificación del torniquete falló. Por favor, inténtelo de nuevo."
+
+#: assets/build/suremembers.js:7
+msgid "Turnstile Settings"
+msgstr "Configuración del torniquete"
+
+#: assets/build/suremembers.js:7
+msgid "Enable Turnstile"
+msgstr "Habilitar torniquete"
+
+#: assets/build/suremembers.js:7
+msgid "Enable Cloudflare Turnstile for spam protection on the login form."
+msgstr "Habilitar Cloudflare Turnstile para la protección contra spam en el formulario de inicio de sesión."
+
+#: assets/build/suremembers.js:7
+msgid "Turnstile Site Key"
+msgstr "Clave del sitio del torniquete"
+
+#: assets/build/suremembers.js:7
+msgid "Enter site key"
+msgstr "Ingrese la clave del sitio"
+
+#: assets/build/suremembers.js:7
+msgid "Turnstile Secret Key"
+msgstr "Clave secreta del torniquete"
+
+#: assets/build/suremembers.js:7
+msgid "Enter secret key"
+msgstr "Ingrese la clave secreta"
+
+#: assets/build/suremembers.js:7
+msgid "Appearance"
+msgstr "Apariencia"
+
+#: assets/build/suremembers.js:7
+msgid "Light"
+msgstr "Luz"
+
+#: assets/build/suremembers.js:7
+msgid "Dark"
+msgstr "Oscuro"
+
+#: assets/build/suremembers.js:7
+msgid "To enable Cloudflare Turnstile for your form, please follow the steps mentioned"
+msgstr "Para habilitar Cloudflare Turnstile para su formulario, siga los pasos mencionados"
+
+#: assets/build/suremembers.js:7
+msgid "here"
+msgstr "aquí"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: suremembers.php
+msgid "https://suremembers.com/"
+msgstr "https://suremembers.com/"
+
+#: inc/settings.php:100
+msgid "Reset Password"
+msgstr "Restablecer contraseña"
+
+#: admin/admin-menu.php:179
+#: admin/admin-menu.php:180
+#: assets/build/suremembers.js:1
+msgid "Dashboard"
+msgstr "Tablero"
+
+#: admin/admin-menu.php:188
+#: admin/admin-menu.php:189
+#: admin/rules-engine.php:58
+#: admin/user-access-table.php:39
+#: modules/elementor/classes/add-controls.php:106
+#: assets/build/suremembers.js:1
+#: assets/build/suremembers.js:27
+#: assets/build/suremembers.js:38
+msgid "Memberships"
+msgstr "Membresías"
+
+#: admin/admin-menu.php:218
+#: admin/admin-menu.php:219
+#: assets/build/suremembers.js:1
+#: assets/build/suremembers.js:6
+#: assets/build/suremembers.js:39
+msgid "SureDash"
+msgstr "SureDash"
+
+#: admin/admin-menu.php:228
+msgid "Onboarding"
+msgstr "Incorporación"
+
+#: admin/admin-menu.php:801
+#: admin/admin-menu.php:842
+msgid "Insufficient permissions."
+msgstr "Permisos insuficientes."
+
+#: admin/admin-menu.php:849
+msgid "Post ID is required."
+msgstr "Se requiere el ID de la publicación."
+
+#: admin/admin-menu.php:857
+msgid "Post not found."
+msgstr "Publicación no encontrada."
+
+#: admin/admin-menu.php:1284
+msgid "Invalid post ID returned."
+msgstr "ID de publicación no válido devuelto."
+
+#: admin/admin-menu.php:1416
+msgid "Save Membership to protect downloads."
+msgstr "Guarda la Membresía para proteger las descargas."
+
+#: admin/gutenberg-admin-bar.php:150
+#: inc/admin-bar.php:335
+msgid "Edit Membership "
+msgstr "Editar membresía "
+
+#: admin/gutenberg-admin-bar.php:159
+msgid "Memberships found"
+msgstr "Membresías encontradas"
+
+#: admin/restrictions.php:170
+msgid "No membership available."
+msgstr "No hay membresía disponible."
+
+#: admin/rules-engine.php:57
+msgid "Search Memberships"
+msgstr "Buscar membresías"
+
+#: admin/rules-engine.php:59
+msgid "Edit Membership"
+msgstr "Editar membresía"
+
+#: admin/rules-engine.php:60
+msgid "View Membership"
+msgstr "Ver membresía"
+
+#: admin/rules-engine.php:62
+msgid "Update Membership"
+msgstr "Actualizar membresía"
+
+#: admin/rules-engine.php:64
+msgid "New Membership Name"
+msgstr "Nuevo nombre de membresía"
+
+#: admin/rules-engine.php:65
+#: admin/rules-engine.php:66
+msgid "No Membership found"
+msgstr "No se encontró membresía"
+
+#: admin/settings-screen.php:436
+msgid "Slug and title are required."
+msgstr "Se requieren el slug y el título."
+
+#: admin/settings-screen.php:444
+msgid "User role already exists."
+msgstr "El rol de usuario ya existe."
+
+#: admin/settings-screen.php:483
+msgid "ID, slug and title are required."
+msgstr "ID, slug y título son obligatorios."
+
+#: admin/settings-screen.php:521
+msgid "ID is required."
+msgstr "Se requiere identificación."
+
+#: admin/settings-screen.php:550
+#: admin/settings-screen.php:605
+msgid "Unauthorized access"
+msgstr "Acceso no autorizado"
+
+#: admin/settings-screen.php:564
+msgid "Settings saved"
+msgstr "Configuraciones guardadas"
+
+#: admin/settings-screen.php:649
+msgid "License key is required."
+msgstr "Se requiere la clave de licencia."
+
+#: admin/templates.php:41
+msgid "Memberships:"
+msgstr "Membresías:"
+
+#: admin/templates.php:57
+msgid "This menu item will be hidden for user not in selected memberships."
+msgstr "Este elemento del menú estará oculto para los usuarios que no estén en las membresías seleccionadas."
+
+#: admin/templates.php:88
+msgid "Associate Memberships with this product"
+msgstr "Asociar membresías con este producto"
+
+#: admin/templates.php:106
+#: assets/build/suremembers.js:39
+msgid "Add Membership"
+msgstr "Agregar membresía"
+
+#: admin/templates.php:109
+msgid "Add Membership(s)"
+msgstr "Agregar membresía(s)"
+
+#: admin/templates.php:110
+msgid "Choose memberships to assign to this user."
+msgstr "Elige las membresías para asignar a este usuario."
+
+#: admin/templates.php:156
+#: integrations/woocommerce.php:434
+msgid "Select Memberships"
+msgstr "Seleccionar membresías"
+
+#: admin/templates.php:159
+msgid "Choose memberships to grant or revoke access to selected users."
+msgstr "Elige las membresías para otorgar o revocar el acceso a los usuarios seleccionados."
+
+#: admin/user-access-table.php:38
+#: admin/user-access-table.php:229
+#: assets/build/suremembers.js:1
+#: assets/build/suremembers.js:27
+#: assets/build/suremembers.js:38
+msgid "Membership"
+msgstr "Membresía"
+
+#: admin/user-access.php:131
+#: assets/build/suremembers.js:38
+msgid "Active Memberships"
+msgstr "Membresías activas"
+
+#: admin/user-access.php:157
+#: inc/admin-bar.php:258
+#: inc/admin-bar.php:266
+#: admin/assets/build/blockedit.js:220
+#: assets/build/suremembers.js:22
+#: assets/build/suremembers.js:27
+msgid "All Memberships"
+msgstr "Todas las membresías"
+
+#: admin/user-access.php:441
+msgid "Invalid access group ID."
+msgstr "ID de grupo de acceso no válido."
+
+#: inc/admin-bar.php:231
+#: admin/assets/build/blockedit.js:198
+msgid "SureMembers Memberships"
+msgstr "Membresías de SureMembers"
+
+#: inc/admin-bar.php:276
+#: admin/assets/build/blockedit.js:223
+msgid "New Membership"
+msgstr "Nueva Membresía"
+
+#: inc/admin-bar.php:279
+msgid "Add New Membership"
+msgstr "Agregar nueva membresía"
+
+#: inc/downloads.php:400
+msgid "Security check failed."
+msgstr "La verificación de seguridad falló."
+
+#: inc/onboarding-router.php:92
+msgid "Onboarding skipped successfully."
+msgstr "Incorporación omitida con éxito."
+
+#: inc/onboarding-router.php:117
+msgid "Onboarding completed successfully."
+msgstr "La incorporación se completó con éxito."
+
+#: inc/onboarding-router.php:146
+msgid "Onboarding data updated successfully."
+msgstr "Datos de incorporación actualizados con éxito."
+
+#: inc/onboarding-router.php:178
+msgid "Invalid plugin."
+msgstr "Complemento no válido."
+
+#: inc/onboarding-router.php:194
+msgid "Plugin file not found. Please install the plugin first."
+msgstr "Archivo del complemento no encontrado. Por favor, instale el complemento primero."
+
+#: inc/onboarding-router.php:205
+msgid "Plugin is already active."
+msgstr "El complemento ya está activo."
+
+#: inc/onboarding-router.php:242
+msgid "Plugin activated successfully."
+msgstr "Plugin activado con éxito."
+
+#: inc/routers/members.php:165
+#: inc/routers/members.php:224
+#: inc/routers/members.php:282
+#: inc/routers/members.php:341
+#: inc/routers/members.php:399
+#: inc/routers/members.php:455
+msgid "Admin_Menu class not found."
+msgstr "Clase Admin_Menu no encontrada."
+
+#: inc/routers/members.php:192
+msgid "Search failed."
+msgstr "Búsqueda fallida."
+
+#: inc/routers/members.php:250
+msgid "Status update failed."
+msgstr "Error al actualizar el estado."
+
+#: inc/routers/members.php:309
+msgid "Form submission failed."
+msgstr "El envío del formulario falló."
+
+#: inc/routers/members.php:367
+msgid "Save downloads failed."
+msgstr "Guardar descargas falló."
+
+#: inc/routers/members.php:423
+msgid "Get table data failed."
+msgstr "Error al obtener los datos de la tabla."
+
+#: inc/routers/members.php:480
+msgid "Get post data failed."
+msgstr "Error al obtener los datos de la publicación."
+
+#: inc/routers/members.php:515
+msgid "No membership IDs provided"
+msgstr "No se proporcionaron identificaciones de membresía"
+
+#: inc/routers/members.php:534
+msgid "Invalid membership IDs"
+msgstr "IDs de membresía no válidos"
+
+#. translators: %d: number of memberships
+#: inc/routers/members.php:575
+msgid "%d membership deleted successfully"
+msgid_plural "%d memberships deleted successfully"
+msgstr[0] "%d membresía eliminada con éxito"
+msgstr[1] ""
+
+#. translators: 1: deleted count, 2: failed count
+#: inc/routers/members.php:598
+msgid "%1$d membership(s) deleted successfully, %2$d failed"
+msgstr "%1$d membresía(s) eliminada(s) con éxito, %2$d fallida(s)"
+
+#: inc/routers/members.php:616
+msgid "Failed to delete membership(s)"
+msgstr "Error al eliminar la(s) membresía(s)"
+
+#: inc/routers/settings.php:66
+msgid "Failed to retrieve settings: "
+msgstr "Error al recuperar la configuración: "
+
+#: inc/routers/settings.php:104
+msgid "Invalid settings data or setting key."
+msgstr "Datos de configuración inválidos o clave de configuración."
+
+#: inc/routers/settings.php:120
+#: assets/build/suremembers.js:19
+msgid "Settings saved successfully."
+msgstr "Configuraciones guardadas con éxito."
+
+#: inc/routers/settings.php:128
+msgid "Failed to update settings: "
+msgstr "Error al actualizar la configuración: "
+
+#: inc/routers/settings.php:161
+#: inc/routers/settings.php:219
+#: inc/routers/settings.php:265
+#: inc/routers/settings.php:310
+#: inc/routers/settings.php:359
+#: inc/routers/settings.php:407
+#: inc/routers/settings.php:456
+#: inc/routers/settings.php:502
+#: inc/routers/settings.php:546
+#: inc/routers/settings.php:626
+msgid "Settings_Screen class not found."
+msgstr "Clase Settings_Screen no encontrada."
+
+#: inc/routers/settings.php:187
+msgid "Update email template failed."
+msgstr "Error al actualizar la plantilla de correo electrónico."
+
+#: inc/routers/settings.php:245
+msgid "Add user role failed."
+msgstr "Error al añadir el rol de usuario."
+
+#: inc/routers/settings.php:290
+msgid "Remove user role failed."
+msgstr "Error al eliminar el rol de usuario."
+
+#: inc/routers/settings.php:337
+msgid "Update user role failed."
+msgstr "Error al actualizar el rol del usuario."
+
+#: inc/routers/users.php:136
+msgid "User ID is required."
+msgstr "Se requiere el ID de usuario."
+
+#: inc/routers/users.php:147
+#: inc/routers/users.php:311
+#: inc/routers/users.php:398
+msgid "User not found."
+msgstr "Usuario no encontrado."
+
+#: inc/routers/users.php:224
+#: inc/routers/users.php:261
+#: inc/routers/users.php:299
+#: inc/routers/users.php:386
+msgid "User ID and Membership ID are required."
+msgstr "Se requieren el ID de usuario y el ID de membresía."
+
+#: inc/routers/users.php:235
+msgid "Membership granted successfully."
+msgstr "Membresía concedida con éxito."
+
+#: inc/routers/users.php:272
+msgid "Membership revoked successfully."
+msgstr "Membresía revocada con éxito."
+
+#: inc/routers/users.php:323
+#: inc/routers/users.php:410
+msgid "Membership not found."
+msgstr "Membresía no encontrada."
+
+#: inc/routers/users.php:343
+msgid "Invalid date format."
+msgstr "Formato de fecha no válido."
+
+#: inc/routers/users.php:360
+msgid "Expiration date updated successfully."
+msgstr "Fecha de vencimiento actualizada con éxito."
+
+#: inc/routers/users.php:446
+msgid "Membership removed successfully."
+msgstr "Membresía eliminada con éxito."
+
+#: inc/routes.php:61
+msgid "Oops! Something wrong here..."
+msgstr "¡Ups! Algo está mal aquí..."
+
+#: inc/settings.php:288
+#: inc/utils/global-settings.php:258
+msgid "Login link"
+msgstr "Enlace de inicio de sesión"
+
+#: inc/settings.php:297
+#: inc/utils/global-settings.php:267
+msgid "Login popup"
+msgstr "Ventana emergente de inicio de sesión"
+
+#: inc/settings.php:300
+#: inc/utils/global-settings.php:270
+msgid "Login popup username"
+msgstr "Nombre de usuario del popup de inicio de sesión"
+
+#: inc/settings.php:303
+#: inc/utils/global-settings.php:273
+msgid "Login popup password"
+msgstr "Contraseña del popup de inicio de sesión"
+
+#: inc/settings.php:306
+#: inc/utils/global-settings.php:276
+msgid "Login popup remember me"
+msgstr "Recordar en el inicio de sesión emergente"
+
+#: inc/settings.php:309
+#: inc/utils/global-settings.php:279
+msgid "Login popup forgot password"
+msgstr "Iniciar sesión ventana emergente olvidó la contraseña"
+
+#: inc/settings.php:312
+#: inc/utils/global-settings.php:282
+msgid "Login popup submit button"
+msgstr "Botón de envío del popup de inicio de sesión"
+
+#: inc/settings.php:315
+#: inc/utils/global-settings.php:285
+msgid "Login limit exceeded message"
+msgstr "Mensaje de límite de inicio de sesión excedido"
+
+#: inc/settings.php:318
+#: inc/utils/global-settings.php:288
+msgid "Login limit reset message"
+msgstr "Mensaje de restablecimiento del límite de inicio de sesión"
+
+#: inc/settings.php:411
+#: inc/utils/global-settings.php:202
+msgid "Congratulation!! You have been added to the Membership."
+msgstr "¡Felicidades! Has sido añadido a la Membresía."
+
+#: integrations/surecart-integration.php:62
+msgid "Select a Membership"
+msgstr "Selecciona una membresía"
+
+#: integrations/surecart-integration.php:70
+msgid "Links with Sure Members Membership on Product Purchase"
+msgstr "Enlaces con membresía de miembros seguros al comprar productos"
+
+#: integrations/woocommerce.php:106
+msgid "Add Memberships"
+msgstr "Agregar membresías"
+
+#: integrations/woocommerce.php:429
+msgid "Restrict to Memberships"
+msgstr "Restringir a Membresías"
+
+#: integrations/woocommerce.php:436
+msgid "Select memberships to apply this coupon. Only one coupon can be attached to a membership. Coupon restricted with any membership will not be available for non-members"
+msgstr "Seleccione las membresías para aplicar este cupón. Solo se puede adjuntar un cupón a una membresía. El cupón restringido con cualquier membresía no estará disponible para los no miembros"
+
+#: modules/elementor/classes/restrict-module.php:78
+msgid "Please Create Memberships"
+msgstr "Por favor, crea membresías"
+
+#: assets/build/suremembers.js:1
+msgid "What's New?"
+msgstr "¿Qué hay de nuevo?"
+
+#: assets/build/suremembers.js:1
+#: assets/build/suremembers.js:19
+#: assets/build/suremembers.js:39
+msgid "Unsaved Changes"
+msgstr "Cambios no guardados"
+
+#: assets/build/suremembers.js:1
+#: assets/build/suremembers.js:19
+#: assets/build/suremembers.js:39
+msgid "You have unsaved changes. Are you sure you want to leave without saving?"
+msgstr "Tienes cambios sin guardar. ¿Estás seguro de que quieres salir sin guardar?"
+
+#: assets/build/suremembers.js:1
+msgid "Knowledge base"
+msgstr "Base de conocimientos"
+
+#: assets/build/suremembers.js:1
+msgid "Support ticket"
+msgstr "Ticket de soporte"
+
+#: assets/build/suremembers.js:1
+#: assets/build/suremembers.js:39
+msgid "Welcome to SureMembers!"
+msgstr "¡Bienvenido a SureMembers!"
+
+#: assets/build/suremembers.js:1
+msgid "We’re excited to help you build and grow your membership. SureMembers makes it easy to create a secure, powerful membership experience directly inside WordPress."
+msgstr "Estamos emocionados de ayudarte a construir y hacer crecer tu membresía. SureMembers facilita la creación de una experiencia de membresía segura y poderosa directamente dentro de WordPress."
+
+#: assets/build/suremembers.js:1
+#: assets/build/suremembers.js:7
+#: assets/build/suremembers.js:22
+msgid "Create Membership"
+msgstr "Crear membresía"
+
+#: assets/build/suremembers.js:1
+#: assets/build/suremembers.js:22
+msgid "Learn More"
+msgstr "Aprender más"
+
+#: assets/build/suremembers.js:1
+msgid "Membership Overview"
+msgstr "Descripción general de la membresía"
+
+#: assets/build/suremembers.js:1
+msgid "No active memberships yet."
+msgstr "Todavía no hay membresías activas."
+
+#: assets/build/suremembers.js:1
+msgid "Create your first membership to start building your community."
+msgstr "Crea tu primera membresía para comenzar a construir tu comunidad."
+
+#: assets/build/suremembers.js:1
+msgid "Edit membership"
+msgstr "Editar membresía"
+
+#: assets/build/suremembers.js:1
+msgid "Help Center"
+msgstr "Centro de ayuda"
+
+#: assets/build/suremembers.js:1
+msgid "View Changelog"
+msgstr "Ver registro de cambios"
+
+#: assets/build/suremembers.js:1
+msgid "Open Support Ticket"
+msgstr "Abrir ticket de soporte"
+
+#: assets/build/suremembers.js:1
+msgid "Join the SureMembers Community"
+msgstr "Únete a la Comunidad de SureMembers"
+
+#: assets/build/suremembers.js:1
+msgid "Quick Access"
+msgstr "Acceso rápido"
+
+#: assets/build/suremembers.js:1
+msgid "Power Up Your Membership Site"
+msgstr "Impulsa tu sitio de membresía"
+
+#: assets/build/suremembers.js:1
+msgid "Video Popup"
+msgstr "Ventana emergente de video"
+
+#. translators: %s: Plugin name
+#: assets/build/suremembers.js:2
+msgid "%s Plugin Activated Successfully!"
+msgstr "¡%s Plugin activado con éxito!"
+
+#. translators: %s: Plugin name
+#: assets/build/suremembers.js:3
+msgid "Failed to activate %s plugin."
+msgstr "Error al activar el plugin %s."
+
+#: assets/build/suremembers.js:3
+msgid "Plugin installation is not available."
+msgstr "La instalación del complemento no está disponible."
+
+#. translators: %s: Plugin name
+#: assets/build/suremembers.js:4
+msgid "Installing %s plugin. Please wait…"
+msgstr "Instalando el plugin %s. Por favor, espere…"
+
+#. translators: %s: Plugin name
+#: assets/build/suremembers.js:5
+msgid "%s plugin installed successfully."
+msgstr "El complemento %s se instaló correctamente."
+
+#. translators: %s: Plugin name
+#: assets/build/suremembers.js:6
+msgid "Failed to install %s plugin."
+msgstr "Error al instalar el plugin %s."
+
+#: assets/build/suremembers.js:6
+msgid "Free"
+msgstr "Gratis"
+
+#: assets/build/suremembers.js:6
+msgid "SureForms"
+msgstr "SureForms"
+
+#: assets/build/suremembers.js:6
+msgid "Launch powerful forms in minutes!"
+msgstr "¡Lanza formularios potentes en minutos!"
+
+#: assets/build/suremembers.js:6
+#: assets/build/suremembers.js:39
+msgid "SureCart"
+msgstr "SureCart"
+
+#: assets/build/suremembers.js:6
+msgid "The only eCommerce platform youll ever need"
+msgstr "La única plataforma de comercio electrónico que necesitarás"
+
+#: assets/build/suremembers.js:6
+msgid "OttoKit"
+msgstr "OttoKit"
+
+#: assets/build/suremembers.js:6
+msgid "Automate your workflow with OttoKit"
+msgstr "Automatiza tu flujo de trabajo con OttoKit"
+
+#: assets/build/suremembers.js:6
+msgid "Bring your brand to the WordPress Admin"
+msgstr "Lleva tu marca al Administrador de WordPress"
+
+#: assets/build/suremembers.js:6
+#: assets/build/suremembers.js:39
+msgid "SureMail"
+msgstr "SureMail"
+
+#: assets/build/suremembers.js:6
+msgid "Better emails for WordPress"
+msgstr "Mejores correos electrónicos para WordPress"
+
+#. translators: %s: user name
+#: assets/build/suremembers.js:7
+msgid "Howdy, %s"
+msgstr "Hola, %s"
+
+#: assets/build/suremembers.js:7
+msgid "Another plugin operation is in progress. Please wait."
+msgstr "Otra operación de complemento está en progreso. Por favor, espere."
+
+#: assets/build/suremembers.js:7
+#: assets/build/suremembers.js:39
+msgid "Install & Activate"
+msgstr "Instalar y activar"
+
+#: assets/build/suremembers.js:7
+#: assets/build/suremembers.js:27
+#: assets/build/suremembers.js:39
+msgid "Activate"
+msgstr "Activar"
+
+#: assets/build/suremembers.js:7
+msgid "Activated"
+msgstr "Activado"
+
+#: assets/build/suremembers.js:7
+msgid "Assign memberships to new registrations"
+msgstr "Asignar membresías a nuevos registros"
+
+#: assets/build/suremembers.js:7
+msgid "Select user roles"
+msgstr "Seleccionar roles de usuario"
+
+#: assets/build/suremembers.js:7
+msgid "Access to the admin dashboard and admin bar is restricted for users with the selected roles. Attempted access will redirect to a 404 page ."
+msgstr "El acceso al panel de administración y a la barra de administración está restringido para los usuarios con los roles seleccionados. El intento de acceso redirigirá a una página 404 ."
+
+#: assets/build/suremembers.js:7
+msgid "Selected memberships will be granted to new registrations."
+msgstr "Las membresías seleccionadas se otorgarán a los nuevos registros."
+
+#: assets/build/suremembers.js:7
+msgid "Please provide a title for the role."
+msgstr "Por favor, proporcione un título para el puesto."
+
+#: assets/build/suremembers.js:7
+msgid "User role created successfully"
+msgstr "Rol de usuario creado con éxito"
+
+#: assets/build/suremembers.js:7
+msgid "The user role has been created."
+msgstr "El rol de usuario ha sido creado."
+
+#: assets/build/suremembers.js:7
+msgid "Failed to create user role"
+msgstr "Error al crear el rol de usuario"
+
+#: assets/build/suremembers.js:7
+msgid "Unable to create the user role. Please try again."
+msgstr "No se puede crear el rol de usuario. Por favor, inténtelo de nuevo."
+
+#: assets/build/suremembers.js:7
+msgid "Are you sure you want to delete this role?"
+msgstr "¿Estás seguro de que deseas eliminar este rol?"
+
+#: assets/build/suremembers.js:7
+msgid "User Role Name"
+msgstr "Nombre del rol de usuario"
+
+#: assets/build/suremembers.js:7
+msgid "Create custom user roles. Please avoid using special symbols in the user roles."
+msgstr "Crear roles de usuario personalizados. Por favor, evite usar símbolos especiales en los roles de usuario."
+
+#: assets/build/suremembers.js:7
+msgid "Repeat X"
+msgstr "Repetir X"
+
+#: assets/build/suremembers.js:7
+msgid "Repeat Y"
+msgstr "Repetir Y"
+
+#: assets/build/suremembers.js:7
+msgid "Select Image"
+msgstr "Seleccionar imagen"
+
+#: assets/build/suremembers.js:7
+msgid "Set Image"
+msgstr "Establecer imagen"
+
+#: assets/build/suremembers.js:7
+msgid "Customize your website's login URL from wp-login.php to one of your choosing."
+msgstr "Personaliza la URL de inicio de sesión de tu sitio web de wp-login.php a una de tu elección."
+
+#: assets/build/suremembers.js:7
+msgid "Toggle this option to disable the logo on the login page."
+msgstr "Activa esta opción para desactivar el logotipo en la página de inicio de sesión."
+
+#: assets/build/suremembers.js:7
+msgid "Toggle this option to display a custom logo on the login page."
+msgstr "Activa esta opción para mostrar un logotipo personalizado en la página de inicio de sesión."
+
+#: assets/build/suremembers.js:7
+msgid "Change Image"
+msgstr "Cambiar imagen"
+
+#: assets/build/suremembers.js:7
+msgid "Upload or select a logo image from the media library."
+msgstr "Sube o selecciona una imagen de logo de la biblioteca de medios."
+
+#: assets/build/suremembers.js:7
+msgid "Form Background Color"
+msgstr "Color de fondo del formulario"
+
+#: assets/build/suremembers.js:7
+msgid "Form Border Color"
+msgstr "Color del borde del formulario"
+
+#: assets/build/suremembers.js:7
+msgid "Page Background Color"
+msgstr "Color de fondo de la página"
+
+#: assets/build/suremembers.js:7
+msgid "Upload or select a background image from the media library."
+msgstr "Sube o selecciona una imagen de fondo de la biblioteca de medios."
+
+#: assets/build/suremembers.js:7
+msgid "Choose background position"
+msgstr "Elige la posición del fondo"
+
+#: assets/build/suremembers.js:7
+msgid "Choose repeat option"
+msgstr "Elige la opción de repetir"
+
+#: assets/build/suremembers.js:7
+msgid "Choose size option"
+msgstr "Elige la opción de tamaño"
+
+#: assets/build/suremembers.js:7
+msgid "Enter your license key"
+msgstr "Ingrese su clave de licencia"
+
+#: assets/build/suremembers.js:7
+msgid "Please enter a license key."
+msgstr "Por favor, introduzca una clave de licencia."
+
+#: assets/build/suremembers.js:7
+msgid "License activated successfully."
+msgstr "Licencia activada con éxito."
+
+#: assets/build/suremembers.js:7
+msgid "Activation failed."
+msgstr "La activación falló."
+
+#: assets/build/suremembers.js:7
+msgid "License deactivated."
+msgstr "Licencia desactivada."
+
+#: assets/build/suremembers.js:7
+msgid "Deactivation failed."
+msgstr "La desactivación falló."
+
+#: assets/build/suremembers.js:7
+msgid "Login Popup"
+msgstr "Ventana emergente de inicio de sesión"
+
+#: assets/build/suremembers.js:7
+msgid "Popup Title"
+msgstr "Título del Popup"
+
+#: assets/build/suremembers.js:7
+msgid "You can create multiple restrictions based on user role each with their own rules and restrictions."
+msgstr "Puedes crear múltiples restricciones basadas en el rol del usuario, cada una con sus propias reglas y restricciones."
+
+#: assets/build/suremembers.js:7
+msgid "Delete Restriction?"
+msgstr "¿Eliminar restricción?"
+
+#: assets/build/suremembers.js:7
+msgid "Search user roles…"
+msgstr "Buscar roles de usuario…"
+
+#: assets/build/suremembers.js:7
+msgid "Select login behavior"
+msgstr "Seleccionar comportamiento de inicio de sesión"
+
+#: assets/build/suremembers.js:7
+msgid "Allow Logout"
+msgstr "Permitir cerrar sesión"
+
+#: assets/build/suremembers.js:7
+msgid "With this feature, you can easily enroll these users into specific memberships, making it convenient to manage their access."
+msgstr "Con esta función, puedes inscribir fácilmente a estos usuarios en membresías específicas, lo que hace conveniente gestionar su acceso."
+
+#: assets/build/suremembers.js:7
+msgid "Required Fields are:"
+msgstr "Los campos obligatorios son:"
+
+#: assets/build/suremembers.js:7
+msgid "Username, Email ID"
+msgstr "Nombre de usuario, ID de correo electrónico"
+
+#: assets/build/suremembers.js:7
+msgid "Optional Fields are:"
+msgstr "Los campos opcionales son:"
+
+#: assets/build/suremembers.js:7
+msgid "Password, First Name, Last Name, Role, Suremember Memberships, Membership Expiration, Generate Password, Website."
+msgstr "Contraseña, Nombre, Apellido, Rol, Membresías de Suremember, Expiración de Membresía, Generar Contraseña, Sitio Web."
+
+#: assets/build/suremembers.js:7
+msgid "To download the CSV template click here."
+msgstr "Para descargar la plantilla CSV, haga clic aquí."
+
+#: assets/build/suremembers.js:7
+msgid "Choose CSV File to Import"
+msgstr "Elija el archivo CSV para importar"
+
+#: assets/build/suremembers.js:7
+msgid "Invalid file type"
+msgstr "Tipo de archivo no válido"
+
+#: assets/build/suremembers.js:7
+msgid "Please select a CSV file."
+msgstr "Por favor, seleccione un archivo CSV."
+
+#: assets/build/suremembers.js:7
+msgid "Error reading CSV file"
+msgstr "Error al leer el archivo CSV"
+
+#: assets/build/suremembers.js:7
+msgid "Please check the file format and try again."
+msgstr "Por favor, verifica el formato del archivo e inténtalo de nuevo."
+
+#: assets/build/suremembers.js:7
+msgid "Choose CSV file"
+msgstr "Elegir archivo CSV"
+
+#: assets/build/suremembers.js:7
+msgid "Selected:"
+msgstr "Seleccionado:"
+
+#: assets/build/suremembers.js:7
+msgid "Send password reset email to all users"
+msgstr "Enviar correo electrónico de restablecimiento de contraseña a todos los usuarios"
+
+#: assets/build/suremembers.js:7
+msgid "Users will receive an email to set their password"
+msgstr "Los usuarios recibirán un correo electrónico para establecer su contraseña"
+
+#: assets/build/suremembers.js:7
+msgid "Send onboarding email to users"
+msgstr "Enviar correo electrónico de incorporación a los usuarios"
+
+#: assets/build/suremembers.js:7
+msgid "Users will receive a welcome email with instructions"
+msgstr "Los usuarios recibirán un correo electrónico de bienvenida con instrucciones"
+
+#: assets/build/suremembers.js:7
+msgid "Ready to import?"
+msgstr "¿Listo para importar?"
+
+#: assets/build/suremembers.js:7
+msgid "Click the button below to start importing your users"
+msgstr "Haz clic en el botón de abajo para comenzar a importar tus usuarios"
+
+#: assets/build/suremembers.js:7
+msgid "No data to import"
+msgstr "No hay datos para importar"
+
+#: assets/build/suremembers.js:7
+msgid "Please upload a CSV file first."
+msgstr "Por favor, sube un archivo CSV primero."
+
+#: assets/build/suremembers.js:7
+msgid "Invalid CSV headers"
+msgstr "Encabezados CSV no válidos"
+
+#: assets/build/suremembers.js:7
+msgid "CSV must include \"Username*\" and \"Email*\" columns. Please check the file format."
+msgstr "El CSV debe incluir las columnas \"Username*\" y \"Email*\". Por favor, verifica el formato del archivo."
+
+#: assets/build/suremembers.js:7
+msgid "Users imported successfully"
+msgstr "Usuarios importados con éxito"
+
+#. translators: %d is the number of users imported.
+#: assets/build/suremembers.js:10
+msgid "%d users have been imported successfully."
+msgstr "%d usuarios han sido importados con éxito."
+
+#: assets/build/suremembers.js:10
+msgid "Import failed"
+msgstr "Error de importación"
+
+#. translators: %d is the number of users failed.
+#: assets/build/suremembers.js:13
+msgid "Failed to import %d users. Please check the data and try again."
+msgstr "No se pudo importar a %d usuarios. Por favor, revise los datos e intente de nuevo."
+
+#: assets/build/suremembers.js:13
+msgid "Import completed with errors"
+msgstr "Importación completada con errores"
+
+#. translators: %1$d is users created, %2$d is users failed.
+#: assets/build/suremembers.js:16
+msgid "%1$d users imported successfully, %2$d failed."
+msgstr "%1$d usuarios importados con éxito, %2$d fallaron."
+
+#: assets/build/suremembers.js:16
+msgid "Error processing CSV data"
+msgstr "Error al procesar los datos CSV"
+
+#. translators: Error message.
+#: assets/build/suremembers.js:19
+msgid "Please check the file format. Error: %s"
+msgstr "Por favor, verifica el formato del archivo. Error: %s"
+
+#: assets/build/suremembers.js:19
+msgid "Importing Users…"
+msgstr "Importando usuarios…"
+
+#: assets/build/suremembers.js:19
+msgid "Import Users"
+msgstr "Importar usuarios"
+
+#: assets/build/suremembers.js:19
+msgid "Start typing…"
+msgstr "Empieza a escribir…"
+
+#: assets/build/suremembers.js:19
+msgid "Enter sender name"
+msgstr "Ingrese el nombre del remitente"
+
+#: assets/build/suremembers.js:19
+msgid "Enter sender email"
+msgstr "Ingrese el correo electrónico del remitente"
+
+#: assets/build/suremembers.js:19
+msgid "Email sent when users request password reset"
+msgstr "Correo electrónico enviado cuando los usuarios solicitan restablecer la contraseña"
+
+#: assets/build/suremembers.js:19
+msgid "Inactive"
+msgstr "Inactivo"
+
+#: assets/build/suremembers.js:19
+msgid "Email Subject"
+msgstr "Asunto del correo electrónico"
+
+#: assets/build/suremembers.js:19
+msgid "Enter email subject"
+msgstr "Ingrese el asunto del correo electrónico"
+
+#: assets/build/suremembers.js:19
+msgid "Available Shortcodes"
+msgstr "Códigos cortos disponibles"
+
+#: assets/build/suremembers.js:19
+msgid "Select a shortcode"
+msgstr "Selecciona un código corto"
+
+#: assets/build/suremembers.js:19
+msgid "Use WooCommerce Template"
+msgstr "Usar plantilla de WooCommerce"
+
+#: assets/build/suremembers.js:19
+msgid "Email Content"
+msgstr "Contenido del correo electrónico"
+
+#: assets/build/suremembers.js:19
+msgid "Welcome email sent to new users"
+msgstr "Correo de bienvenida enviado a nuevos usuarios"
+
+#: assets/build/suremembers.js:19
+msgid "Email sent when users gain access to content"
+msgstr "Correo electrónico enviado cuando los usuarios obtienen acceso al contenido"
+
+#: assets/build/suremembers.js:19
+msgid "Send test email"
+msgstr "Enviar correo electrónico de prueba"
+
+#: assets/build/suremembers.js:19
+msgid "Enter the email"
+msgstr "Introduce el correo electrónico"
+
+#: assets/build/suremembers.js:19
+msgid "Enter email address"
+msgstr "Introduce la dirección de correo electrónico"
+
+#: assets/build/suremembers.js:19
+msgid "Failed to send test email"
+msgstr "Error al enviar el correo electrónico de prueba"
+
+#: assets/build/suremembers.js:19
+msgid "An error occurred while sending test email"
+msgstr "Se produjo un error al enviar el correo electrónico de prueba"
+
+#: assets/build/suremembers.js:19
+msgid "Sending…"
+msgstr "Enviando…"
+
+#: assets/build/suremembers.js:19
+msgid "Something went wrong."
+msgstr "Algo salió mal."
+
+#: assets/build/suremembers.js:19
+msgid "Failed to save settings."
+msgstr "Error al guardar la configuración."
+
+#: assets/build/suremembers.js:19
+#: assets/build/suremembers.js:38
+msgid "Saving…"
+msgstr "Guardando…"
+
+#: assets/build/suremembers.js:19
+#: assets/build/suremembers.js:38
+#: assets/build/suremembers.js:39
+msgid "Save"
+msgstr "Guardar"
+
+#: assets/build/suremembers.js:19
+msgid "General"
+msgstr "General"
+
+#: assets/build/suremembers.js:19
+#: assets/build/suremembers.js:35
+msgid "Filters: "
+msgstr "Filtros: "
+
+#. translators: %d is the number of memberships per page.
+#: assets/build/suremembers.js:22
+msgid "%d Memberships per page"
+msgstr "%d Membresías por página"
+
+#: assets/build/suremembers.js:22
+msgid "10 Memberships per page"
+msgstr "10 Membresías por página"
+
+#: assets/build/suremembers.js:22
+msgid "25 Memberships per page"
+msgstr "25 Membresías por página"
+
+#: assets/build/suremembers.js:22
+msgid "50 Memberships per page"
+msgstr "50 Membresías por página"
+
+#: assets/build/suremembers.js:22
+msgid "75 Memberships per page"
+msgstr "75 Membresías por página"
+
+#: assets/build/suremembers.js:22
+msgid "100 Memberships per page"
+msgstr "100 Membresías por página"
+
+#: assets/build/suremembers.js:22
+msgid "No Access Groups"
+msgstr "No hay grupos de acceso"
+
+#: assets/build/suremembers.js:22
+msgid "Hi there, let's get you started"
+msgstr "Hola, vamos a empezar"
+
+#: assets/build/suremembers.js:22
+msgid "It looks like you haven't created any membership yet. Start protecting your content with SureMembers and control who can access what in just a few clicks."
+msgstr "Parece que aún no has creado ninguna membresía. Comienza a proteger tu contenido con SureMembers y controla quién puede acceder a qué con solo unos pocos clics."
+
+#: assets/build/suremembers.js:22
+msgid "Create unlimited membership for your members."
+msgstr "Crea membresías ilimitadas para tus miembros."
+
+#: assets/build/suremembers.js:22
+msgid "Protect posts, pages, and custom content types."
+msgstr "Protege publicaciones, páginas y tipos de contenido personalizados."
+
+#: assets/build/suremembers.js:22
+msgid "Control access based on membership levels and user roles."
+msgstr "Controla el acceso según los niveles de membresía y los roles de usuario."
+
+#: assets/build/suremembers.js:22
+msgid "Set up drip content and schedule content releases."
+msgstr "Configura contenido drip y programa lanzamientos de contenido."
+
+#: assets/build/suremembers.js:22
+msgid "Uploading…"
+msgstr "Subiendo…"
+
+#: assets/build/suremembers.js:22
+msgid "Files uploaded successfully!"
+msgstr "¡Archivos subidos con éxito!"
+
+#: assets/build/suremembers.js:22
+msgid "Upload failed: "
+msgstr "Error de carga: "
+
+#: assets/build/suremembers.js:22
+msgid "Unknown error"
+msgstr "Error desconocido"
+
+#: assets/build/suremembers.js:22
+msgid "Download Files Library"
+msgstr "Descargar biblioteca de archivos"
+
+#: assets/build/suremembers.js:22
+msgid "Upload Files"
+msgstr "Subir archivos"
+
+#: assets/build/suremembers.js:22
+msgid "or drag and drop files to upload"
+msgstr "o arrastra y suelta archivos para subir"
+
+#. translators: %d is the file count
+#: assets/build/suremembers.js:25
+msgid "Showing %d files"
+msgstr "Mostrando %d archivos"
+
+#: assets/build/suremembers.js:25
+msgid "Search files…"
+msgstr "Buscar archivos…"
+
+#: assets/build/suremembers.js:25
+msgid "Loading files…"
+msgstr "Cargando archivos…"
+
+#: assets/build/suremembers.js:25
+msgid "No files found"
+msgstr "No se encontraron archivos"
+
+#: assets/build/suremembers.js:25
+msgid "Upload files to get started"
+msgstr "Sube archivos para comenzar"
+
+#: assets/build/suremembers.js:25
+msgid "Selected Files"
+msgstr "Archivos seleccionados"
+
+#: assets/build/suremembers.js:25
+msgid "No files selected"
+msgstr "No se han seleccionado archivos"
+
+#: assets/build/suremembers.js:25
+msgid "Add Files"
+msgstr "Agregar archivos"
+
+#: assets/build/suremembers.js:25
+msgid "Select.."
+msgstr "Seleccionar.."
+
+#: assets/build/suremembers.js:25
+msgid "Add URL fragment or complete URL to restrict. To add multiple URLs, keep them comma separated or on new lines."
+msgstr "Agrega un fragmento de URL o una URL completa para restringir. Para agregar múltiples URLs, mantenlas separadas por comas o en nuevas líneas."
+
+#: assets/build/suremembers.js:25
+msgid "Enter URLs to restrict…"
+msgstr "Introduce las URL para restringir…"
+
+#: assets/build/suremembers.js:25
+#: assets/build/suremembers.js:26
+msgid "Please enter a valid URL starting with http:// or https://"
+msgstr "Por favor, introduce una URL válida que comience con http:// o https://"
+
+#: assets/build/suremembers.js:25
+msgid "Search for a Page or Post…"
+msgstr "Buscar una página o publicación…"
+
+#: assets/build/suremembers.js:25
+msgid "Page/Post"
+msgstr "Página/Publicación"
+
+#: assets/build/suremembers.js:25
+msgid "Choose Action"
+msgstr "Elegir acción"
+
+#: assets/build/suremembers.js:25
+msgid "Select Page/Post to Display"
+msgstr "Seleccionar página/publicación para mostrar"
+
+#: assets/build/suremembers.js:25
+msgid "Select a page or post to display to unauthorized users. The content of the selected page/post (including any Elementor layouts) will be shown."
+msgstr "Seleccione una página o publicación para mostrar a los usuarios no autorizados. Se mostrará el contenido de la página/publicación seleccionada (incluidos los diseños de Elementor)."
+
+#: assets/build/suremembers.js:25
+msgid "Select date"
+msgstr "Seleccionar fecha"
+
+#: assets/build/suremembers.js:25
+msgid "Clear Date"
+msgstr "Fecha de liquidación"
+
+#: assets/build/suremembers.js:25
+msgid "Releasing content to users in stages over a set period of time."
+msgstr "Lanzamiento de contenido a los usuarios en etapas durante un período de tiempo establecido."
+
+#: assets/build/suremembers.js:25
+msgid "Select date type"
+msgstr "Seleccionar tipo de fecha"
+
+#: assets/build/suremembers.js:25
+msgid "at"
+msgstr "en"
+
+#: assets/build/suremembers.js:25
+msgid "Remove drip"
+msgstr "Eliminar goteo"
+
+#: assets/build/suremembers.js:25
+msgid "Add downloadable items that are available only to these particular members."
+msgstr "Agrega elementos descargables que estén disponibles solo para estos miembros en particular."
+
+#: assets/build/suremembers.js:25
+msgid "Selected Files:"
+msgstr "Archivos seleccionados:"
+
+#: assets/build/suremembers.js:25
+msgid "Link copied to clipboard."
+msgstr "Enlace copiado al portapapeles."
+
+#: assets/build/suremembers.js:25
+msgid "Error copying link."
+msgstr "Error al copiar el enlace."
+
+#: assets/build/suremembers.js:25
+msgid "Remove file"
+msgstr "Eliminar archivo"
+
+#: assets/build/suremembers.js:25
+msgid "Enable Membership Expiration"
+msgstr "Habilitar la expiración de membresía"
+
+#: assets/build/suremembers.js:25
+msgid "Pick a expiration date for Membership. Users will be removed from the Membership after the request date exceeds the expiration date."
+msgstr "Elija una fecha de vencimiento para la Membresía. Los usuarios serán eliminados de la Membresía después de que la fecha de solicitud supere la fecha de vencimiento."
+
+#: assets/build/suremembers.js:25
+msgid "Enter the relative duration in Day(s) after the created date for this Membership to expire."
+msgstr "Ingrese la duración relativa en día(s) después de la fecha de creación para que esta membresía expire."
+
+#: assets/build/suremembers.js:25
+msgid " Days"
+msgstr "Días"
+
+#: assets/build/suremembers.js:25
+msgid "The shortcode has been copied."
+msgstr "El código corto ha sido copiado."
+
+#: assets/build/suremembers.js:25
+msgid "Please try again."
+msgstr "Por favor, inténtalo de nuevo."
+
+#: assets/build/suremembers.js:25
+msgid "Select user roles…"
+msgstr "Seleccionar roles de usuario…"
+
+#: assets/build/suremembers.js:25
+msgid "Set priority of Membership. Higher the priority will be executed first."
+msgstr "Establecer la prioridad de la Membresía. Cuanto mayor sea la prioridad, se ejecutará primero."
+
+#: assets/build/suremembers.js:25
+#: assets/build/suremembers.js:27
+msgid "Membership deleted successfully!"
+msgstr "¡Membresía eliminada con éxito!"
+
+#: assets/build/suremembers.js:25
+#: assets/build/suremembers.js:27
+#: assets/build/suremembers.js:31
+#: assets/build/suremembers.js:33
+#: assets/build/suremembers.js:39
+msgid "Draft"
+msgstr "Borrador"
+
+#. translators: %s: status label
+#: assets/build/suremembers.js:26
+msgid "Status changed to %s"
+msgstr "Estado cambiado a %s"
+
+#: assets/build/suremembers.js:26
+msgid "Failed to delete membership."
+msgstr "Error al eliminar la membresía."
+
+#: assets/build/suremembers.js:26
+msgid "Message can't be empty"
+msgstr "El mensaje no puede estar vacío"
+
+#: assets/build/suremembers.js:26
+msgid "Please select a Page or Post to display for unauthorized users"
+msgstr "Por favor, seleccione una Página o Publicación para mostrar a los usuarios no autorizados"
+
+#: assets/build/suremembers.js:26
+msgid "Membership updated successfully!"
+msgstr "¡Membresía actualizada con éxito!"
+
+#: assets/build/suremembers.js:26
+msgid "Membership added successfully!"
+msgstr "¡Membresía añadida con éxito!"
+
+#: assets/build/suremembers.js:26
+msgid "An error occurred while saving."
+msgstr "Ocurrió un error al guardar."
+
+#: assets/build/suremembers.js:26
+msgid "Untitled Membership"
+msgstr "Membresía sin título"
+
+#: assets/build/suremembers.js:26
+msgid "Failed to load membership data"
+msgstr "Error al cargar los datos de membresía"
+
+#: assets/build/suremembers.js:26
+#: assets/build/suremembers.js:27
+msgid "Confirm Delete"
+msgstr "Confirmar eliminación"
+
+#. translators: 1: line break, 2: empty string for spacing
+#: assets/build/suremembers.js:27
+msgid "Are you sure you want to delete this Membership?%1$s%2$sThis action cannot be undone."
+msgstr "¿Está seguro de que desea eliminar esta Membresía?%1$s%2$sEsta acción no se puede deshacer."
+
+#: assets/build/suremembers.js:27
+msgid "Created Date"
+msgstr "Fecha de creación"
+
+#: assets/build/suremembers.js:27
+msgid "Pending Review"
+msgstr "Revisión Pendiente"
+
+#: assets/build/suremembers.js:27
+msgid "Unknown"
+msgstr "Desconocido"
+
+#: assets/build/suremembers.js:27
+msgid "(No Title)"
+msgstr "(Sin título)"
+
+#: assets/build/suremembers.js:27
+msgid "ID:"
+msgstr "ID:"
+
+#: assets/build/suremembers.js:27
+msgid "No results found"
+msgstr "No se encontraron resultados"
+
+#: assets/build/suremembers.js:27
+msgid "Try adjusting your filters or search term"
+msgstr "Intenta ajustar tus filtros o término de búsqueda"
+
+#: assets/build/suremembers.js:27
+#: assets/build/suremembers.js:38
+msgid "of"
+msgstr "de"
+
+#: assets/build/suremembers.js:27
+msgid "items"
+msgstr "artículos"
+
+#: assets/build/suremembers.js:27
+msgid "Confirm Draft"
+msgstr "Confirmar borrador"
+
+#: assets/build/suremembers.js:27
+msgid "Are you sure you want to draft this Membership?"
+msgstr "¿Está seguro de que desea redactar esta Membresía?"
+
+#: assets/build/suremembers.js:27
+msgid "Membership archived successfully!"
+msgstr "¡Membresía archivada con éxito!"
+
+#: assets/build/suremembers.js:27
+msgid "Failed to archive"
+msgstr "Error al archivar"
+
+#: assets/build/suremembers.js:27
+msgid "An error occurred while archiving"
+msgstr "Se produjo un error al archivar"
+
+#: assets/build/suremembers.js:27
+msgid "Confirm Active"
+msgstr "Confirmar activo"
+
+#: assets/build/suremembers.js:27
+msgid "Are you sure you want to activate this Membership?"
+msgstr "¿Está seguro de que desea activar esta Membresía?"
+
+#: assets/build/suremembers.js:27
+msgid "Membership unarchived successfully!"
+msgstr "¡Membresía desarchivada con éxito!"
+
+#: assets/build/suremembers.js:27
+msgid "Failed to unarchive"
+msgstr "Error al desarchivar"
+
+#: assets/build/suremembers.js:27
+msgid "An error occurred while unarchiving"
+msgstr "Se produjo un error al desarchivar"
+
+#: assets/build/suremembers.js:27
+msgid "Are you sure you want to delete this Membership? This action cannot be undone."
+msgstr "¿Está seguro de que desea eliminar esta Membresía? Esta acción no se puede deshacer."
+
+#: assets/build/suremembers.js:27
+msgid "Failed to delete membership"
+msgstr "Error al eliminar la membresía"
+
+#: assets/build/suremembers.js:27
+msgid "An error occurred while deleting"
+msgstr "Se produjo un error al eliminar"
+
+#: assets/build/suremembers.js:27
+#: assets/build/suremembers.js:38
+msgid "Search memberships…"
+msgstr "Buscar membresías…"
+
+#: assets/build/suremembers.js:27
+msgid "Bulk actions: "
+msgstr "Acciones masivas: "
+
+#: assets/build/suremembers.js:27
+msgid "memberships selected"
+msgstr "membresías seleccionadas"
+
+#: assets/build/suremembers.js:27
+msgid "Confirm Bulk Publish"
+msgstr "Confirmar publicación masiva"
+
+#. translators: %d: number of memberships
+#: assets/build/suremembers.js:28
+msgid "Are you sure you want to publish %d membership(s)?"
+msgstr "¿Está seguro de que desea publicar %d membresía(s)?"
+
+#: assets/build/suremembers.js:28
+#: assets/build/suremembers.js:30
+msgid "Publish"
+msgstr "Publicar"
+
+#: assets/build/suremembers.js:28
+msgid "No drafts found in selected items"
+msgstr "No se encontraron borradores en los elementos seleccionados"
+
+#. translators: %d: number of memberships
+#: assets/build/suremembers.js:29
+msgid "%d membership(s) published successfully!"
+msgstr "¡%d membresía(s) publicada(s) con éxito!"
+
+#. translators: %d: number of memberships
+#: assets/build/suremembers.js:30
+msgid "Failed to publish %d membership(s)"
+msgstr "Error al publicar %d membresía(s)"
+
+#: assets/build/suremembers.js:30
+msgid "An error occurred during bulk publish"
+msgstr "Se produjo un error durante la publicación masiva"
+
+#: assets/build/suremembers.js:30
+msgid "Confirm Bulk Draft"
+msgstr "Confirmar borrador masivo"
+
+#. translators: %d: number of memberships
+#: assets/build/suremembers.js:31
+msgid "Are you sure you want to draft %d membership(s)?"
+msgstr "¿Está seguro de que desea redactar %d membresía(s)?"
+
+#. translators: %d: number of memberships
+#: assets/build/suremembers.js:32
+msgid "%d membership(s) drafted successfully!"
+msgstr "¡%d membresía(s) redactada(s) con éxito!"
+
+#. translators: %d: number of memberships
+#: assets/build/suremembers.js:33
+msgid "Failed to draft %d membership(s)"
+msgstr "Error al redactar %d membresía(s)"
+
+#: assets/build/suremembers.js:33
+msgid "An error occurred during bulk draft"
+msgstr "Se produjo un error durante el borrador masivo"
+
+#: assets/build/suremembers.js:33
+msgid "Confirm Bulk Delete"
+msgstr "Confirmar eliminación masiva"
+
+#. translators: %d: number of memberships
+#: assets/build/suremembers.js:34
+msgid "Are you sure you want to delete %d membership(s)? This action cannot be undone."
+msgstr "¿Está seguro de que desea eliminar %d membresía(s)? Esta acción no se puede deshacer."
+
+#. translators: %d: number of memberships
+#: assets/build/suremembers.js:35
+msgid "Failed to delete %d membership(s)"
+msgstr "Error al eliminar %d membresía(s)"
+
+#: assets/build/suremembers.js:35
+msgid "Failed to delete memberships"
+msgstr "Error al eliminar las membresías"
+
+#: assets/build/suremembers.js:35
+msgid "An error occurred during bulk delete"
+msgstr "Ocurrió un error durante la eliminación masiva"
+
+#: assets/build/suremembers.js:35
+msgid "Search users…"
+msgstr "Buscar usuarios…"
+
+#. translators: %d is the number of users per page.
+#: assets/build/suremembers.js:38
+msgid "%d Users per page"
+msgstr "%d Usuarios por página"
+
+#: assets/build/suremembers.js:38
+msgid "10 per page"
+msgstr "10 por página"
+
+#: assets/build/suremembers.js:38
+msgid "25 per page"
+msgstr "25 por página"
+
+#: assets/build/suremembers.js:38
+msgid "50 per page"
+msgstr "50 por página"
+
+#: assets/build/suremembers.js:38
+msgid "75 per page"
+msgstr "75 por página"
+
+#: assets/build/suremembers.js:38
+msgid "100 per page"
+msgstr "100 por página"
+
+#: assets/build/suremembers.js:38
+msgid "User Roles: "
+msgstr "Roles de usuario: "
+
+#: assets/build/suremembers.js:38
+msgid "Select roles…"
+msgstr "Seleccionar roles…"
+
+#: assets/build/suremembers.js:38
+msgid "Search roles…"
+msgstr "Buscar roles…"
+
+#: assets/build/suremembers.js:38
+msgid "Memberships: "
+msgstr "Membresías: "
+
+#: assets/build/suremembers.js:38
+msgid "Select memberships…"
+msgstr "Seleccionar membresías…"
+
+#: assets/build/suremembers.js:38
+msgid "Email"
+msgstr "Correo electrónico"
+
+#: assets/build/suremembers.js:38
+msgid "Roles"
+msgstr "Roles"
+
+#: assets/build/suremembers.js:38
+msgid "Total Memberships"
+msgstr "Total de membresías"
+
+#: assets/build/suremembers.js:38
+msgid "users"
+msgstr "usuarios"
+
+#: assets/build/suremembers.js:38
+msgid "year"
+msgstr "año"
+
+#: assets/build/suremembers.js:38
+msgid "years"
+msgstr "años"
+
+#: assets/build/suremembers.js:38
+msgid "ago"
+msgstr "hace"
+
+#: assets/build/suremembers.js:38
+msgid "month"
+msgstr "mes"
+
+#: assets/build/suremembers.js:38
+msgid "months"
+msgstr "meses"
+
+#: assets/build/suremembers.js:38
+msgid "week"
+msgstr "semana"
+
+#: assets/build/suremembers.js:38
+msgid "weeks"
+msgstr "semanas"
+
+#: assets/build/suremembers.js:38
+msgid "day"
+msgstr "día"
+
+#: assets/build/suremembers.js:38
+msgid "days"
+msgstr "días"
+
+#: assets/build/suremembers.js:38
+msgid "hour"
+msgstr "hora"
+
+#: assets/build/suremembers.js:38
+msgid "hours"
+msgstr "horas"
+
+#: assets/build/suremembers.js:38
+msgid "minute"
+msgstr "minuto"
+
+#: assets/build/suremembers.js:38
+msgid "minutes"
+msgstr "minutos"
+
+#: assets/build/suremembers.js:38
+msgid "Just now"
+msgstr "Justo ahora"
+
+#: assets/build/suremembers.js:38
+msgid "User Profile"
+msgstr "Perfil de usuario"
+
+#: assets/build/suremembers.js:38
+msgid "View"
+msgstr "Ver"
+
+#: assets/build/suremembers.js:38
+msgid "Role"
+msgstr "Rol"
+
+#: assets/build/suremembers.js:38
+msgid "Assign Memberships"
+msgstr "Asignar membresías"
+
+#: assets/build/suremembers.js:38
+msgid "Expiration Date"
+msgstr "Fecha de vencimiento"
+
+#: assets/build/suremembers.js:38
+msgid "Updating…"
+msgstr "Actualizando…"
+
+#: assets/build/suremembers.js:38
+msgid "Revoke"
+msgstr "Revocar"
+
+#: assets/build/suremembers.js:38
+msgid "Grant"
+msgstr "Conceder"
+
+#: assets/build/suremembers.js:38
+msgid "No memberships assigned to this user."
+msgstr "No se han asignado membresías a este usuario."
+
+#: assets/build/suremembers.js:38
+msgid "No users found"
+msgstr "No se encontraron usuarios"
+
+#: assets/build/suremembers.js:38
+msgid "Try adjusting your search or filter criteria"
+msgstr "Intenta ajustar tus criterios de búsqueda o filtro"
+
+#: assets/build/suremembers.js:38
+msgid "No Users Yet."
+msgstr "Todavía no hay usuarios."
+
+#: assets/build/suremembers.js:38
+msgid "Users will appear here once they register on your site."
+msgstr "Los usuarios aparecerán aquí una vez que se registren en su sitio."
+
+#: assets/build/suremembers.js:38
+msgid "Beautiful Member Portals"
+msgstr "Hermosos portales para miembros"
+
+#: assets/build/suremembers.js:38
+msgid "Build beautiful, customizable member portals effortlessly, without writing a single line of code."
+msgstr "Crea portales de miembros hermosos y personalizables sin esfuerzo, sin escribir una sola línea de código."
+
+#: assets/build/suremembers.js:38
+msgid "Unlimited Content Types"
+msgstr "Tipos de contenido ilimitados"
+
+#: assets/build/suremembers.js:38
+msgid "Share courses, resources, community posts, and more - all organized in one powerful dashboard."
+msgstr "Comparte cursos, recursos, publicaciones de la comunidad y más, todo organizado en un potente panel de control."
+
+#: assets/build/suremembers.js:38
+msgid "Seamless User Experience"
+msgstr "Experiencia de usuario sin interrupciones"
+
+#: assets/build/suremembers.js:38
+msgid "Members get a modern, intuitive interface that works perfectly on any device."
+msgstr "Los miembros obtienen una interfaz moderna e intuitiva que funciona perfectamente en cualquier dispositivo."
+
+#: assets/build/suremembers.js:38
+msgid "Built for Communities"
+msgstr "Construido para comunidades"
+
+#: assets/build/suremembers.js:38
+msgid "Foster engagement with discussion forums, reactions, comments, and real-time notifications."
+msgstr "Fomenta la participación con foros de discusión, reacciones, comentarios y notificaciones en tiempo real."
+
+#: assets/build/suremembers.js:38
+msgid "Smart Integrations"
+msgstr "Integraciones Inteligentes"
+
+#: assets/build/suremembers.js:38
+msgid "Works seamlessly with your favorite page builders and WordPress plugins right out of the box."
+msgstr "Funciona perfectamente con tus constructores de páginas favoritos y complementos de WordPress desde el primer momento."
+
+#: assets/build/suremembers.js:38
+msgid "Flexible & Scalable"
+msgstr "Flexible y escalable"
+
+#: assets/build/suremembers.js:38
+msgid "From small communities to large membership sites - SureDash scales with your vision."
+msgstr "Desde pequeñas comunidades hasta grandes sitios de membresía: SureDash se adapta a tu visión."
+
+#: assets/build/suremembers.js:38
+msgid "Transform Your Membership Site with SureDash"
+msgstr "Transforma tu sitio de membresía con SureDash"
+
+#: assets/build/suremembers.js:38
+msgid "SureDash Logo"
+msgstr "Logotipo de SureDash"
+
+#. translators: %s: plugin name
+#: assets/build/suremembers.js:39
+msgid "Build Powerful Member Communities %s with SureDash"
+msgstr "Construye comunidades de miembros poderosas %s con SureDash"
+
+#: assets/build/suremembers.js:39
+msgid "Create beautiful, engaging member portals that your users will love. SureDash combines stunning design with powerful community features to help you build thriving membership sites."
+msgstr "Crea portales de miembros hermosos y atractivos que a tus usuarios les encantarán. SureDash combina un diseño impresionante con potentes funciones comunitarias para ayudarte a construir sitios de membresía prósperos."
+
+#: assets/build/suremembers.js:39
+msgid "Activating…"
+msgstr "Activando…"
+
+#: assets/build/suremembers.js:39
+msgid "Installing…"
+msgstr "Instalando…"
+
+#: assets/build/suremembers.js:39
+msgid "Activate SureDash"
+msgstr "Activar SureDash"
+
+#: assets/build/suremembers.js:39
+msgid "Install & Activate SureDash"
+msgstr "Instalar y activar SureDash"
+
+#: assets/build/suremembers.js:39
+msgid "Please wait while we activate SureDash"
+msgstr "Por favor, espere mientras activamos SureDash"
+
+#: assets/build/suremembers.js:39
+msgid "Please wait while we install SureDash"
+msgstr "Por favor, espere mientras instalamos SureDash"
+
+#: assets/build/suremembers.js:39
+msgid "SureDash is installed. Click to activate"
+msgstr "SureDash está instalado. Haz clic para activar"
+
+#: assets/build/suremembers.js:39
+msgid "SureDash is free. Install it now!"
+msgstr "SureDash es gratis. ¡Instálalo ahora!"
+
+#: assets/build/suremembers.js:39
+msgid "SureDash Overview Video"
+msgstr "Video de resumen de SureDash"
+
+#: assets/build/suremembers.js:39
+msgid "SureDash Overview"
+msgstr "Descripción general de SureDash"
+
+#: assets/build/suremembers.js:39
+msgid "Ready to Get Started?"
+msgstr "¿Listo para comenzar?"
+
+#: assets/build/suremembers.js:39
+msgid "Ready to Transform Your Membership Site?"
+msgstr "¿Listo para transformar tu sitio de membresía?"
+
+#: assets/build/suremembers.js:39
+msgid "SureDash is installed on your site. Click below to activate it and start creating amazing member experiences."
+msgstr "SureDash está instalado en su sitio. Haga clic a continuación para activarlo y comenzar a crear experiencias increíbles para los miembros."
+
+#: assets/build/suremembers.js:39
+msgid "Join thousands of creators building amazing member communities with SureDash. Get started today and see the difference."
+msgstr "Únete a miles de creadores que están construyendo increíbles comunidades de miembros con SureDash. Comienza hoy y nota la diferencia."
+
+#: assets/build/suremembers.js:39
+msgid "Delete Group"
+msgstr "Eliminar grupo"
+
+#: assets/build/suremembers.js:39
+msgid "Leave"
+msgstr "Salir"
+
+#: assets/build/suremembers.js:39
+msgid "Protect your content easily"
+msgstr "Protege tu contenido fácilmente"
+
+#: assets/build/suremembers.js:39
+msgid "Manage member access seamlessly"
+msgstr "Gestiona el acceso de los miembros sin problemas"
+
+#: assets/build/suremembers.js:39
+msgid "Control user permissions"
+msgstr "Controlar permisos de usuario"
+
+#: assets/build/suremembers.js:39
+msgid "Works perfectly with WordPress"
+msgstr "Funciona perfectamente con WordPress"
+
+#: assets/build/suremembers.js:39
+msgid "Quick and easy setup"
+msgstr "Configuración rápida y fácil"
+
+#: assets/build/suremembers.js:39
+msgid "Smart, Quick and Powerful Membership Management."
+msgstr "Gestión de membresías inteligente, rápida y poderosa."
+
+#: assets/build/suremembers.js:39
+msgid "Onboarding Welcome Banner"
+msgstr "Banner de bienvenida de incorporación"
+
+#: assets/build/suremembers.js:39
+msgid "List of features"
+msgstr "Lista de características"
+
+#: assets/build/suremembers.js:39
+msgid "Let's Get Started"
+msgstr "Empecemos"
+
+#: assets/build/suremembers.js:39
+msgid "What you will get:"
+msgstr "Lo que obtendrás:"
+
+#: assets/build/suremembers.js:39
+msgid "Back"
+msgstr "Atrás"
+
+#: assets/build/suremembers.js:39
+msgid "Skip"
+msgstr "Saltar"
+
+#: assets/build/suremembers.js:39
+msgid "Continue"
+msgstr "Continuar"
+
+#: assets/build/suremembers.js:39
+msgid "Okay, just one last step…"
+msgstr "Está bien, solo un último paso…"
+
+#: assets/build/suremembers.js:39
+msgid "Help us tailor your SureMembers experience by sharing a bit about yourself:"
+msgstr "Ayúdanos a personalizar tu experiencia con SureMembers compartiendo un poco sobre ti:"
+
+#: assets/build/suremembers.js:39
+msgid "Subscribe for email updates about products and new features"
+msgstr "Suscríbete para recibir actualizaciones por correo electrónico sobre productos y nuevas funciones"
+
+#: assets/build/suremembers.js:39
+msgid "Help us improve SureMembers by sharing non-sensitive data"
+msgstr "Ayúdanos a mejorar SureMembers compartiendo datos no sensibles"
+
+#: assets/build/suremembers.js:39
+msgid "Next"
+msgstr "Siguiente"
+
+#: assets/build/suremembers.js:39
+msgid "Protect your content easily with memberships"
+msgstr "Protege tu contenido fácilmente con membresías"
+
+#: assets/build/suremembers.js:39
+msgid "Manage member access seamlessly across your site"
+msgstr "Gestiona el acceso de los miembros sin problemas en todo tu sitio"
+
+#: assets/build/suremembers.js:39
+msgid "Control user permissions and restrictions"
+msgstr "Controlar permisos y restricciones de usuario"
+
+#: assets/build/suremembers.js:39
+msgid "Integrate with SureCart for membership sales"
+msgstr "Integrarse con SureCart para ventas de membresías"
+
+#: assets/build/suremembers.js:39
+msgid "You're All Set! 🚀"
+msgstr "¡Todo listo! 🚀"
+
+#: assets/build/suremembers.js:39
+msgid "Create your first membership to start protecting your content. You can easily manage members, set restrictions, and control access across your entire site."
+msgstr "Crea tu primera membresía para comenzar a proteger tu contenido. Puedes gestionar fácilmente a los miembros, establecer restricciones y controlar el acceso en todo tu sitio."
+
+#: assets/build/suremembers.js:39
+msgid "What You Can Do Next:"
+msgstr "Qué puedes hacer a continuación:"
+
+#: assets/build/suremembers.js:39
+msgid "Create a Private Community for Your Members"
+msgstr "Crea una comunidad privada para tus miembros"
+
+#: assets/build/suremembers.js:39
+msgid "Many membership sites struggle to keep members engaged because content is spread across different tools and platforms."
+msgstr "Muchos sitios de membresía tienen dificultades para mantener a los miembros comprometidos porque el contenido está distribuido en diferentes herramientas y plataformas."
+
+#: assets/build/suremembers.js:39
+msgid "SureDash "
+msgstr "SureDash "
+
+#: assets/build/suremembers.js:39
+msgid "gives you a clean and simple space to bring everything together so your members can learn, interact, and stay active in one place."
+msgstr "te ofrece un espacio limpio y sencillo para reunir todo, de modo que tus miembros puedan aprender, interactuar y mantenerse activos en un solo lugar."
+
+#: assets/build/suremembers.js:39
+msgid "SureDash Community"
+msgstr "Comunidad SureDash"
+
+#: assets/build/suremembers.js:39
+msgid "Create Spaces for Courses, Discussions, Feeds, Events, and more"
+msgstr "Crea espacios para cursos, discusiones, feeds, eventos y más"
+
+#: assets/build/suremembers.js:39
+msgid "Organize lessons with Sections and Topics"
+msgstr "Organiza lecciones con Secciones y Temas"
+
+#: assets/build/suremembers.js:39
+msgid "Works smoothly with your SureMembers access rules"
+msgstr "Funciona sin problemas con tus reglas de acceso de SureMembers"
+
+#: assets/build/suremembers.js:39
+msgid "Simple setup, even if you are not technical"
+msgstr "Configuración sencilla, incluso si no eres técnico"
+
+#: assets/build/suremembers.js:39
+msgid "Fast and lightweight design that keeps your site running smoothly"
+msgstr "Diseño rápido y ligero que mantiene tu sitio funcionando sin problemas"
+
+#: assets/build/suremembers.js:39
+msgid "Sell Memberships the Easy Way"
+msgstr "Vende membresías de manera fácil"
+
+#: assets/build/suremembers.js:39
+msgid "Turn your membership site into a revenue-generating business with powerful e-commerce capabilities."
+msgstr "Convierta su sitio de membresía en un negocio generador de ingresos con potentes capacidades de comercio electrónico."
+
+#: assets/build/suremembers.js:39
+msgid "SureCart "
+msgstr "SureCart "
+
+#: assets/build/suremembers.js:39
+msgid "helps you sell memberships, subscriptions, and digital products with ease."
+msgstr "te ayuda a vender membresías, suscripciones y productos digitales con facilidad."
+
+#: assets/build/suremembers.js:39
+msgid "SureCart E-commerce"
+msgstr "SureCart E-commerce"
+
+#: assets/build/suremembers.js:39
+msgid "Create and sell memberships that connect directly with SureMembers"
+msgstr "Crea y vende membresías que se conectan directamente con SureMembers"
+
+#: assets/build/suremembers.js:39
+msgid "Smooth checkout experience that looks great on all devices"
+msgstr "Experiencia de pago fluida que se ve genial en todos los dispositivos"
+
+#: assets/build/suremembers.js:39
+msgid "Easy to manage payments, subscriptions, and refunds"
+msgstr "Fácil de gestionar pagos, suscripciones y reembolsos"
+
+#: assets/build/suremembers.js:39
+msgid "No coding needed to get started"
+msgstr "No se necesita codificación para comenzar"
+
+#: assets/build/suremembers.js:39
+msgid "Built to be fast so it does not slow down your site"
+msgstr "Diseñado para ser rápido y no ralentizar tu sitio"
+
+#: assets/build/suremembers.js:39
+msgid "Fail-Proof Email Delivery"
+msgstr "Entrega de correo electrónico a prueba de fallos"
+
+#: assets/build/suremembers.js:39
+msgid "Power reliable membership email delivery—from sign-ups to renewals—with advanced SMTP, analytics, and failover support."
+msgstr "Potencia la entrega de correos electrónicos de membresía confiables, desde registros hasta renovaciones, con SMTP avanzado, análisis y soporte de conmutación por error."
+
+#: assets/build/suremembers.js:39
+msgid "SureMail "
+msgstr "SureMail "
+
+#: assets/build/suremembers.js:39
+msgid "keep your membership running smoothly with reliable email delivery for registrations, access changes, renewals, and member notifications."
+msgstr "mantén tu membresía funcionando sin problemas con la entrega confiable de correos electrónicos para registros, cambios de acceso, renovaciones y notificaciones a los miembros."
+
+#: assets/build/suremembers.js:39
+msgid "Reduce the chances of your emails getting lost in spam"
+msgstr "Reduce las posibilidades de que tus correos electrónicos se pierdan en el spam"
+
+#: assets/build/suremembers.js:39
+msgid "Quick and easy setup, no technical skills needed"
+msgstr "Configuración rápida y sencilla, no se necesitan habilidades técnicas"
+
+#: assets/build/suremembers.js:39
+msgid "Track, log, and resend emails with ease"
+msgstr "Rastrea, registra y reenvía correos electrónicos con facilidad"
+
+#: assets/build/suremembers.js:39
+msgid "Connect to multiple email providers"
+msgstr "Conéctate a múltiples proveedores de correo electrónico"
+
+#: assets/build/suremembers.js:39
+msgid "Auto-retry failed emails"
+msgstr "Reintentar automáticamente los correos electrónicos fallidos"
+
+#: assets/build/suremembers.js:39
+msgid "Exit Guided Setup"
+msgstr "Salir de la Configuración Guiada"
+
+#: admin/rules-engine.php:55
+msgctxt "plan general name"
+msgid "SureMembers"
+msgstr "SureMembers"
+
+#: admin/rules-engine.php:54
+msgctxt "plan general name"
+msgid "Memberships"
+msgstr "Membresías"
+
+#: admin/rules-engine.php:426
+msgctxt "suremembers archive post label"
+msgid "Archive"
+msgstr "Archivo"
+
+#: admin/rules-engine.php:56
+msgctxt "plan singular name"
+msgid "Membership"
+msgstr "Membresía"

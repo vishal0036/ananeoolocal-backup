@@ -1,0 +1,3088 @@
+# Copyright (C) 2025 CartCoder
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Accessibility Assistant 1.3.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/accessibility-assistant\n"
+"POT-Creation-Date: 2025-06-02T12:23:15+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ksw_MM <ksw_MM@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: accessibility-assistant\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+msgid "Accessibility Assistant"
+msgstr "အဝင်လမ်းအကူအညီ"
+
+#. Author of the plugin
+#: accessibility_assistant.php
+msgid "https://accessibility-assistant.cartcoders.com/"
+msgstr "https://accessibility-assistant.cartcoders.com/"
+
+#. Author URI of the plugin
+#: accessibility_assistant.php
+msgid ""
+"With Accessibility Assistant, blind and visually impaired people have the \n"
+"ease of access to become more independent and integration with the Digital \n"
+"world, which replicates their daily lives"
+msgstr ""
+"အဝင်လမ်းအကူအညီနဲ့အတူ မမြင်နိုင်သူနဲ့ မျက်စိမကောင်းသူတွေ အလွယ်တကူ "
+"အသုံးပြုနိုင်ပြီး ကိုယ်ပိုင်လွတ်လပ်မှုနဲ့ ဒစ်ဂျစ်တယ်ကမ္ဘာနဲ့ "
+"ပိုမိုပေါင်းစည်းနိုင်ပါတယ်။"
+
+#: accessibility_assistant.php:194
+msgid "CartCoder"
+msgstr "CartCoder"
+
+#: admin/accessibility_assistant_admin.php:9
+#: admin/accessibility_assistant_admin.php:10
+msgid "https://cartcoders.com/"
+msgstr "https://cartcoders.com/"
+
+#: admin/accessibility_assistant_admin.php:20
+#: admin/accessibility_assistant_admin.php:21 admin/languages-listing.php:96
+#: admin/languages-listing.php:99
+msgid "Please uninstall this plugin and reinstall it."
+msgstr "ဤပလပ်ဂင်ကို ဖယ်ရှားပြီး ပြန်တပ်ဆင်ပါ။"
+
+#: admin/accessibility_assistant_admin.php:30
+#: admin/accessibility_assistant_admin.php:31
+msgid "Accessibility"
+msgstr "အဝင်လမ်း"
+
+#: admin/accessibility_assistant_admin.php:40
+#: admin/accessibility_assistant_admin.php:41 admin/plan-list.php:100
+#: admin/plan-list.php:103
+msgid "Languages"
+msgstr "ဘာသာစကားများ"
+
+#: admin/accessibility_assistant_admin.php:50
+#: admin/accessibility_assistant_admin.php:51
+msgid "Edit Languages"
+msgstr "ဘာသာစကားများကို တည်းဖြတ်ပါ"
+
+#: admin/accessibility_dashboard.php:499
+msgid "Plan"
+msgstr "အစီအစဉ်"
+
+#: admin/accessibility_dashboard.php:502 admin/edit-language.php:477
+#: admin/languages-listing.php:89 admin/plan-list.php:93
+#: admin/user-guide.php:60
+msgid "User Guide"
+msgstr "အသုံးပြုသူလမ်းညွှန်"
+
+#: admin/accessibility_dashboard.php:510 admin/edit-language.php:483
+msgid "Accessibility Assistant Logo"
+msgstr "အဝင်လမ်းအကူအညီ လိုဂို"
+
+#: admin/accessibility_dashboard.php:510 admin/accessibility_dashboard.php:514
+#: admin/edit-language.php:483 admin/edit-language.php:486
+msgid "Accessibility by CartCoders"
+msgstr "CartCoders မှ အဝင်လမ်း"
+
+#: admin/accessibility_dashboard.php:616 admin/user-guide.php:416
+msgid "pages"
+msgstr "စာမျက်နှာများ"
+
+#: admin/accessibility_dashboard.php:626 admin/user-guide.php:424
+msgid "Settings"
+msgstr "ဆက်တင်များ"
+
+#: admin/accessibility_dashboard.php:636 admin/user-guide.php:432
+msgid "Widget Option"
+msgstr "Widget ရွေးချယ်မှု"
+
+#: admin/accessibility_dashboard.php:638
+msgid "Enable /Disable"
+msgstr "ဖွင့်/ပိတ်"
+
+#: admin/accessibility_dashboard.php:642
+#, php-format
+msgid "Do you want to put as link?"
+msgstr "လင့်ခ်အဖြစ် ထည့်ချင်ပါသလား?"
+
+#: admin/accessibility_dashboard.php:651 admin/user-guide.php:466
+msgid "Accessibility Assistance"
+msgstr "အဝင်လမ်းအကူအညီ"
+
+#: admin/accessibility_dashboard.php:655
+msgid "you can placed %s as link"
+msgstr "%s ကို လင့်ခ်အဖြစ် ထည့်နိုင်သည်"
+
+#: admin/accessibility_dashboard.php:658 admin/user-guide.php:489
+#: admin/user-guide.php:490 admin/user-guide.php:536 admin/user-guide.php:547
+msgid "Choose Design"
+msgstr "ဒီဇိုင်းရွေးချယ်ပါ"
+
+#: admin/accessibility_dashboard.php:661
+msgid "Default Design"
+msgstr "မူလဒီဇိုင်း"
+
+#: admin/accessibility_dashboard.php:675 admin/user-guide.php:526
+msgid "Custom Design"
+msgstr "စိတ်ကြိုက်ဒီဇိုင်း"
+
+#: admin/accessibility_dashboard.php:679 admin/user-guide.php:484
+#: admin/user-guide.php:531
+msgid "Mobile View Design"
+msgstr "မိုဘိုင်းမြင်ကွင်း ဒီဇိုင်း"
+
+#: admin/accessibility_dashboard.php:683 admin/accessibility_dashboard.php:707
+msgid "Position"
+msgstr "တည်နေရာ"
+
+#: admin/accessibility_dashboard.php:686 admin/accessibility_dashboard.php:710
+msgid "Desktop Position"
+msgstr "ဒက်စ်တော့ပ် တည်နေရာ"
+
+#: admin/accessibility_dashboard.php:689 admin/accessibility_dashboard.php:713
+msgid "Top Left"
+msgstr "အပေါ်ဘယ်"
+
+#: admin/accessibility_dashboard.php:692 admin/accessibility_dashboard.php:716
+#: admin/user-guide.php:487 admin/user-guide.php:534
+msgid "Top Right"
+msgstr "အပေါ်ညာ"
+
+#: admin/accessibility_dashboard.php:695 admin/accessibility_dashboard.php:719
+#: admin/user-guide.php:545 admin/user-guide.php:570
+msgid "Middle Left"
+msgstr "အလယ်ဘယ်"
+
+#: admin/accessibility_dashboard.php:698 admin/accessibility_dashboard.php:722
+#: admin/user-guide.php:571
+msgid "Middle Right"
+msgstr "အလယ်ညာ"
+
+#: admin/accessibility_dashboard.php:703 admin/user-guide.php:542
+msgid "Bottom Left"
+msgstr "အောက်ဘယ်"
+
+#: admin/accessibility_dashboard.php:727 admin/user-guide.php:553
+msgid "Bottom Right"
+msgstr "အောက်ညာ"
+
+#: admin/accessibility_dashboard.php:739
+msgid "Mobile Position"
+msgstr "မိုဘိုင်း တည်နေရာ"
+
+#: admin/accessibility_dashboard.php:750
+msgid "Padding"
+msgstr "အထူ"
+
+#: admin/accessibility_dashboard.php:759 admin/edit-language.php:624
+#: admin/edit-language.php:625
+msgid "This will be only Works on Position for \"Bottom Left\" and \"Bottom Right\""
+msgstr "ဤသည်သည် 'အောက်ဘယ်' နှင့် 'အောက်ညာ' တည်နေရာများတွင်သာ အလုပ်လုပ်ပါမည်။"
+
+#: admin/accessibility_dashboard.php:767
+msgid "Enable/Disable Features"
+msgstr "အင်္ဂါရပ်များ ဖွင့်/ပိတ်"
+
+#: admin/accessibility_dashboard.php:775
+msgid "Keyboard Nav"
+msgstr "ကီးဘုတ် သွားလာမှု"
+
+#: admin/accessibility_dashboard.php:783
+msgid "Cursor"
+msgstr "ကာဆာ"
+
+#: admin/accessibility_dashboard.php:791 admin/edit-language.php:667
+#: admin/edit-language.php:668
+msgid "Saturation Modes"
+msgstr "အရောင်ပြည့်ဝမှု မုဒ်များ"
+
+#: admin/accessibility_dashboard.php:799 admin/edit-language.php:680
+#: admin/edit-language.php:681
+msgid "Contrast"
+msgstr "အပြာအနက်"
+
+#: admin/accessibility_dashboard.php:809
+msgid "Bigger Text"
+msgstr "စာလုံးကြီး"
+
+#: admin/accessibility_dashboard.php:819
+msgid "Highlight Links"
+msgstr "လင့်ခ်များကို အထူးပြုပါ"
+
+#: admin/accessibility_dashboard.php:829
+msgid "Font Readability"
+msgstr "စာလုံးဖတ်နိုင်မှု"
+
+#: admin/accessibility_dashboard.php:839 admin/edit-language.php:720
+#: admin/edit-language.php:721
+msgid "Focus Mask"
+msgstr "အာရုံစိုက် မတ်စ်"
+
+#: admin/accessibility_dashboard.php:849 admin/edit-language.php:724
+#: admin/edit-language.php:725
+msgid "Title Highlighting"
+msgstr "ခေါင်းစဉ် အထူးပြုခြင်း"
+
+#: admin/accessibility_dashboard.php:859 admin/edit-language.php:823
+#: admin/edit-language.php:824
+msgid "Text Enhancer"
+msgstr "စာသား တိုးတက်စေသူ"
+
+#: admin/accessibility_dashboard.php:869 admin/edit-language.php:684
+#: admin/edit-language.php:685
+msgid "Image Alt Tooltip"
+msgstr "ပုံ Alt Tooltip"
+
+#: admin/accessibility_dashboard.php:879 admin/edit-language.php:688
+#: admin/edit-language.php:689
+msgid "Stop Animation"
+msgstr "အနုမြူ ရပ်တန့်ပါ"
+
+#: admin/accessibility_dashboard.php:889 admin/edit-language.php:692
+#: admin/edit-language.php:693
+msgid "Word Spacing"
+msgstr "စကားလုံးအကြားအကွာ"
+
+#: admin/accessibility_dashboard.php:899
+msgid "Letter Spacing"
+msgstr "အက္ခရာအကြားအကွာ"
+
+#: admin/accessibility_dashboard.php:909
+msgid "Line Height"
+msgstr "စာကြောင်းအမြင့်"
+
+#: admin/accessibility_dashboard.php:919 admin/edit-language.php:835
+#: admin/edit-language.php:836
+msgid "Alignment"
+msgstr "တန်းညှိမှု"
+
+#: admin/accessibility_dashboard.php:929 admin/edit-language.php:728
+msgid "Image/Video Hide"
+msgstr "ပုံ/ဗီဒီယို ဝှက်ရန်"
+
+#: admin/accessibility_dashboard.php:939 admin/edit-language.php:733
+msgid "Text Speech"
+msgstr "စာသား အသံထွက်"
+
+#: admin/accessibility_dashboard.php:949 admin/edit-language.php:738
+msgid "Adjust Text Colors"
+msgstr "စာသားအရောင် ချိန်ညှိပါ"
+
+#: admin/accessibility_dashboard.php:959 admin/edit-language.php:748
+#: admin/edit-language.php:749
+msgid "Adjust Title Colors"
+msgstr "ခေါင်းစဉ်အရောင် ချိန်ညှိပါ"
+
+#: admin/accessibility_dashboard.php:969 admin/edit-language.php:753
+#: admin/edit-language.php:754
+msgid "Adjust Background Colors"
+msgstr "နောက်ခံအရောင် ချိန်ညှိပါ"
+
+#: admin/accessibility_dashboard.php:979 admin/edit-language.php:758
+#: admin/edit-language.php:759
+msgid "Mute Sounds"
+msgstr "အသံပိတ်ပါ"
+
+#: admin/accessibility_dashboard.php:989 admin/edit-language.php:763
+#: admin/edit-language.php:764
+msgid "Content Scaling"
+msgstr "အကြောင်းအရာ တိုးချဲ့မှု"
+
+#: admin/accessibility_dashboard.php:999 admin/edit-language.php:768
+#: admin/edit-language.php:769
+msgid "GIF Hide"
+msgstr "GIF ဝှက်ရန်"
+
+#: admin/accessibility_dashboard.php:1009 admin/edit-language.php:773
+#: admin/edit-language.php:774
+msgid "Read Mode"
+msgstr "ဖတ်ရှုမုဒ်"
+
+#: admin/accessibility_dashboard.php:1019 admin/edit-language.php:778
+#: admin/edit-language.php:779
+msgid "Useful Links"
+msgstr "အသုံးဝင်သော လင့်ခ်များ"
+
+#: admin/accessibility_dashboard.php:1029 admin/edit-language.php:783
+msgid "Highlight Hover"
+msgstr "Hover အထူးပြုပါ"
+
+#: admin/accessibility_dashboard.php:1039
+msgid "Highlight Focus"
+msgstr "အာရုံစိုက်မှု အထူးပြုပါ"
+
+#: admin/accessibility_dashboard.php:1049 admin/edit-language.php:793
+#: admin/edit-language.php:794
+msgid "Big Black Cursor"
+msgstr "ကြီးမားသော အနက်ရောင် ကာဆာ"
+
+#: admin/accessibility_dashboard.php:1059 admin/edit-language.php:798
+msgid "Profile Options"
+msgstr "ပရိုဖိုင် ရွေးချယ်မှုများ"
+
+#: admin/accessibility_dashboard.php:1069 admin/edit-language.php:803
+msgid "Voice Navigation"
+msgstr "အသံဖြင့် သွားလာမှု"
+
+#: admin/accessibility_dashboard.php:1080
+msgid "Talk & Type"
+msgstr "ပြောဆိုရေးသားပါ"
+
+#: admin/accessibility_dashboard.php:1085
+msgid "Color Blind Options"
+msgstr "အရောင်မမြင်သူ ရွေးချယ်မှုများ"
+
+#: admin/accessibility_dashboard.php:1091
+msgid "Color Schema"
+msgstr "အရောင်စနစ်"
+
+#: admin/accessibility_dashboard.php:1097
+msgid "Controller Background"
+msgstr "ထိန်းချုပ်သူ နောက်ခံ"
+
+#: admin/accessibility_dashboard.php:1105 admin/edit-language.php:867
+#: admin/thanyou-popup.php:41
+msgid "Text and Layout Font"
+msgstr "စာသားနှင့် အပြင်အဆင် စာလုံးဖောင့်"
+
+#: admin/accessibility_dashboard.php:1117 admin/edit-language.php:877
+#: admin/languages-listing.php:271
+#, php-format
+msgid "Accent and Logo Elements"
+msgstr "အထူးအချက်နှင့် လိုဂို အစိတ်အပိုင်းများ"
+
+#: admin/accessibility_dashboard.php:1118 admin/edit-language.php:878
+#: admin/languages-listing.php:272
+msgid "Save"
+msgstr "သိမ်းဆည်းပါ"
+
+#: admin/edit-language.php:20
+msgid "Have questions or need assistance? %s"
+msgstr "မေးခွန်းများရှိပါသလား၊ အကူအညီလိုအပ်ပါသလား? %s"
+
+#: admin/edit-language.php:30
+msgid "Contact us"
+msgstr "ဆက်သွယ်ပါ"
+
+#: admin/edit-language.php:37
+msgid "Sorry, You can not update...."
+msgstr "စိတ်မရှိပါနဲ့၊ သင်မပြင်ဆင်နိုင်ပါ..."
+
+#: admin/edit-language.php:44
+msgid "Keyboard should not be empty."
+msgstr "ကီးဘုတ် အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:51
+msgid "Big Cursor should not be empty."
+msgstr "ကြီးမားသော ကာဆာ အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:58
+msgid "Reading Guide Color should not be empty."
+msgstr "ဖတ်ရှုလမ်းညွှန် အရောင် အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:65
+msgid "High saturation should not be empty."
+msgstr "အရောင်ပြည့်ဝမှုမြင့် အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:72
+msgid "Low saturation should not be empty."
+msgstr "အရောင်ပြည့်ဝမှုနိမ့် အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:79
+msgid "Desaturate should not be empty."
+msgstr "အရောင်လျော့ချမှု အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:86
+msgid "Invert Colors should not be empty."
+msgstr "အရောင်ပြောင်းမှု အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:93
+msgid "Dark Contrast should not be empty."
+msgstr "အနက်ရောင်အပြာအနက် အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:101
+msgid "Light Contrast should not be empty."
+msgstr "အဖြူရောင်အပြာအနက် အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:108
+msgid "Bigger Text should not be empty."
+msgstr "စာလုံးကြီး အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:115
+msgid "Highlight Links should not be empty."
+msgstr "လင့်ခ်အထူးပြုမှု အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:122
+msgid "Word Spacing should not be empty."
+msgstr "စကားလုံးအကြားအကွာ အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:129
+msgid "Letter Spacing should not be empty."
+msgstr "အက္ခရာအကြားအကွာ အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:136
+msgid "Line Height should not be empty."
+msgstr "စာကြောင်းအမြင့် အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:143
+msgid "Left Alignment should not be empty."
+msgstr "ဘယ်ဘက်တန်းညှိမှု အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:150
+msgid "Alignment should not be empty."
+msgstr "တန်းညှိမှု အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:157
+msgid "Center should not be empty."
+msgstr "အလယ်တန်းညှိမှု အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:164
+msgid "Readable Fonts should not be empty."
+msgstr "ဖတ်နိုင်သော စာလုံးဖောင့် အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:171
+msgid "Reading Mask should not be empty."
+msgstr "ဖတ်ရှု မတ်စ် အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:178
+msgid "Highlight Titles should not be empty."
+msgstr "ခေါင်းစဉ်အထူးပြုမှု အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:185
+msgid "Text Enhancer should not be empty."
+msgstr "စာသားတိုးတက်စေသူ အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:192
+msgid "Image Alt Tooltip should not be empty."
+msgstr "ပုံ Alt Tooltip အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:199
+msgid "Text Colors should not be empty."
+msgstr "စာသားအရောင် အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:213
+msgid "Title Colors should not be empty."
+msgstr "ခေါင်းစဉ်အရောင် အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:220
+msgid "Background Colors should not be empty."
+msgstr "နောက်ခံအရောင် အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:227
+msgid "Mute Sounds should not be empty."
+msgstr "အသံပိတ်မှု အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:234
+msgid "Content Scaling should not be empty."
+msgstr "အကြောင်းအရာ တိုးချဲ့မှု အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:241
+msgid "GIF Hide should not be empty."
+msgstr "GIF ဝှက်မှု အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:248
+msgid "Read Mode should not be empty."
+msgstr "ဖတ်ရှုမုဒ် အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:255
+msgid "Useful Links should not be empty."
+msgstr "အသုံးဝင်သော လင့်ခ်များ အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:262
+msgid "Highlight Hover should not be empty."
+msgstr "Hover အထူးပြုမှု အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:269
+msgid "Highlight Focus should not be empty."
+msgstr "အာရုံစိုက်မှု အထူးပြုမှု အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:276
+msgid "Big Black Cursor should not be empty."
+msgstr "ကြီးမားသော အနက်ရောင် ကာဆာ အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:283
+msgid "Profile Settings should not be empty."
+msgstr "ပရိုဖိုင် ဆက်တင်များ အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:290
+msgid "Voice Commands should not be empty."
+msgstr "အသံအမိန့်များ အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:297
+msgid "Talk and Type should not be empty."
+msgstr "ပြောဆိုရေးသားမှု အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:304
+msgid "Color Blind should not be empty."
+msgstr "အရောင်မမြင်သူ အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:311
+msgid "Image Hide should not be empty."
+msgstr "ပုံဝှက်မှု အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:318
+msgid "Video Hide should not be empty."
+msgstr "ဗီဒီယိုဝှက်မှု အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:325
+msgid "Stop Animation should not be empty."
+msgstr "အနုမြူ ရပ်တန့်မှု အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:332
+msgid "Text Speech should not be empty."
+msgstr "စာသား အသံထွက်မှု အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:339
+msgid "Accessibility Assistant should not be empty."
+msgstr "အဝင်လမ်းအကူအညီ အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:346
+msgid "Reset All should not be empty."
+msgstr "အားလုံး ပြန်စတင်မှု အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:423 admin/edit-language.php:445
+#: admin/edit-language.php:450
+msgid "Statement should not be empty."
+msgstr "ကြေညာချက် အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:441
+msgid "Hide Interface should not be empty."
+msgstr "အင်တာဖေ့စ် ဝှက်မှု အလွတ်မဖြစ်သင့်ပါ။"
+
+#: admin/edit-language.php:589
+msgid "Error!"
+msgstr "အမှား!"
+
+#: admin/edit-language.php:590
+msgid "Success!"
+msgstr "အောင်မြင်သည်!"
+
+#: admin/edit-language.php:602
+#, php-format
+msgid "Language Controllers"
+msgstr "ဘာသာစကား ထိန်းချုပ်သူများ"
+
+#: admin/edit-language.php:614
+msgid "Back"
+msgstr "နောက်သို့"
+
+#: admin/edit-language.php:620
+msgid "Set %s Default Language"
+msgstr "%s ကို မူလဘာသာစကားအဖြစ် သတ်မှတ်ပါ"
+
+#: admin/edit-language.php:628 admin/edit-language.php:629
+msgid "Show Language"
+msgstr "ဘာသာစကား ပြပါ"
+
+#: admin/edit-language.php:632 admin/edit-language.php:633
+msgid "Navigation and Interaction Controllers"
+msgstr "သွားလာမှုနှင့် အပြန်အလှန် ထိန်းချုပ်သူများ"
+
+#: admin/edit-language.php:639
+msgid "Big Cursor"
+msgstr "ကြီးမားသော ကာဆာ"
+
+#: admin/edit-language.php:643 admin/edit-language.php:644
+msgid "Reading Guide"
+msgstr "ဖတ်ရှုလမ်းညွှန်"
+
+#: admin/edit-language.php:647 admin/edit-language.php:648
+msgid "Visual Customization Controllers"
+msgstr "မြင်ကွင်း စိတ်ကြိုက်ပြင်ဆင်မှု ထိန်းချုပ်သူများ"
+
+#: admin/edit-language.php:651 admin/edit-language.php:652
+msgid "High Saturation"
+msgstr "အရောင်ပြည့်ဝမှု မြင့်"
+
+#: admin/edit-language.php:655 admin/edit-language.php:656
+msgid "Low Saturation"
+msgstr "အရောင်ပြည့်ဝမှု နိမ့်"
+
+#: admin/edit-language.php:659 admin/edit-language.php:660
+msgid "Desaturate"
+msgstr "အရောင်လျော့ချမှု"
+
+#: admin/edit-language.php:663 admin/edit-language.php:664
+msgid "Invert Colors"
+msgstr "အရောင်ပြောင်းမှု"
+
+#: admin/edit-language.php:676
+msgid "Dark Contrast"
+msgstr "အနက်ရောင်အပြာအနက်"
+
+#: admin/edit-language.php:696 admin/edit-language.php:697
+msgid "Light Contrast"
+msgstr "အဖြူရောင်အပြာအနက်"
+
+#: admin/edit-language.php:700 admin/edit-language.php:701
+msgid "Text Customization Controllers"
+msgstr "စာသား စိတ်ကြိုက်ပြင်ဆင်မှု ထိန်းချုပ်သူများ"
+
+#: admin/edit-language.php:704 admin/edit-language.php:705
+msgid "Left Alignment"
+msgstr "ဘယ်ဘက်တန်းညှိမှု"
+
+#: admin/edit-language.php:708 admin/edit-language.php:709
+msgid "Right Alignment"
+msgstr "ညာဘက်တန်းညှိမှု"
+
+#: admin/edit-language.php:712 admin/edit-language.php:713
+msgid "Center"
+msgstr "အလယ်"
+
+#: admin/edit-language.php:716 admin/edit-language.php:717
+msgid "Readable Fonts"
+msgstr "ဖတ်နိုင်သော စာလုံးဖောင့်"
+
+#: admin/edit-language.php:729
+msgid "Reading Mask"
+msgstr "ဖတ်ရှု မတ်စ်"
+
+#: admin/edit-language.php:734
+msgid "Highlight Titles"
+msgstr "ခေါင်းစဉ်အထူးပြုမှု"
+
+#: admin/edit-language.php:739
+msgid "Text Colors"
+msgstr "စာသားအရောင်များ"
+
+#: admin/edit-language.php:784
+msgid "Title Colors"
+msgstr "ခေါင်းစဉ်အရောင်များ"
+
+#: admin/edit-language.php:788 admin/edit-language.php:789
+msgid "Background Colors"
+msgstr "နောက်ခံအရောင်များ"
+
+#: admin/edit-language.php:799
+msgid "Bigblack Cursor"
+msgstr "ကြီးမားသော အနက်ရောင် ကာဆာ"
+
+#: admin/edit-language.php:804
+msgid "Profile Settings"
+msgstr "ပရိုဖိုင် ဆက်တင်များ"
+
+#: admin/edit-language.php:811
+msgid "Talk And Type"
+msgstr "ပြောဆိုရေးသားပါ"
+
+#: admin/edit-language.php:815 admin/edit-language.php:816
+msgid "Color Blind"
+msgstr "အရောင်မမြင်သူ"
+
+#: admin/edit-language.php:819 admin/edit-language.php:820
+msgid "Media Control"
+msgstr "မီဒီယာ ထိန်းချုပ်မှု"
+
+#: admin/edit-language.php:831
+msgid "Image Hide"
+msgstr "ပုံဝှက်မှု"
+
+#: admin/edit-language.php:843
+msgid "Video Hide"
+msgstr "ဗီဒီယိုဝှက်မှု"
+
+#: admin/edit-language.php:851 admin/edit-language.php:852
+msgid "Speech Support"
+msgstr "အသံထောက်ပံ့မှု"
+
+#: admin/edit-language.php:855 admin/edit-language.php:856
+msgid "Utility Settings"
+msgstr "အသုံးဝင်သော ဆက်တင်များ"
+
+#: admin/edit-language.php:859 admin/edit-language.php:860
+msgid "Reset all"
+msgstr "အားလုံး ပြန်စတင်ပါ"
+
+#: admin/installation-popup.php:12
+msgid "Statement"
+msgstr "ကြေညာချက်"
+
+#: admin/installation-popup.php:15
+msgid "Hide Interface"
+msgstr "အင်တာဖေ့စ် ဝှက်ရန်"
+
+#: admin/installation-popup.php:16
+msgid "Welcome Banner Image"
+msgstr "ကြိုဆိုသည့် ဘန်နာ ပုံရိပ်"
+
+#: admin/installation-popup.php:20
+msgid "Welcome to Accessibility by CartCoders"
+msgstr "CartCoders မှ အဝင်လမ်းသို့ ကြိုဆိုပါသည်"
+
+#: admin/installation-popup.php:24
+#, php-format
+msgid ""
+"Thanks for choosing our app! We're here to help make your website accessible"
+" to everyone."
+msgstr ""
+"ကျွန်ုပ်တို့၏အက်ပ်ကို ရွေးချယ်သည့်အတွက် ကျေးဇူးတင်ပါသည်။ "
+"သင့်ဝက်ဘ်ဆိုက်အားလုံးအတွက် အဝင်လမ်းရရှိစေရန် ကူညီပေးပါမည်။"
+
+#: admin/installation-popup.php:30
+msgid "Let's start by choosing a plan that fits your needs."
+msgstr ""
+"သင့်လိုအပ်ချက်နှင့် ကိုက်ညီသော အစီအစဉ်တစ်ခု ရွေးချယ်ခြင်းဖြင့် စတင်ပါစို့။"
+
+#. translators: %1$s: opening bold tag, %2$s: closing bold tag
+#: admin/installation-popup.php:34
+#, php-format
+msgid ""
+"Enjoy a %1$s5-day free trial%2$s with access to the selected plan's "
+"features:"
+msgstr ""
+"%1$s၅ ရက်အခမဲ့ စမ်းသပ်ခွင့်%2$s ကို ရွေးချယ်ထားသော အစီအစဉ်၏ "
+"အင်္ဂါရပ်များနှင့်အတူ အသုံးပြုနိုင်ပါသည်။"
+
+#. translators: %1$s: opening bold tag, %2$s: closing bold tag
+#: admin/installation-popup.php:37
+#, php-format
+msgid "We have an Exciting Offer for you:"
+msgstr "သင့်အတွက် စိတ်လှုပ်ရှားဖွယ် အထူးအခွင့်အရေးရှိပါသည်။"
+
+#: admin/installation-popup.php:43
+msgid ""
+"Get a %1$s29%% discount%2$s on a yearly subscription when you select the "
+"%1$sProfessional Plan.%2$s"
+msgstr ""
+"တစ်နှစ်စာ စာရင်းသွင်းမှုတွင် %1$sပရော်ဖက်ရှင်နယ်အစီအစဉ်%2$s ရွေးချယ်ပါက "
+"%1$sပရော်ဖက်ရှင်နယ်အစီအစဉ်%2$s ရရှိပါမည်။"
+
+#: admin/installation-popup.php:50 admin/thanyou-popup.php:53
+#, php-format
+msgid ""
+"Get a %1$s40%% discount%2$s on a yearly subscription when you select the "
+"%1$sPremium Plan.%2$s"
+msgstr ""
+"တစ်နှစ်စာ စာရင်းသွင်းမှုတွင် %1$sပရီမီယမ်အစီအစဉ်%2$s ရွေးချယ်ပါက "
+"%1$sပရီမီယမ်အစီအစဉ်%2$s ရရှိပါမည်။"
+
+#: admin/installation-popup.php:52 admin/thanyou-popup.php:55
+#: admin/user-guide.php:67 admin/user-guide.php:70
+msgid "Let's Go"
+msgstr "စတင်လိုက်ပါစို့"
+
+#: admin/languages-listing.php:86
+msgid ""
+"If you need further assistance, please contact us at %1$s. You can also "
+"check our %2$s for more information."
+msgstr ""
+"နောက်ထပ်အကူအညီလိုအပ်ပါက %1$s တွင် ဆက်သွယ်ပါ။ နောက်ထပ်သတင်းအချက်အလက်များအတွက်"
+" %2$s ကိုလည်း ကြည့်ရှုနိုင်ပါသည်။"
+
+#: admin/languages-listing.php:96 admin/plan-list.php:100
+#: admin/user-guide.php:67
+msgid "Usage Guide"
+msgstr "အသုံးပြုနည်း လမ်းညွှန်"
+
+#: admin/languages-listing.php:195
+msgid "CartCoders Logo"
+msgstr "CartCoders လိုဂို"
+
+#: admin/languages-listing.php:202
+msgid "Pages"
+msgstr "စာမျက်နှာများ"
+
+#: admin/languages-listing.php:203
+msgid "Manage Languages"
+msgstr "ဘာသာစကားများ စီမံခန့်ခွဲပါ"
+
+#: admin/languages-listing.php:204
+msgid "Name"
+msgstr "အမည်"
+
+#: admin/languages-listing.php:205
+msgid "Code"
+msgstr "ကုဒ်"
+
+#: admin/languages-listing.php:206
+msgid "Default"
+msgstr "မူလ"
+
+#: admin/languages-listing.php:219
+#, php-format
+msgid "Visible"
+msgstr "မြင်သာသော"
+
+#: admin/languages-listing.php:230
+msgid "Action"
+msgstr "လုပ်ဆောင်ချက်"
+
+#: admin/languages-listing.php:232
+msgid "%s language flag"
+msgstr "%s ဘာသာစကား အလံ"
+
+#: admin/languages-listing.php:238
+msgid "Default language"
+msgstr "မူလ ဘာသာစကား"
+
+#: admin/languages-listing.php:240
+msgid "Not default language"
+msgstr "မူလဘာသာစကား မဟုတ်ပါ"
+
+#: admin/languages-listing.php:249
+#, php-format
+msgid "Language visible"
+msgstr "ဘာသာစကား မြင်သာသည်"
+
+#: admin/plan-list.php:66 admin/user-guide.php:38
+msgid "Language hidden"
+msgstr "ဘာသာစကား ဝှက်ထားသည်"
+
+#: admin/plan-list.php:210 admin/user-guide.php:205
+msgid "Edit %s language"
+msgstr "%s ဘာသာစကားကို တည်းဖြတ်ပါ"
+
+#: admin/plan-list.php:211 admin/user-guide.php:206
+msgid "You have admin access"
+msgstr "သင်သည် အက်မင် ဝင်ရောက်ခွင့်ရှိသည်"
+
+#: admin/plan-list.php:224 admin/plan-list.php:412 admin/plan-list.php:617
+#: admin/plan-list.php:798 admin/plan-list.php:978 admin/user-guide.php:219
+#: admin/user-guide.php:249 admin/user-guide.php:297 admin/user-guide.php:325
+#: admin/user-guide.php:354
+msgid "Yearly"
+msgstr "နှစ်စဉ်"
+
+#: admin/plan-list.php:225 admin/plan-list.php:799 admin/user-guide.php:220
+#: admin/user-guide.php:326
+msgid "Monthly"
+msgstr "လစဉ်"
+
+#: admin/plan-list.php:231 admin/user-guide.php:226
+msgid "5 days Free Trial"
+msgstr "၅ ရက်အခမဲ့ စမ်းသပ်ခွင့်"
+
+#: admin/plan-list.php:232 admin/plan-list.php:420 admin/user-guide.php:227
+#: admin/user-guide.php:257
+msgid "Professional"
+msgstr "ပရော်ဖက်ရှင်နယ်"
+
+#: admin/plan-list.php:235 admin/plan-list.php:423 admin/plan-list.php:628
+#: admin/plan-list.php:809 admin/plan-list.php:989 admin/user-guide.php:230
+#: admin/user-guide.php:260 admin/user-guide.php:308 admin/user-guide.php:336
+#: admin/user-guide.php:365
+msgid "59.88"
+msgstr "၅၉.၈၈"
+
+#: admin/plan-list.php:237 admin/plan-list.php:811 admin/user-guide.php:232
+#: admin/user-guide.php:338
+msgid "/ Yearly"
+msgstr "/ နှစ်စဉ်"
+
+#: admin/plan-list.php:238 admin/plan-list.php:812 admin/user-guide.php:233
+#: admin/user-guide.php:339
+msgid "What's included"
+msgstr "ပါဝင်သောအရာများ"
+
+#: admin/plan-list.php:239 admin/plan-list.php:813 admin/user-guide.php:234
+#: admin/user-guide.php:340
+msgid "All Basic Features"
+msgstr "အခြေခံ အင်္ဂါရပ်များအားလုံး"
+
+#: admin/plan-list.php:240 admin/plan-list.php:814 admin/user-guide.php:235
+#: admin/user-guide.php:341
+msgid "Customise Widget Position and Padding"
+msgstr "Widget တည်နေရာနှင့် အထူကို စိတ်ကြိုက်ပြင်ဆင်ပါ"
+
+#: admin/plan-list.php:241 admin/plan-list.php:815 admin/user-guide.php:236
+#: admin/user-guide.php:342
+msgid "Readable Fonts, Reading Mask, and Highlight Titles"
+msgstr "ဖတ်နိုင်သော စာလုံးဖောင့်၊ ဖတ်ရှု မတ်စ်၊ ခေါင်းစဉ်အထူးပြုမှု"
+
+#: admin/plan-list.php:413 admin/plan-list.php:979 admin/user-guide.php:250
+#: admin/user-guide.php:355
+msgid "Text Enhancer, Image Alt Tooltip, and Stop Animation"
+msgstr "စာသားတိုးတက်စေသူ၊ ပုံ Alt Tooltip၊ အနုမြူ ရပ်တန့်မှု"
+
+#: admin/plan-list.php:419 admin/user-guide.php:256
+msgid "Change the Color Schema of Widget"
+msgstr "Widget ၏ အရောင်စနစ်ကို ပြောင်းပါ"
+
+#: admin/plan-list.php:425 admin/plan-list.php:991 admin/user-guide.php:262
+#: admin/user-guide.php:367
+msgid "Premium"
+msgstr "ပရီမီယမ်"
+
+#: admin/plan-list.php:426 admin/plan-list.php:992 admin/user-guide.php:263
+#: admin/user-guide.php:368
+msgid "71.88"
+msgstr "၇၁.၈၈"
+
+#: admin/plan-list.php:427 admin/plan-list.php:993 admin/user-guide.php:264
+#: admin/user-guide.php:369
+msgid "All Professional Features"
+msgstr "ပရော်ဖက်ရှင်နယ် အင်္ဂါရပ်များအားလုံး"
+
+#: admin/plan-list.php:428 admin/plan-list.php:994 admin/user-guide.php:265
+#: admin/user-guide.php:370
+msgid "Multiple Languages Support"
+msgstr "ဘာသာစကားများ များစွာ ထောက်ပံ့မှု"
+
+#: admin/plan-list.php:429 admin/plan-list.php:995 admin/user-guide.php:266
+#: admin/user-guide.php:371
+msgid "Text to Speech"
+msgstr "စာသားမှ အသံထွက်"
+
+#: admin/plan-list.php:430 admin/plan-list.php:996 admin/user-guide.php:267
+#: admin/user-guide.php:372
+msgid "Adjust Word & Letter Space"
+msgstr "စကားလုံးနှင့် အက္ခရာအကြားအကွာ ချိန်ညှိပါ"
+
+#: admin/plan-list.php:431 admin/plan-list.php:997 admin/user-guide.php:268
+#: admin/user-guide.php:373
+msgid "Enable/Disable Media"
+msgstr "မီဒီယာ ဖွင့်/ပိတ်"
+
+#: admin/plan-list.php:432 admin/plan-list.php:998 admin/user-guide.php:269
+#: admin/user-guide.php:374
+msgid "Line Height & Alignments"
+msgstr "စာကြောင်းအမြင့်နှင့် တန်းညှိမှုများ"
+
+#: admin/plan-list.php:433 admin/plan-list.php:999 admin/user-guide.php:270
+#: admin/user-guide.php:375
+msgid "Advanced Color Adjustments (Text, Titles, Backgrounds)"
+msgstr "အဆင့်မြင့် အရောင်ချိန်ညှိမှုများ (စာသား၊ ခေါင်းစဉ်၊ နောက်ခံ)"
+
+#: admin/plan-list.php:434 admin/plan-list.php:1000 admin/user-guide.php:271
+#: admin/user-guide.php:376
+msgid "Smart Contrast for Better Readability"
+msgstr "ပိုမိုဖတ်နိုင်စေရန် Smart Contrast"
+
+#: admin/plan-list.php:435 admin/plan-list.php:1001 admin/user-guide.php:272
+#: admin/user-guide.php:377
+msgid "Content Scaling & Read Mode for Better Focus"
+msgstr "ပိုမိုအာရုံစိုက်စေရန် အကြောင်းအရာ တိုးချဲ့မှုနှင့် ဖတ်ရှုမုဒ်"
+
+#: admin/plan-list.php:436 admin/plan-list.php:1002 admin/user-guide.php:273
+#: admin/user-guide.php:378
+msgid "Sound Muting for Distraction-Free Browsing"
+msgstr "အာရုံမပျက်စေရန် အသံပိတ်ခြင်း"
+
+#: admin/plan-list.php:437 admin/plan-list.php:1003 admin/user-guide.php:274
+#: admin/user-guide.php:379
+msgid "Hide GIFs and Animations for Reduced Distraction"
+msgstr "အာရုံမပျက်စေရန် GIF နှင့် အနုမြူများ ဝှက်ပါ"
+
+#: admin/plan-list.php:438 admin/plan-list.php:1004 admin/user-guide.php:275
+#: admin/user-guide.php:380
+msgid "Highlight on Hover and Focus for Easier Navigation"
+msgstr "သွားလာမှု ပိုမိုလွယ်ကူစေရန် Hover နှင့် အာရုံစိုက်မှု အထူးပြုပါ"
+
+#: admin/plan-list.php:439 admin/plan-list.php:1005 admin/user-guide.php:276
+#: admin/user-guide.php:381
+msgid "Big Black Cursor for Better Visibility"
+msgstr "ပိုမိုမြင်သာစေရန် ကြီးမားသော အနက်ရောင် ကာဆာ"
+
+#: admin/plan-list.php:440 admin/plan-list.php:1006 admin/user-guide.php:277
+#: admin/user-guide.php:382
+msgid "Color Blind-Friendly Viewing Options"
+msgstr "အရောင်မမြင်သူများအတွက် ကြည့်ရှုမှု ရွေးချယ်စရာများ"
+
+#: admin/plan-list.php:441 admin/plan-list.php:1007 admin/user-guide.php:278
+#: admin/user-guide.php:383
+msgid "Voice Navigation and Talk & Type Controls"
+msgstr "အသံဖြင့် သွားလာမှုနှင့် ပြောဆိုရေးသားမှု ထိန်းချုပ်မှုများ"
+
+#: admin/plan-list.php:442 admin/plan-list.php:1008 admin/user-guide.php:279
+#: admin/user-guide.php:384
+msgid "Quick Access Panel for Useful Accessibility Tools"
+msgstr "အသုံးဝင်သော အဝင်လမ်းကိရိယာများအတွက် အမြန်ဝင်ရောက်နိုင်သော ပန်နယ်"
+
+#: admin/plan-list.php:618 admin/user-guide.php:298
+msgid "Personalized User Accessibility Profile Settings"
+msgstr "အသုံးပြုသူအလိုက် အဝင်လမ်း ပရိုဖိုင် ဆက်တင်များ"
+
+#: admin/plan-list.php:624 admin/user-guide.php:304
+msgid "Enhanced Usability for All Accessibility Needs"
+msgstr "အဝင်လမ်းလိုအပ်ချက်အားလုံးအတွက် အသုံးပြုနိုင်မှု တိုးတက်စေသည်"
+
+#: admin/plan-list.php:625 admin/plan-list.php:806 admin/plan-list.php:986
+#: admin/user-guide.php:305 admin/user-guide.php:333 admin/user-guide.php:362
+msgid "Basic"
+msgstr "အခြေခံ"
+
+#: admin/plan-list.php:630 admin/user-guide.php:310
+msgid "3.99"
+msgstr "၃.၉၉"
+
+#: admin/plan-list.php:631 admin/user-guide.php:311
+msgid "/monthly"
+msgstr "/လစဉ်"
+
+#: admin/plan-list.php:632 admin/user-guide.php:312
+msgid "Use Default Functionalities of Widget"
+msgstr "Widget ၏ မူလ လုပ်ဆောင်ချက်များကို အသုံးပြုပါ"
+
+#: admin/plan-list.php:633 admin/user-guide.php:313
+msgid "Cannot Customise Widget"
+msgstr "Widget ကို စိတ်ကြိုက်ပြင်ဆင်၍ မရပါ"
+
+#: admin/plan-list.php:805 admin/user-guide.php:332
+msgid "Enable/Disable Widget"
+msgstr "Widget ကို ဖွင့်/ပိတ်နိုင်သည်"
+
+#: admin/plan-list.php:985 admin/user-guide.php:361
+msgid "Support on Email"
+msgstr "အီးမေးလ်ဖြင့် ထောက်ပံ့မှု"
+
+#: admin/plan-list.php:1182
+msgid "6.99"
+msgstr "၆.၉၉"
+
+#: admin/plan-list.php:1182
+msgid "9.99"
+msgstr "၉.၉၉"
+
+#: admin/plan-list.php:1183
+msgid "Note:"
+msgstr "မှတ်ချက်:"
+
+#: admin/plan-list.php:1195
+#, php-format
+msgid ""
+"Kindly note that upon opting for a subscription plan within our app, please "
+"be informed that refunds will not be applicable. This policy applies "
+"universally to all subscription plans offered, including both monthly and "
+"yearly options. We appreciate your understanding and cooperation in adhering"
+" to our policy, as we aim to ensure consistency and fairness in all aspects "
+"of our subscription services."
+msgstr ""
+"ကျွန်ုပ်တို့၏အက်ပ်တွင် စာရင်းသွင်းအစီအစဉ်တစ်ခုကို ရွေးချယ်ပါက ပြန်အမ်းငွေ "
+"မရရှိနိုင်ကြောင်း သတိပြုပါ။ ဤမူဝါဒသည် လစဉ်နှင့် နှစ်စဉ် အစီအစဉ်အားလုံးတွင် "
+"သက်ရောက်သည်။ ကျွန်ုပ်တို့၏ မူဝါဒကို နားလည်မှုနှင့် "
+"ပူးပေါင်းဆောင်ရွက်မှုအတွက် ကျေးဇူးတင်ပါသည်။"
+
+#: admin/thanyou-popup.php:12
+msgid ""
+"If you require any further information or assistance, please do not hesitate"
+" to contact us. Our support team is readily available to address any queries"
+" or concerns you may have regarding our subscription plans or any other "
+"aspect of our app."
+msgstr ""
+"နောက်ထပ်အချက်အလက် သို့မဟုတ် အကူအညီလိုအပ်ပါက ကျွန်ုပ်တို့ထံ ဆက်သွယ်ရန် "
+"မကြောက်ပါနှင့်။ ကျွန်ုပ်တို့၏ ထောက်ပံ့ရေးအဖွဲ့သည် သင့်မေးခွန်းများကို "
+"အမြန်ဖြေကြားပေးနိုင်ပါသည်။"
+
+#: admin/thanyou-popup.php:14
+msgid "Have questions or need assistance? %1$sContact us%2$s"
+msgstr "မေးခွန်းများရှိပါသလား၊ အကူအညီလိုအပ်ပါသလား? %1$sဆက်သွယ်ပါ%2$s"
+
+#: admin/thanyou-popup.php:15
+msgid "Thank You Banner Image"
+msgstr "ကျေးဇူးတင်ပါသည် ဘန်နာ ပုံရိပ်"
+
+#: admin/thanyou-popup.php:22
+#, php-format
+msgid "Thank You for Choosing a Plan!"
+msgstr "အစီအစဉ်တစ်ခု ရွေးချယ်သည့်အတွက် ကျေးဇူးတင်ပါသည်!"
+
+#: admin/thanyou-popup.php:23 admin/thanyou-popup.php:30
+msgid ""
+"Get started with the Accessibility widget by enabling it in our Settings "
+"under the Widget Option section."
+msgstr ""
+"အဝင်လမ်း widget ကို အသုံးပြုရန် Settings ထဲရှိ Widget Option တွင် ဖွင့်ပါ။"
+
+#: admin/thanyou-popup.php:28
+msgid "1. Navigate to Settings and switch on the Accessibility widget. %s"
+msgstr "၁။ Settings သို့သွားပြီး အဝင်လမ်း widget ကို ဖွင့်ပါ။ %s"
+
+#: admin/thanyou-popup.php:32
+msgid "toggle button"
+msgstr "toggle ခလုတ်"
+
+#: admin/thanyou-popup.php:32
+msgid "Widget Option:"
+msgstr "Widget ရွေးချယ်မှု:"
+
+#: admin/thanyou-popup.php:40
+#, php-format
+msgid "Enable"
+msgstr "ဖွင့်ပါ"
+
+#: admin/thanyou-popup.php:48
+msgid "Disable"
+msgstr "ပိတ်ပါ"
+
+#: admin/user-guide.php:57
+msgid "2. Click Save to apply the changes. %s"
+msgstr "၂။ ပြောင်းလဲမှုများကို အသုံးပြုရန် Save ကိုနှိပ်ပါ။ %s"
+
+#: admin/user-guide.php:173
+msgid "Continue"
+msgstr "ဆက်လက်လုပ်ဆောင်ပါ"
+
+#: admin/user-guide.php:179
+msgid "Accessibility Assistant Icon"
+msgstr "အဝင်လမ်းအကူအညီ အိုင်ကွန်"
+
+#: admin/user-guide.php:179
+msgid "Overview"
+msgstr "အနှစ်ချုပ်"
+
+#: admin/user-guide.php:187
+msgid ""
+"Accessibility Assistant, the trending product in the market which makes any "
+"disabled (deaf, blind, mute, visually impaired, mobility impaired) person "
+"can use this application for their requirements to get done."
+msgstr ""
+"Accessibility Assistant သည် ဈေးကွက်တွင် ခေတ်စားနေသော ထုတ်ကုန်ဖြစ်ပြီး "
+"မသန်စွမ်းသူ (နားမကြား၊ မျက်မမြင်၊ စကားမပြောနိုင်၊ မျက်စိမှုန်၊ "
+"လှုပ်ရှားမှုမသန်စွမ်း) များအားလုံး ၎င်းတို့၏ လိုအပ်ချက်များကို "
+"ပြီးမြောက်အောင်မြင်စေရန် ဤအပလီကေးရှင်းကို အသုံးပြုနိုင်သည်။"
+
+#: admin/user-guide.php:193
+msgid ""
+"By keeping in mind- the main social goal, our innovative team had worked and"
+" introduced this application in the market. The main principle is \"Where "
+"Innovation meets Social Values\""
+msgstr ""
+"အဓိက လူမှုရေးရည်မှန်းချက်ကို စိတ်ထဲတွင်ထား၍ ကျွန်ုပ်တို့၏ ဆန်းသစ်သော "
+"အဖွဲ့သည် ဤအပလီကေးရှင်းကို ဈေးကွက်သို့ မိတ်ဆက်ခဲ့သည်။ အဓိကမူမှာ "
+"'ဆန်းသစ်မှုနှင့် လူမှုတန်ဖိုးများ တွေ့ဆုံရာ' ဖြစ်သည်။"
+
+#: admin/user-guide.php:194
+msgid "Select Plan and Offers"
+msgstr "အစီအစဉ်နှင့် အထူးအခွင့်အရေးများ ရွေးချယ်ပါ"
+
+#: admin/user-guide.php:196
+msgid "Select Monthly Plan:"
+msgstr "လစဉ်အစီအစဉ် ရွေးချယ်ပါ:"
+
+#: admin/user-guide.php:197
+msgid ""
+"Start by picking the monthly plan that suits your needs. Each plan offers "
+"different features and customization options. The plan you choose will "
+"determine which features you can access in the widget. Additionally, enjoy a"
+" free trial for 5-days to explore all the features and enhance your store's "
+"accessibility."
+msgstr ""
+"သင့်လိုအပ်ချက်နှင့်ကိုက်ညီသော လစဉ်အစီအစဉ်ကို ရွေးချယ်ခြင်းဖြင့် စတင်ပါ။ "
+"အစီအစဉ်တစ်ခုစီတွင် မတူညီသောအင်္ဂါရပ်များနှင့် စိတ်ကြိုက်ပြင်ဆင်မှုများ "
+"ပါဝင်သည်။ သင်ရွေးချယ်သည့်အစီအစဉ်သည် widget တွင် "
+"သင်အသုံးပြုနိုင်မည့်အင်္ဂါရပ်များကို ဆုံးဖြတ်ပေးမည်ဖြစ်သည်။ ထို့အပြင်၊ "
+"အင်္ဂါရပ်အားလုံးကို စူးစမ်းလေ့လာပြီး သင့်ဆိုင်၏ဝင်ရောက်နိုင်စွမ်းကို "
+"မြှင့်တင်ရန် ၅ ရက်ကြာ အခမဲ့အစမ်းသုံးခွင့်ကို ရယူလိုက်ပါ။"
+
+#: admin/user-guide.php:403
+msgid "Select Yearly Plan:"
+msgstr "နှစ်စဉ်အစီအစဉ် ရွေးချယ်ပါ:"
+
+#: admin/user-guide.php:410
+msgid ""
+"Choose the annual plan that best fits your needs. Each plan provides a "
+"variety of features and customization options. Your selected plan will "
+"determine the features available in the widget. Plus, take advantage of a "
+"complimentary year to explore all the features and boost your store's "
+"accessibility."
+msgstr ""
+"သင့်လိုအပ်ချက်နှင့် အသင့်တော်ဆုံး နှစ်စဉ်အစီအစဉ်ကို ရွေးချယ်ပါ။ "
+"အစီအစဉ်တစ်ခုစီသည် အင်္ဂါရပ်အမျိုးမျိုးနှင့် "
+"စိတ်ကြိုက်ပြင်ဆင်မှုရွေးချယ်စရာများ ပေးထားသည်။ သင်ရွေးချယ်ထားသောအစီအစဉ်သည် "
+"widget တွင်ရရှိနိုင်မည့်အင်္ဂါရပ်များကို ဆုံးဖြတ်ပေးမည်ဖြစ်သည်။ ထို့အပြင်၊ "
+"အင်္ဂါရပ်အားလုံးကို စူးစမ်းလေ့လာပြီး သင့်ဆိုင်၏ဝင်ရောက်နိုင်စွမ်းကို "
+"မြှင့်တင်ရန်အတွက် အခမဲ့တစ်နှစ်ကို အခွင့်ကောင်းယူလိုက်ပါ။"
+
+#: admin/user-guide.php:440
+#, php-format
+msgid "How to Enable/Disable Widget"
+msgstr "Widget ကို ဘယ်လို ဖွင့်/ပိတ်မလဲ"
+
+#: admin/user-guide.php:451 admin/user-guide.php:496 admin/user-guide.php:583
+msgid ""
+"Customers will be provided with the option of accessing the plugin for "
+"accessing the advanced features. Through which the customer can "
+"enable/disable the functionality and access the application on his system."
+msgstr ""
+"ဖောက်သည်များအတွက် အဆင့်မြင့်အင်္ဂါရပ်များ အသုံးပြုနိုင်ရန် plugin ကို "
+"ဝင်ရောက်အသုံးပြုနိုင်မည့် ရွေးချယ်မှုရှိပါသည်။ ၎င်းမှတဆင့် ဖောက်သည်သည် "
+"လုပ်ဆောင်ချက်ကို ဖွင့်/ပိတ်နိုင်ပြီး ၎င်း၏စနစ်တွင် အသုံးပြုနိုင်ပါသည်။"
+
+#: admin/user-guide.php:454 admin/user-guide.php:586 admin/user-guide.php:613
+msgid "You can place %s as a link."
+msgstr "%s ကို လင့်ခ်အဖြစ် ထည့်နိုင်သည်။"
+
+#: admin/user-guide.php:455 admin/user-guide.php:587 admin/user-guide.php:654
+msgid "This feature is available in:"
+msgstr "ဤအင်္ဂါရပ်သည် ရရှိနိုင်သည်:"
+
+#: admin/user-guide.php:456 admin/user-guide.php:499 admin/user-guide.php:588
+#: admin/user-guide.php:700
+msgid "Basic Plan"
+msgstr "အခြေခံအစီအစဉ်"
+
+#: admin/user-guide.php:475
+#, php-format
+msgid "Professional Plan"
+msgstr "ပရော်ဖက်ရှင်နယ်အစီအစဉ်"
+
+#: admin/user-guide.php:488 admin/user-guide.php:535 admin/user-guide.php:546
+msgid "Premium Plan"
+msgstr "ပရီမီယမ်အစီအစဉ်"
+
+#: admin/user-guide.php:508
+msgid ""
+"The %1$s \"Choose Design\" %2$s option empowers merchants to select from a "
+"variety of design styles for our widget, tailoring it to their unique "
+"preferences and needs."
+msgstr ""
+"%1$s 'ဒီဇိုင်းရွေးချယ်ပါ' %2$s ရွေးချယ်မှုသည် ကုန်သည်များအား widget အတွက် "
+"ဒီဇိုင်းစတိုင်အမျိုးမျိုးမှ ကိုယ်ပိုင်နှစ်သက်မှုနှင့် လိုအပ်ချက်အတိုင်း "
+"ရွေးချယ်နိုင်စေသည်။"
+
+#: admin/user-guide.php:517
+#, php-format
+msgid "Mobile Design"
+msgstr "မိုဘိုင်း ဒီဇိုင်း"
+
+#: admin/user-guide.php:569
+#, php-format
+msgid "Customise Position"
+msgstr "တည်နေရာကို စိတ်ကြိုက်ပြင်ဆင်ပါ"
+
+#: admin/user-guide.php:597
+msgid ""
+"The %1$s \"Customize Position\" %2$s feature enables merchants to tailor the"
+" exact placement of our widget, ensuring it perfectly fits their site layout"
+" and design vision."
+msgstr ""
+"%1$s 'တည်နေရာကို စိတ်ကြိုက်ပြင်ဆင်ပါ' %2$s အင်္ဂါရပ်သည် ကုန်သည်များအား "
+"widget ကို ကိုယ်ပိုင်ဆိုဒ်ပုံစံနှင့် ဒီဇိုင်းအမြင်အတိုင်း တိတိကျကျ "
+"တပ်ဆင်နိုင်စေသည်။"
+
+#: admin/user-guide.php:612 admin/user-guide.php:653 admin/user-guide.php:699
+#, php-format
+msgid "This will only work on position for %1$s and %2$s"
+msgstr "ဤသည်သည် %1$s နှင့် %2$s တည်နေရာများတွင်သာ အလုပ်လုပ်ပါမည်။"
+
+#: admin/user-guide.php:614 admin/user-guide.php:655 admin/user-guide.php:701
+msgid "Plan Specific Features"
+msgstr "အစီအစဉ်အလိုက် အင်္ဂါရပ်များ"
+
+#: admin/user-guide.php:749
+msgid "%1$s - Features%2$s"
+msgstr "%1$s - အင်္ဂါရပ်များ%2$s"
+
+#: admin/user-guide.php:755
+msgid "Enable Disable Features"
+msgstr "အင်္ဂါရပ်များ ဖွင့်/ပိတ်နိုင်သည်"
+
+#: admin/user-guide.php:771
+#, php-format
+msgid "Ease of access to change the background/font color"
+msgstr "နောက်ခံ/စာလုံးအရောင် ပြောင်းရန် လွယ်ကူသော ဝင်ရောက်မှု"
+
+#: admin/plan-list.php:247 admin/plan-list.php:448 admin/plan-list.php:640
+#: admin/plan-list.php:822 admin/plan-list.php:1015
+msgid ""
+"Finally, access the settings to change the background and font colors. This "
+"step lets you personalize the widget's appearance, ensuring it matches your "
+"brand's style or enhances readability for users. Select your preferred "
+"colors and apply them to make the widget visually appealing and accessible."
+msgstr ""
+"နောက်ဆုံးတွင် နောက်ခံနှင့် စာလုံးအရောင်များ ပြောင်းရန် ဆက်တင်များသို့ "
+"ဝင်ရောက်ပါ။ ဤအဆင့်သည် widget ၏ ပုံစံကို ကိုယ်ပိုင်ပြင်ဆင်နိုင်စေပြီး "
+"သင့်အမှတ်တံဆိပ်ပုံစံနှင့် ကိုက်ညီစေသလို အသုံးပြုသူများအတွက် ဖတ်နိုင်မှု "
+"တိုးတက်စေပါသည်။ သင့်နှစ်သက်ရာ အရောင်များကို ရွေးချယ်ပြီး widget ကို "
+"မြင်သာလှပအောင် ပြုလုပ်နိုင်ပါသည်။"
+
+msgid ""
+"Have questions or need assistance? <a href=\"%s\" target=\"_blank\">Contact "
+"us</a>"
+msgstr ""
+"မေးခွန်းများရှိပါသလား၊ အကူအညီလိုအပ်ပါသလား? <a href=\"%s\" "
+"target=\"_blank\">ဆက်သွယ်ပါ</a>"
+
+msgid "Selected"
+msgstr "ရွေးချယ်ပြီးသည်"
+
+msgid "Unlock full functionality by upgrading to a paid plan"
+msgstr ""
+"အခကြေးငွေ အစီအစဉ်သို့ အဆင့်မြှင့်ခြင်းဖြင့် လုပ်ဆောင်ချက်အပြည့်အဝ "
+"အသုံးပြုနိုင်ပါသည်"
+
+msgid "Unlock Full Accessibility Features"
+msgstr "အဝင်လမ်းအင်္ဂါရပ်များအားလုံးကို အသုံးပြုနိုင်ရန် ဖွင့်ပါ"
+
+msgid ""
+"To enable all accessibility widgets and features, you need to purchase a "
+"plan. Choose the perfect plan for your website needs."
+msgstr ""
+"အဝင်လမ်း widget နှင့် အင်္ဂါရပ်များအားလုံးကို အသုံးပြုရန် အစီအစဉ်တစ်ခု "
+"ဝယ်ယူရန် လိုအပ်ပါသည်။ သင့်ဝက်ဘ်ဆိုက်အတွက် သင့်တော်ဆုံး အစီအစဉ်ကို "
+"ရွေးချယ်ပါ။"
+
+msgid "Get started with a plan that matches your requirements:"
+msgstr "သင့်လိုအပ်ချက်နှင့် ကိုက်ညီသော အစီအစဉ်ဖြင့် စတင်ပါ။"
+
+msgid "Start with a %1$s5-day free trial%2$s to experience all features:"
+msgstr ""
+"အင်္ဂါရပ်များအားလုံးကို စမ်းသပ်ရန် %1$s5-ရက် အခမဲ့ စမ်းသပ်မှု%2$s ဖြင့် "
+"စတင်ပါ။"
+
+msgid "Start Your Accessibility Journey:"
+msgstr "သင့်အဝင်လမ်းခရီးစတင်ပါ။"
+
+msgid "Full access to %1$sall accessibility widgets%2$s and features"
+msgstr ""
+"%1$sအဝင်လမ်း widget များ%2$s နှင့် အင်္ဂါရပ်များအားလုံးကို အပြည့်အဝ "
+"အသုံးပြုနိုင်သည်"
+
+msgid "Priority support and regular updates"
+msgstr "ဦးစားပေး အထောက်အပံ့နှင့် ပုံမှန် အပ်ဒိတ်များ"
+
+msgid ""
+"All widgets and advanced features require an active plan. %1$sCompare "
+"plans%2$s to find your perfect fit."
+msgstr ""
+"Widget များနှင့် အဆင့်မြင့် အင်္ဂါရပ်များအားလုံးအတွက် တက်ကြွသော အစီအစဉ် "
+"လိုအပ်သည်။ %1$sအစီအစဉ်များကို နှိုင်းယှဉ်ပါ%2$s သင့်အတွက် သင့်တော်ဆုံးကို "
+"ရှာဖွေပါ။"
+
+msgid "View Plans & Pricing"
+msgstr "အစီအစဉ်များနှင့် ဈေးနှုန်းများကို ကြည့်ပါ"
+
+msgid ""
+"Need help deciding? Contact us at %1$s or check our %2$s for detailed "
+"feature comparisons."
+msgstr ""
+"ဆုံးဖြတ်ရန် အကူအညီလိုပါသလား? %1$s တွင် ဆက်သွယ်ပါ သို့မဟုတ် %2$s တွင် "
+"အင်္ဂါရပ်အသေးစိတ် နှိုင်းယှဉ်ချက်များကို ကြည့်ပါ။"
+
+msgid "Fast Chat Support during business hours"
+msgstr "လုပ်ငန်းချိန်အတွင်း အမြန်စကားပြော အထောက်အပံ့"
+
+msgid "Startup Plan"
+msgstr "စတင်အစီအစဉ်"
+
+msgid "Growth Plan"
+msgstr "Growth Plan"
+
+msgid "All Features of Startup Plan"
+msgstr "စတင်အစီအစဉ်၏ အင်္ဂါရပ်များအားလုံး"
+
+msgid "Change Widget Color & Positioning"
+msgstr "Widget အရောင်နှင့် တည်နေရာ ပြောင်းရန်"
+
+msgid "Image alt Tooltip"
+msgstr "Image alt Tooltip"
+
+msgid "All Features of Growth Plan"
+msgstr "တိုးတက်မှုအစီအစဉ်၏ အင်္ဂါရပ်များအားလုံး"
+
+msgid "Support for 100+ Languages"
+msgstr "ဘာသာစကား 100 ကျော် အထောက်အပံ့"
+
+msgid "Widget Size Customization & Positioning"
+msgstr "Widget အရွယ်အစားနှင့် တည်နေရာ ကိုယ်တိုင်ပြင်ဆင်ခြင်း"
+
+msgid "Accessibility Profiles & Settings"
+msgstr "အဝင်လမ်း ပရိုဖိုင်များနှင့် ဆက်တင်များ"
+
+msgid "Content Scaling & Content Spacing"
+msgstr "အကြောင်းအရာ အရွယ်အစားချိန်ညှိခြင်းနှင့် အကွာအဝေးချိန်ညှိခြင်း"
+
+msgid "Content Adjustment & Color Blind Feature"
+msgstr "အကြောင်းအရာ ချိန်ညှိခြင်းနှင့် အရောင်ကွဲမမြင်သူများအတွက် အင်္ဂါရပ်"
+
+msgid "Text to Speech & Sounds Enable/Disable"
+msgstr "စာသားမှ အသံပြောင်းခြင်းနှင့် အသံ ဖွင့်/ပိတ်"
+
+msgid "Image, Video & GIF Enable/Disable"
+msgstr "Image, Video နှင့် GIF ဖွင့်/ပိတ်"
+
+msgid "Color Adjustments"
+msgstr "အရောင် ချိန်ညှိခြင်း"
+
+msgid "Content Adjustments"
+msgstr "အကြောင်းအရာ ချိန်ညှိခြင်း"
+
+msgid "Keyboard Navigation"
+msgstr "ကီးဘုတ် သွားလာမှု"
+
+msgid "Accessibility Statement"
+msgstr "အဝင်လမ်း ကြေညာချက်"
+
+msgid "Restricted Brand Customization"
+msgstr "အမှတ်တံဆိပ် ကိုယ်တိုင်ပြင်ဆင်မှု ကန့်သတ်ခြင်း"
+
+msgid "Plans"
+msgstr "စီစဉ်ချက်များ"
+
+msgid ""
+"To discontinue using this plugin, please cancel your active subscription by "
+"clicking the button below."
+msgstr ""
+"ဤပလပ်ဂင်ကို အသုံးပြုခြင်းရပ်လိုပါက အောက်ပါခလုတ်ကိုနှိပ်၍ "
+"သင့်စာရင်းသွင်းမှုကို ပယ်ဖျက်ပါ။"
+
+msgid "Startup"
+msgstr "ပွဲဦးစတင်ခြင်း"
+
+msgid "Growth"
+msgstr "Growth"
+
+msgid "How to cancel your subscription"
+msgstr "သင်၏ စာရင်းသွင်းမှုကို မည်သို့ ပယ်ဖျက်ရမည်နည်း"
+
+msgid "Navigate to the Plan page and click on the Cancel Subscription button"
+msgstr ""
+"အစီအစဉ် စာမျက်နှာသို့ သွားပြီး ‘စာရင်းသွင်းမှု ပယ်ဖျက်ရန်' ခလုတ်ကို နှိပ်ပါ။"
+
+msgid "Cancel Plan"
+msgstr "အစီအစဉ် ပယ်ဖျက်ရန်"
+
+msgid "Start a 5-Day Free Trial for"
+msgstr "နာ်လဘဲၣ် 5 ပီၤၼ် ၡၢ်ၸဝ်လီၤ လၢဝ်ကီၤ"
+
+msgid "Accessibility PRO-Widget"
+msgstr "Accessibility PRO-Widget"
+
+msgid "Total Counts"
+msgstr "လၢဝ်လီၤ မၤသးလီ"
+
+msgid "Total Counts Icon"
+msgstr "လၢဝ်လီၤ မၤသးလီ Icon"
+
+msgid "Widget Opens"
+msgstr "Widget လီၤဘၣ်"
+
+msgid "Widget Opens Icon"
+msgstr "Widget လီၤဘၣ် Icon"
+
+msgid "Events-Clicked"
+msgstr "Events-Clicked"
+
+msgid "Analysis Overview"
+msgstr "Analysis Overview"
+
+msgid "Most 5 Used Feature Analytics"
+msgstr "မၤ 5 ပီၤ ကီၤလီ Feature Analytics"
+
+msgid "User Interaction with Features"
+msgstr "User န့ၣ် Feature ကီၤလီ"
+
+msgid "Keyboard Nav Icon"
+msgstr "Keyboard Navigation Icon"
+
+msgid "Cursor Icon"
+msgstr "Cursor Icon"
+
+msgid "High Saturation Icon"
+msgstr "High Saturation Icon"
+
+msgid "Low Saturation Icon"
+msgstr "Low Saturation Icon"
+
+msgid "Desaturate Icon"
+msgstr "Desaturate Icon"
+
+msgid "Contrast +"
+msgstr "Contrast +"
+
+msgid "Contrast Icon"
+msgstr "Contrast Icon"
+
+msgid "Bigger Text Icon"
+msgstr "Bigger Text Icon"
+
+msgid "Dashboard"
+msgstr "ဒိုင်ခွက်"
+
+msgid "Big black Cursor"
+msgstr "ကြီးမားသော အနက်ရောင် ကာဆာ"
+
+msgid "Upgrade your plan to enable this feature"
+msgstr "ဤအင်္ဂါရပ်ကို အသုံးပြုနိုင်ရန် သင်၏ အစီအစဉ်ကို အဆင့်မြှင့်ပါ"
+
+msgid "Unlimited impressions and unrestricted widget visibility"
+msgstr "အမတ်မရှိ ထင်ရှားမှုများနှင့် widget မြင်သာမှုကို ကန့်သတ်မထားပါ"
+
+msgid ""
+"Save the changes to the <code>footer.php</code> or "
+"<code>functions.php</code> file."
+msgstr ""
+"ပြောင်းလဲမှုများကို <code>footer.php</code> သို့မဟုတ် "
+"<code>functions.php</code> ဖိုင်တွင် သိမ်းဆည်းပါ။"
+
+msgid "Scale"
+msgstr "Scale"
+
+msgid "Scale Plan"
+msgstr "Scale Plan"
+
+msgid "Seizure Safe"
+msgstr "Seizure Safe"
+
+msgid "Seizure Safe should not be empty."
+msgstr "Seizure Safe သည် အလွတ်မဖြစ်သင့်ပါ။"
+
+msgid ""
+"Simplifies the layout and focuses on text for easier reading, removing "
+"distractions like sidebars and ads."
+msgstr ""
+"စာမျက်နှာ အပြင်အဆင်ကိုရိုးရှင်းစေပြီး ဖတ်ရှုရ လွယ်ကူရေးအတွက် စာသားပေါ် "
+"အာရုံစိုက်စေသည်။ ဘေးဘားများ သို့မဟုတ် ကြော်ငြာများကဲ့သို့ "
+"အာရုံလှုပ်ရှားစေသော အရာများကို ဖယ်ရှားပေးပါသည်။"
+
+msgid "Smart Contrast"
+msgstr "Smart Contrast"
+
+msgid "Smart Contrast should not be empty."
+msgstr "Smart Contrast သည် အလွတ်မဖြစ်သင့်ပါ။"
+
+msgid "Standard support via email and live chat during business hours"
+msgstr ""
+"လုပ်ငန်းချိန်အတွင်း အီးမေးလ်နှင့် လိုင်းချတ်မှတစ်ဆင့် စံသတ်မှတ် ထောက်ပံ့ရေး"
+
+msgid "Start a 7-Day Free Trial for"
+msgstr "၇ ရက်အခမဲ့ စမ်းသပ်သုံးစွဲမှု စတင်ရန်"
+
+msgid "Supports 100+ languages with automatic translation"
+msgstr "အလိုအလျောက် ဘာသာပြန်ခြင်းဖြင့် ဘာသာစကား ၁၀၀ ကျော်ကို ထောက်ပံ့သည်"
+
+msgid ""
+"Text enhancer for clarity, image alt tooltips, and option to stop animations"
+msgstr ""
+"ဖတ်ရှုရ ပိုတိကျစေရန် စာသား တိုးတက်စေသူ၊ ပုံ alt tooltip များနှင့် "
+"အနိမ့်အမြင့် အနေအထားများရပ်တန့်စေရန် ရွေးချယ်ခွင့်"
+
+msgid "Text-to-speech, voice navigation, and talk & type input"
+msgstr ""
+"စာသားမှ အသံထွက်၊ အသံဖြင့် သွားလာမှုနှင့် ပြောဆိုရေးသားမှု ထည့်သွင်းမှု"
+
+msgid ""
+"The <strong>Language Sorting</strong> feature allows you to customize the "
+"order in which languages appear on your Language page and in the Widget. "
+"Simply use the up and down arrows beside each language to rearrange them "
+"according to your preference. Once you're happy with the order, click Save "
+"Ranking to apply the changes. The languages will then appear in the same "
+"order across your storefront and Widget, providing a consistent experience "
+"for your users."
+msgstr ""
+"<strong>Language Sorting</strong> အင်္ဂါရပ်သည် သင်၏ ဘာသာစကား စာမျက်နှာနှင့် "
+"Widget တွင် ဘာသာစကားများ ပေါ်လာသည့် အစီအစဉ်ကို စိတ်ကြိုက် "
+"ပြင်ဆင်ခွင့်ပေးသည်။ ဘာသာစကား တစ်ခုချင်းခြား၏ կողေပေါ်ရှိ အပေါ်/အောက် "
+"မြှားကိရိယာများကို အသုံးပြု၍ သင်နှစ်သက်သလို အစီအစဉ် "
+"ပြန်လည်တက်စဉ်စားနိုင်သည်။ အစီအစဉ်နှင့် သင်ပြောက်လွှာပျော်ရွင်သွားပြီးပါက "
+"\"Save Ranking\" ကိုနှိပ်၍ ပြောင်းလဲမှုများကို အသုံးချပါ။ ထို့နောက် "
+"သင့်စတိုးခြံနှင့် Widget တစ်လျှောက် ဘာသာစကားများကို ထိုအမူအရာ အစီအစဉ်အတိုင်း"
+" ပြသောကြောင့် အသုံးပြုသူများအတွက် တစ်စည်းတစ်စေ့ အတွေ့အကြုံကို ပေးစွမ်းပါသည်။"
+
+msgid ""
+"The <strong>Language Variable</strong> feature allows your widget to "
+"automatically adapt to the language selected on your website. When enabled, "
+"the widget will detect and match the site's active language - ensuring a "
+"seamless and consistent experience for users navigating your site in "
+"different languages. This is especially helpful if your store already "
+"includes a language selector, as it improves accessibility and ensures that "
+"the widget content is always shown in the user’s preferred language without "
+"any extra configuration."
+msgstr ""
+"<strong>Language Variable</strong> အင်္ဂါရပ်သည် သင်၏ ဝက်ဘ်ဆိုဒ်တွင် "
+"ရွေးချယ်ထားသော ဘာသာစကားနှင့် Widget ကို အလိုအလျောက် ကိုက်ညီစေရန် "
+"အကူအညီပေးသည်။ ဖွင့်ထားသည့် အခါ Widget သည်ဆိုဒ်၏ လက်ရှိ အလုပ်လုပ်နေသော "
+"ဘာသာစကားကို လှော်ဆော်ဖော်ထုတ်ကာ ကိုက်ညီသော အတွေ့အကြုံကို သုံးစွဲသူများအတွက် "
+"ပံ့ပိုးပေးသည်။ သင်၏ဆိုင်တွင် ဘာသာစကား ရွေးချယ်ကိရိယာ ရှိပြီးသားဆိုလျှင် "
+"ယင်းသည် ဝင်ရောက်နိုင်စွမ်းကို တိုးတက်စေပြီး အပိုဆောင်တပ် မလိုဘဲ အသုံးပြုသူ "
+"နှစ်သက်သည့် ဘာသာစကားဖြင့် Widget အကြောင်းအရာကို အမြဲတမ်း ပြသပေးနိုင်ပါသည်။"
+
+msgid ""
+"This feature aligns all text to the left, avoiding center or justified text "
+"which can be harder to read for people with dyslexia or cognitive "
+"challenges."
+msgstr ""
+"ဤအင်္ဂါရပ်သည် စာသားအားလုံးကို ဘယ်ဘက် သို့ တန်းညှိပေးပြီး အလယ်တန်း သို့မဟုတ် "
+"ကြောင်းညှိစာသားများကို ရှောင်ရှားသဖြင့် ဖတ်ရှုရ ခက်ခဲနိုင်သူများအတွက် "
+"ပိုမိုဖတ်ရန် လွယ်ကူစေပါသည်။"
+
+msgid ""
+"This feature creates a horizontal reading mask that follows the cursor to "
+"help users focus on one line of text at a time."
+msgstr ""
+"ဤအင်္ဂါရပ်သည် ကာဆာနှင့် တစ်ပြေးညီ လိုက်သော အလျားလိုက် ဖတ်ရှု မတ်စ်တစ်ခုကို "
+"ဖန်တီးပြီး တစ်ကြောင်းချင်း စာသားပေါ် အာရုံစိုက်ဖတ်ရှုနိုင်ရန် ကူညီပေးပါသည်။"
+
+msgid ""
+"This feature disables the sound that plays when the accessibility widget is "
+"opened or closed."
+msgstr ""
+"အဝင်လမ်း widget ကို ဖွင့်/ပိတ် သည့်အချိန်တွင် ဗီူသံများ မဖွင့်အောင် "
+"ပိတ်ထားပေးပါသည်။"
+
+msgid ""
+"This feature enables keyboard navigation using Tab, Shift+Tab, and Enter, "
+"along with shortcuts like M for menus, H for headings, F for forms, B for "
+"buttons, P for paragraphs, and G for graphics."
+msgstr ""
+"ဤအင်္ဂါရပ်သည် Tab, Shift+Tab, Enter တို့ဖြင့် ကီးဘုတ် သွားလာမှုကို "
+"ဖွင့်ပေးပြီး မီနူးအတွက် M၊ ခေါင်းစဉ်အတွက် H၊ ဖောင်အတွက် F၊ ခလုတ်အတွက် B၊ "
+"စာပိုဒ်အတွက် P၊ ဂရပ်ဖစ်အတွက် G ကဲ့သို့ အလွယ်ကူ သတ်မှတ်ထားသော "
+"လျှပ်ကီးများကိုပါ ထောက်ပံ့ပေးသည်။"
+
+msgid ""
+"This feature hides images and videos to help users who are easily distracted"
+" or sensitive to visual media focus better on the text."
+msgstr ""
+"ဤအင်္ဂါရပ်သည် ပုံနှင့် ဗီဒီယိုများကို ဝှက်ပေးပြီး မြင်ကွင်းမီဒီယာများကြောင့်"
+" အာရုံလွယ်လျှောက်သည့် သုံးစွဲသူများအတွက် စာသားပေါ် ထူးခြားအာရုံ "
+"စိုက်နိုင်စေပါသည်။"
+
+msgid ""
+"This feature highlights all links on the page with a border or background, "
+"making them easier to identify and click."
+msgstr ""
+"စာမျက်နှာရှိ လင့်ခ်များအားလုံးကို အနားစွန်း သို့မဟုတ် နောက်ခံဖြင့် "
+"အထူးပြုပြသပေးသည်ဖြင့် သိသာ ထင်ရှားစေပြီး နှိပ်ရွေးရန် လွယ်ကူစေပါသည်။"
+
+msgid ""
+"This feature highlights headings and titles across the page, helping users "
+"quickly locate and navigate key content areas."
+msgstr ""
+"ဤအင်္ဂါရပ်သည် စာမျက်နှာတစ်လျှောက် ခေါင်းစဉ်များကို အထူးပြုပြသပေးပြီး "
+"အကြောင်းအရင်း အချက်အလက်နေရာများကို လျင်မြန်စွာ ရှာဖွေနိုင်ရန် ကူညီပေးပါသည်။"
+
+msgid ""
+"This feature increases space between letters, making text easier to "
+"distinguish and reducing visual crowding."
+msgstr ""
+"အက္ခရာများ အကြား အကွာအဝေးကို ထိန်းညှိတိုးမြှင့်ပေးပြီး စာသားကို "
+"ခွဲခြားဖတ်ရှုရန် ပိုမိုလွယ်ကူစေသည်။"
+
+msgid ""
+"This feature increases spacing between words to improve readability for "
+"users with dyslexia or cognitive impairments."
+msgstr ""
+"စကားလုံးများ အကြား အကွာအဝေးကို တိုးမြှင့်ကာ ဖတ်ရှုနိုင်မှုကို မျှတစေပါသည်။"
+
+msgid ""
+"This feature increases the contrast between text and background, making "
+"content easier to read for users with low vision."
+msgstr ""
+"စာသားနှင့် နောက်ခံ အကြား ကွာဟချက်ကို တိုးမြှင့်၍ မျက်စိအာရုံနည်းသူများအတွက် "
+"ဖတ်ရ အလွယ်ကူဆုံး ဖြစ်စေပါသည်။"
+
+msgid ""
+"This feature increases the vertical spacing between lines of text, making "
+"content more readable and less dense."
+msgstr ""
+"စာကြောင်းများ အကြား အလျားရှည် အကွာအဝေးကို တိုးမြှင့်ကာ ဖတ်ရှုရ မျှတပြီး "
+"မတင်းကျပ်စေပါ။"
+
+msgid ""
+"This feature offers users multiple predefined accessibility profiles. Each "
+"profile includes a set of accessibility features tailored to specific needs."
+" When a user selects a profile, all the associated features are "
+"automatically enabled."
+msgstr ""
+"ဤအင်္ဂါရပ်သည် အသုံးပြုသူများအတွက် သတ်မှတ်ပြီးသား ဝင်ရောက်နိုင်စွမ်း "
+"ပရိုဖိုင်များ အမျိုးမျိုးကို ပံ့ပိုးပေးထားသည်။ တစ်ခုချင်းစီတွင် အ احتياجات "
+"ထူးခြားမှုအလိုက် ကိုက်ညီသည့် အင်္ဂါရပ်စုများ ပါဝင်သည်။ ပရိုဖိုင်တစ်ခုကို "
+"ရွေးချယ်သောအခါ သက်ဆိုင်ရာ အင်္ဂါရပ်များအားလုံးကို အလိုအလျောက် ဖွင့်ပေးပါသည်။"
+
+msgid ""
+"This feature pauses animations, blinking, and flashing content to reduce "
+"motion sensitivity and distractions for users with vestibular disorders or "
+"ADHD."
+msgstr ""
+"အနေအထားပြောင်းလဲမှုများ၊ တပြတ်ပြတ် တောက်ပမှုများနှင့် အနုမြူများကို "
+"ခေတ္တရပ်ထားပေး၍ လှုပ်ရှားမှု အာရုံရွဲမှုကို လျော့နည်းစေပါသည်။"
+
+msgid ""
+"This feature provides a text magnifier that enlarges text under the cursor, "
+"helping users read small or dense text with ease."
+msgstr ""
+"ကာဆာအောက်ရှိ စာသားကို ချဲ့ထွင်ပြသရာ စာသားချဲ့ထွင် ကိရိယာကို ပံ့ပိုးပေးပြီး "
+"သေးငယ် သို့မဟုတ် တင်းကျပ်သော စာသားများကို လွယ်ကူစွာ ဖတ်ရှုနိုင်စေပါသည်။"
+
+msgid ""
+"This feature removes color saturation from the site, creating a grayscale "
+"experience that can reduce distractions and assist users with color "
+"sensitivity or color blindness."
+msgstr ""
+"ဆိုဒ်တွင် အရောင် ပြည့်ဝမှုကို လျှော့ချစေပြီး မီးခုံအရောင်အဖြစ် ပြောင်းလဲကာ "
+"အာရုံလှုပ်ရှားမှုကို လျော့ချပေးသဖြင့် အရောင်အနူးညံ့မှု များသူများ သို့မဟုတ် "
+"အရောင်ကွဲမမြင်သူများအတွက် ကူညီပေးပါသည်။"
+
+msgid ""
+"This feature replaces decorative or complex fonts with simpler, more "
+"readable ones to improve legibility."
+msgstr ""
+"ဖတ်ရှုရ လွယ်ကူစေရန် အလှဆင် ဖောင့်များ သို့မဟုတ် ရှုပ်ထွေးသော ဖောင့်များကို "
+"ပိုရိုးရှင်းပြီး ဖတ်နိုင်လွယ်သည့် ဖောင့်များဖြင့် အစားထိုးပြောင်းလဲပေးပါသည်။"
+
+msgid ""
+"To make the widget visible, enable and save the accessibility settings."
+msgstr "Widget ကို မြင်သာရန် အဝင်လမ်း ဆက်တင်များကို ဖွင့်ပြီး သိမ်းဆည်းပါ။"
+
+msgid "Unlimited impressions on any plans and unrestricted widget visibility"
+msgstr ""
+"အစီအစဉ် မရွေးကာ အမတ်မရှိ ထင်ရှားမှုများနှင့် ကန့်သတ်မထားသော widget မြင်သာမှု"
+
+msgid "Use language variables for seamless multilingual store integration"
+msgstr ""
+"စတိုးအတွင်း ဘာသာစကားများ မျိုးစုံကို လုံးဝ အဆင်ပြေစွာ ပေါင်းစည်းရရန် "
+"ဘာသာစကား variable များကို အသုံးပြုပါ"
+
+msgid "Visual Enhancements"
+msgstr "မြင်ကွင်း တိုးတက်ရေး"
+
+msgid "Visually Impaired"
+msgstr "မြင်ကြည့်နိုင်စွမ်း ချို့တဲ့သူ"
+
+msgid "Visually Impaired should not be empty."
+msgstr "မြင်ကြည့်နိုင်စွမ်း ချို့တဲ့သူ သည် အလွတ်မဖြစ်သင့်ပါ။"
+
+msgid "Welcome to Accessibility Assistant"
+msgstr "Accessibility Assistant သို့ ကြိုဆိုပါသည်"
+
+msgid "Widget Settings"
+msgstr "Widget ဆက်တင်များ"
+
+msgid "Widget Size"
+msgstr "Widget အရွယ်အစား"
+
+msgid "Your Current Plan"
+msgstr "သင်၏ လက်ရှိ အစီအစဉ်"
+
+msgid ""
+"This feature increases the size of the text throughout the website to help "
+"users with vision difficulties read content more comfortably."
+msgstr ""
+"ဝက်ဘ်ဆိုဒ်တစ်လျှောက် စာသားအရွယ်အစားကို တိုးမြှင့်ပေးကာ "
+"မျက်စိပင်ပန်းမှုရှိသူများအတွက် ဖတ်ရှုရ ပိုမိုအဆင်ပြေစေပါသည်။"
+
+msgid ""
+"This feature shows image alt text as a tooltip, helping screen reader users "
+"and others understand the content of visual elements."
+msgstr ""
+"ဤအင်္ဂါရပ်သည် ပုံ၏ alt စာသားကို tooltip အဖြစ် ပြသပေးပြီး စကရင်ဖတ်စက် "
+"အသုံးပြုသူများ အပါအဝင် မြင်ကွင်း အရာဝတ္ထုများ၏ အကြောင်းအရာကို "
+"နားလည်နိုင်စေပါသည်။"
+
+msgid ""
+"Accessibility Assistant, the trending product in the market which makes any "
+"disabled (deaf, blind, mute, visually impaired, mobility impaired) person "
+"can use this application for their requirements to get done. By keeping in "
+"mind- the main social goal, our innovative team had worked and introduced "
+"this application in the market. The main principle is \"Where Innovation "
+"meets Social Values"
+msgstr ""
+"Accessibility Assistant သည် ဈေးကွက်တွင် ခေတ်စားနေသော ထုတ်ကုန်ဖြစ်ပြီး "
+"မသန်စွမ်းသူများ (နားမကြား၊ မျက်မမြင်၊ စကားမပြောနိုင်၊ မျက်စိမှုန်၊ "
+"လှုပ်ရှားမှုမသန်စွမ်း) အားလုံးအတွက် လိုအပ်ချက်များ ပြီးမြောက်အောင် "
+"အသုံးပြုနိုင်ပါသည်။ အဓိက လူမှုရေး ရည်မှန်းချက်ကို စဉ်းစားထား၍ ကျွန်ုပ်တို့၏ "
+"ဆန်းသစ်သော အဖွဲ့က ဤအပလီကေးရှင်းကို ဈေးကွက်သို့ မိတ်ဆက်ခဲ့ပါသည်။ အဓိကမူရင်းဟာ"
+" \"ဆန်းသစ်မှုနှင့် လူမှုတန်ဖိုးများ တွေ့ဆုံရာ\" ဖြစ်ပါသည်"
+
+msgid "Customize the size of the accessibility widget to your preference"
+msgstr "သင်နှစ်သက်သလို အဝင်လမ်း widget အရွယ်အစားကို စိတ်ကြိုက် ပြင်ဆင်ပါ"
+
+msgid "Displays an on-screen keyboard for users who can't use a physical one."
+msgstr ""
+"ကီးဘုတ်ကို မ အသုံးပြုနိုင်သော အသုံးပြုသူများအတွက် မျက်နှာပြင်ပေါ် ကီးဘုတ်ကို"
+" ပြသပေးပါသည်။"
+
+msgid "Menu Settings"
+msgstr "မီနူး ဆက်တင်များ"
+
+msgid "Enable/Disable Accessibility Features"
+msgstr "အဝင်လမ်း အင်္ဂါရပ်များ ဖွင့်/ပိတ်"
+
+msgid "Navigation & Input"
+msgstr "သွားလာမှုနှင့် ထည့်သွင်းမှု"
+
+msgid ""
+"Modifies background colors to reduce eye strain and improve content "
+"legibility."
+msgstr ""
+"မျက်စိ ပင်ပန်းမှု လျော့နည်းစေရန်နှင့် ဖတ်ရှုနိုင်မှု တိုးတက်စေရန် "
+"နောက်ခံအရောင်များကို ချိန်ညှိပြောင်းလဲပေးပါသည်။"
+
+msgid ""
+"Displays a panel with important and frequently used links for easier "
+"navigation."
+msgstr ""
+"သွားလာရ လွယ်ကူစေရန် အရေးကြီးပြီး မကြာခဏ အသုံးပြုသည့် လင့်ခ်များ ပါဝင်သော "
+"ပန်နယ်တစ်ခုကို ပြသပေးပါသည်။"
+
+msgid ""
+"Lets users control the site using voice commands for hands-free "
+"accessibility."
+msgstr ""
+"လက်သုံးစရာ မလိုဘဲ အသံအမိန့်များဖြင့် ဆိုဒ်ကို "
+"ထိန်းချုပ်အသုံးပြုနိုင်စေပါသည်။"
+
+msgid "Virtual Keyboard"
+msgstr "မျက်နှာပြင်ကီးဘုတ်"
+
+msgid "Display & Media Controls"
+msgstr "ပြသမှုနှင့် မီဒီယာ ထိန်းချုပ်မှုများ"
+
+msgid "Disables all website sounds to assist users sensitive to audio."
+msgstr ""
+"အသံအပေါ် အနူးညံ့သော အသုံးပြုသူများအတွက် ဝက်ဘ်ဆိုဒ် အသံများကို အပြင်အဆင် "
+"ပိတ်ထားပေးပါသည်။"
+
+msgid ""
+"Highlights elements when hovered, helping users follow cursor movements."
+msgstr ""
+"မောက်စ်လက်ကွက် သို့မဟုတ် ထောက်ပြရာတွင် အချက်အလက်အရာဝတ္ထုများကို "
+"အထူးပြုပြသပေး၍ ကာဆာ အရွေ့လျားမှုကို လိုက်နာရန် ကူညီပေးပါသည်။"
+
+msgid ""
+"Allows speech-to-text typing to help users who have difficulty using "
+"keyboards."
+msgstr ""
+"ကီးဘုတ် အသုံးပြုရာတွင် အခက်အခဲ ရှိသူများအတွက် အသံမှ စာသား သို့ ပြောင်း၍ "
+"ရိုက်ထည့်နိုင်စေသည်။"
+
+msgid "Disable Widget Sound"
+msgstr "Widget အသံ ပိတ်ရန်"
+
+msgid "Content Customization"
+msgstr "အကြောင်းအရာ စိတ်ကြိုက်ပြင်ဆင်မှု"
+
+msgid ""
+"Reads selected text aloud for users with visual impairments or reading "
+"difficulties."
+msgstr ""
+"မြင်ကြည့်နိုင်စွမ်း ချို့တဲ့သူများ သို့မဟုတ် ဖတ်ရှုရ ခက်ခဲသူများအတွက် "
+"ရွေးချယ်ထားသော စာသားကို အသံဖြင့် ဖတ်ပြပေးပါသည်။"
+
+msgid ""
+"Enlarges or reduces content size without affecting layout, helping users "
+"with low vision"
+msgstr ""
+"အပြင်အဆင် မပြောင်းလဲဘဲ အကြောင်းအရာ အရွယ်အစားကို ချဲ့ထွင်/လျှော့ချနိုင်ပြီး "
+"မျက်စိအာရုံနည်းသူများအတွက် ကူညီပေးပါသည်"
+
+msgid ""
+"Highlights focused elements, enhancing accessibility for keyboard "
+"navigation."
+msgstr ""
+"အာရုံစိုက်ထားသော အရာဝတ္ထုများကို အထူးပြုပြသပေး၍ ကီးဘုတ် သွားလာမှုအတွက် "
+"ဝင်ရောက်နိုင်စွမ်းကို တိုးတက်စေပါသည်။"
+
+msgid ""
+"Applies color filters to assist users with different types of color "
+"blindness."
+msgstr ""
+"အရောင်ကွဲမမြင်မှု အမျိုးအစား မတူညီသော အသုံးပြုသူများအတွက် အရောင် "
+"စစ်ထုတ်များကို အသုံးပြုကူညီပေးပါသည်။"
+
+msgid "Disable Report Problem"
+msgstr "ပြဿနာ တင်ပြမှု ပိတ်ရန်"
+
+msgid "Disables the ability for users to report problems through the app."
+msgstr ""
+"အက်ပ်မှတစ်ဆင့် ပြဿနာများကို တင်ပြနိုင်သော စွမ်းရည်ကို ပိတ်ထားပေးပါသည်။"
+
+msgid "Hide Search Bar"
+msgstr "ရှာဖွေရေး ဘား ဝှက်ရန်"
+
+msgid "Hides the search bar from the user interface."
+msgstr "အသုံးပြုသူ အင်တာဖေ့စ်မှ ရှာဖွေရေး ဘားကို ဝှက်ထားပေးပါသည်။"
+
+msgid "Hide Statement"
+msgstr "ကြေညာချက်ကို ဝှက်ရန်"
+
+msgid "Hides the statement section from the user interface."
+msgstr "အသုံးပြုသူ အင်တာဖေ့စ်မှ ကြေညာချက် အပိုင်းကို ဝှက်ထားပေးပါသည်။"
+
+msgid "Changes the color of general text for better visibility and contrast."
+msgstr ""
+"အထွေထွေ စာသားအရောင်ကို ပြောင်းလဲပေး၍ မြင်သာမှုနှင့် ကွာဟချက်ကို "
+"တိုးတက်စေပါသည်။"
+
+msgid ""
+"Allows customization of heading/title colors to increase focus or contrast."
+msgstr ""
+"အာရုံစိုက်မှု သို့မဟုတ် ကွာဟချက် တိုးတက်စေရန် ခေါင်းစဉ်/ခေါင်း matter "
+"အရောင်များကို စိတ်ကြိုက် ပြင်ဆင်နိုင်စေပါသည်။"
+
+msgid "Hides GIF animations that can distract or trigger motion sensitivity."
+msgstr ""
+"အာရုံလှုပ်ရှားစေသည့် သို့မဟုတ် လှုပ်ရှားမှုအပေါ် အနူးညံ့စေသည့် GIF "
+"အနုမြူများကို ဝှက်ထားပေးပါသည်။"
+
+msgid ""
+"Enables a large black cursor to improve visibility for users with low "
+"vision."
+msgstr ""
+"မျက်စိအာရုံနည်းသူများအတွက် မြင်သာမှု တိုးတက်စေရန် အနက်ရောင် ကာဆာ "
+"အရွယ်ကြီးကို ဖွင့်ပေးပါသည်။"
+
+msgid "Disable Branding"
+msgstr "ပြတိုက်သဘောအမှတ်တံဆိပ် ပိတ်ရန်"
+
+msgid ""
+"Removes accessibility tool branding for a cleaner, white-labeled appearance."
+msgstr ""
+"ပိုမိုရှင်းလင်းပြီး White-label စတိုင်အဖြစ် ပေါ်လွင်စေရန် ဝင်ရောက်နိုင်စွမ်း"
+" ကိရိယာ အမှတ်တံဆိပ်ကို ဖယ်ရှားပေးပါသည်။"
+
+msgid "Language Variable"
+msgstr "ဘာသာစကား Variable"
+
+msgid ""
+"Enables multilingual support based on user language preferences or "
+"settings.Statement Link?"
+msgstr ""
+"အသုံးပြုသူ ဘာသာစကား နှစ်သက်မှု သို့မဟုတ် ဆက်တင်များအပေါ် မူတည်၍ ဘာသာစကားများ"
+" မျိုးစုံ ထောက်ပံ့မှုကို ဖွင့်ပေးသည်။ Statement Link?"
+
+msgid "Reset To Default"
+msgstr "မူလသတ်မှတ်ချက် သို့ ပြန်သတ်မှတ်ရန်"
+
+msgid "Do you want to put this widget as link?"
+msgstr "ဤ widget ကို လင့်ခ် အဖြစ် ထားမလား?"
+
+msgid "You can place \"#add-aacc-link\" as link"
+msgstr "\"#add-aacc-link\" ကို လင့်ခ် အဖြစ် ထားနိုင်ပါသည်"
+
+msgid ""
+"if you enable this option, your floating widget will be hidden and footer "
+"link option will be enabled though you need to add the link."
+msgstr ""
+"ဤရွေးချယ်မှုကို ဖွင့်ပါက သင့် Floating widgetကို ဝှက်ထားမည်이며 Footer လင့်ခ် "
+"ရွေးချယ်မှုကို ဖွင့်ပေးမည်ဖြစ်သော်လည်း လင့်ခ်ကို သင်တင်ဖို့ လိုအပ်ပါသည်။"
+
+msgid ""
+"This is the default and most widely used design of the accessibility widget "
+"– tried, tested, and reliable across all devices."
+msgstr ""
+"ဤအရာသည် အဝင်လမ်း widget ၏ မူလာဒီဇိုင်းဖြစ်ပြီး ကိရိယာ အမျိုးမျိုးတွင် "
+"စမ်းသပ်ပြီး ယုံကြည်ရ စိတ်ချရသည့် အများဆုံး အသုံးပြုနေသော ဒီဇိုင်း ဖြစ်သည်။"
+
+msgid ""
+"A modernized version of the default design - visually polished, "
+"stylistically refined."
+msgstr ""
+"မူလာဒီဇိုင်း၏ ခေတ်ရေ စိုက်ထားသော ဗားရှင်းဖြစ်ပြီး မြင်ကွင်းအရ "
+"ပိုမိုပြေပြစ်ကာ စတိုင် အရ ပြန်လည် ပြုပြင်မွမ်းမံထားပါသည်။"
+
+msgid ""
+"Designed specifically for mobile - similar to the default but optimized for "
+"smaller screens and touch-friendly interaction."
+msgstr ""
+"မိုဘိုင်းအတွက် အထူး ထုတ်လုပ်ထားပြီး မူလာဒီဇိုင်းနှင့် ဆင်တူသော်လည်း "
+"သေးငယ်သော မျက်နှာပြင်များနှင့် လက်ထိ အပြန်အလှန်များအတွက် ချိန်ညှိ "
+"ပြုပြင်ထားသည်။"
+
+msgid "Floating Widget Position"
+msgstr "Floating Widget တည်နေရာ"
+
+msgid "Floating Widget Padding"
+msgstr "Floating Widget အနားနေရာ (Padding)"
+
+msgid "Floating Widget Size"
+msgstr "Floating Widget အရွယ်အစား"
+
+msgid "Accessibility Widget Color Schema"
+msgstr "အဝင်လမ်း Widget အရောင် စနစ်"
+
+msgid "Widget Icon"
+msgstr "Widget အိုင်ကွန်"
+
+msgid "Choose Widget Icon"
+msgstr "Widget အိုင်ကွန်ကို ရွေးချယ်ပါ"
+
+msgid "Floating Widget Icon Color"
+msgstr "Floating Widget အိုင်ကွန် အရောင်"
+
+msgid "Choose Widget Outer Color"
+msgstr "Widget အပြင်ဘက် အရောင်ကို ရွေးချယ်ပါ"
+
+msgid "Choose Widget Inner Color"
+msgstr "Widget အတွင်းဘက် အရောင်ကို ရွေးချယ်ပါ"
+
+msgid "Blind"
+msgstr "မျက်မမြင်"
+
+msgid "Elderly"
+msgstr "သူရွယ်ကြီး"
+
+msgid "Motor Impaired"
+msgstr "လှုပ်ရှားမှု ချို့တဲ့မှု"
+
+msgid "Dyslexia"
+msgstr "စာဖတ်ခက်ခဲမှု (Dyslexia)"
+
+msgid "Cognitive and Learning"
+msgstr "အာရုံနှင့် သင်ယူမှု"
+
+msgid "ADHD"
+msgstr "ADHD"
+
+msgid "Cancel"
+msgstr "ပယ်ဖျက်ရန်"
+
+msgid "7 days Free Trial"
+msgstr "၇ ရက် အခမဲ့ စမ်းသပ်ခွင့်"
+
+msgid "Year"
+msgstr "နှစ်"
+
+msgid "vs Monthly"
+msgstr "နှင့် လစဉ်"
+
+msgid "Access to all core accessibility tools included in the widget"
+msgstr ""
+"widget တွင် ပါဝင်သော အဓိက အဝင်လမ်း ကိရိယာများအားလုံးသို့ ဝင်ရောက်နိုင်မှု"
+
+msgid "Basic customization options for layout and appearance"
+msgstr "အပြင်အဆင်နှင့် ပုံစံအတွက် အခြေခံ စိတ်ကြိုက် ပြင်ဆင် ရွေးချယ်မှုများ"
+
+msgid "Enable or disable the widget as needed"
+msgstr "လိုအပ်သလို widget ကို ဖွင့်/ပိတ်နိုင်သည်"
+
+msgid "Includes all features from the Startup Plan"
+msgstr "စတင်အစီအစဉ်၏ အင်္ဂါရပ်များ အားလုံး ပါဝင်သည်"
+
+msgid "Extended widget customization options including layout and branding"
+msgstr ""
+"အပြင်အဆင်နှင့် အမှတ်တံဆိပ် ပါဝင်သည့် widget စိတ်ကြိုက်ပြင်ဆင်မှု "
+"ရွေးချယ်စရာများ အကျယ်ပြန့်"
+
+msgid "Option to display accessibility widget link in website footer"
+msgstr "ဝက်ဘ်ဆိုဒ် အောက်ခြေတွင် အဝင်လမ်း widget လင့်ခ် ပြသရန် ရွေးချယ်မှု"
+
+msgid "Enable readable fonts, reading mask, and title highlighting"
+msgstr ""
+"ဖတ်နိုင်အောင် ဖောင့်များ၊ ဖတ်ရှု မတ်စ်နှင့် ခေါင်းစဉ် အထူးပြုခြင်းများကို "
+"ဖွင့်ပါ"
+
+msgid "Customize the widget color scheme to match your brand identity"
+msgstr ""
+"သင်၏ အမှတ်တံဆိပ် အသံအရောင်နှင့် ကိုက်ညီရန် widget အရောင် စနစ်ကို စိတ်ကြိုက် "
+"ပြင်ဆင်ပါ"
+
+msgid "Includes all features from the Growth Plan"
+msgstr "တိုးတက်မှု အစီအစဉ်၏ အင်္ဂါရပ်များ အားလုံး ပါဝင်သည်"
+
+msgid "Fully customizable widget with advanced control options"
+msgstr ""
+"အဆင့်မြင့် ထိန်းချုပ်မှု ရွေးချယ်မှုများဖြင့် အပြည့်အဝ စိတ်ကြိုက် "
+"ပြင်ဆင်နိုင်သော widget"
+
+msgid "Enable or disable media elements like audio, video, and GIFs"
+msgstr ""
+"အသံ၊ ဗီဒီယို၊ GIF များကဲ့သို့သော မီဒီယာ အချက်အလက်များကို ဖွင့်/ပိတ်နိုင်သည်"
+
+msgid "Personalized accessibility profiles for user-specific needs"
+msgstr ""
+"အသုံးပြုသူတစ်ဦးချင်း လိုအပ်ချက်များအတွက် ကိုယ်ပိုင် အဝင်လမ်း ပရိုဖိုင်များ"
+
+msgid "Priority chat support during business hours"
+msgstr "လုပ်ငန်းချိန်အတွင်း ဦးစားပေး စကားပြော ထောက်ပံ့မှု"
+
+msgid "Includes all features from the Scale Plan"
+msgstr "Scale အစီအစဉ်၏ အင်္ဂါရပ်များ အားလုံး ပါဝင်သည်"
+
+msgid "Customize the widget launch icon and apply your own branding"
+msgstr ""
+"widget မိတ်ဖွင့် အိုင်ကွန်ကို စိတ်ကြိုက် ပြင်ဆင်ပြီး ကိုယ်ပိုင် "
+"အမှတ်တံဆိပ်ကို အသုံးချပါ"
+
+msgid "Remove default widget branding for a fully white-labeled experience"
+msgstr ""
+"အပြည့်အဝ White-label အတွေ့အကြုံအတွက် မူလာ widget အမှတ်တံဆိပ်ကို ဖယ်ရှားပါ"
+
+msgid "Add a custom accessibility statement or external statement link"
+msgstr "စိတ်ကြိုက် အဝင်လမ်း ကြေညာချက် သို့မဟုတ် ပြင်ပ ကြေညာချက် လင့်ခ် ထည့်ပါ"
+
+msgid "Prioritize and sort languages based on your customer base"
+msgstr "သင်၏ ဖောက်သည်အုပ်စုအပေါ် မူတည်၍ ဘာသာစကားများကို ဦး列ပေးပြီး စီစဉ်ပါ"
+
+msgid "Dedicated account manager for priority onboarding and support"
+msgstr ""
+"ဦးစားပေး Onboarding နှင့် ထောက်ပံ့မှုအတွက် တာဝန်ပေးထားသော အကောင့် မန်နေဂျာ"
+
+msgid "Language Sorting"
+msgstr "ဘာသာစကား အစီအစဉ် စီစဉ်မှု"
+
+msgid "Established Plan"
+msgstr "Established Plan"
+
+msgid "Mobile view Design"
+msgstr "မိုဘိုင်း မြင်ကွင်း ဒီဇိုင်း"
+
+msgid ""
+"Enables multilingual support based on user language preferences or settings."
+msgstr ""
+"အသုံးပြုသူ ဘာသာစကားနှစ်သက်မှု သို့မဟုတ် ဆက်တင် အပေါ် မူတည်၍ ဘာသာစကားများ "
+"မျိုးစုံ ထောက်ပံ့မှုကို ဖွင့်ပေးသည်။"
+
+msgid "Statement Link?"
+msgstr "ကြေညာချက် လင့်ခ်?"
+
+msgid ""
+"Enlarges or reduces content size without affecting layout, helping users "
+"with low vision."
+msgstr ""
+"အပြင်အဆင် မပြောင်းဘဲ အကြောင်းအရာ အရွယ်အစားကို ချဲ့/လျှော့နိုင်ပြီး "
+"မျက်စိအာရုံနည်းသူများအတွက် ကူညီပေးသည်။"
+
+msgid "You can place <strong>%s</strong> as link"
+msgstr "<strong>%s</strong> ကို လင့်ခ် အဖြစ် ထားနိုင်ပါသည်"
+
+msgid "Established"
+msgstr "Established"
+
+msgid "Enter your statement page link here..."
+msgstr "သင့် ကြေညာချက် စာမျက်နှာ လင့်ခ်ကို ယင်းနေရာတွင် ဖြည့်သွင်းပါ..."
+
+msgid "Try Accessibility Assistant for free and instantly boost accessibility"
+msgstr ""
+"အသုံးပြုနိုင်မှုကို ချက်ချင်းတိုးတက်စေရန် Accessibility Assistant ကို အခမဲ့ "
+"စမ်းသပ်အသုံးပြုပါ"
+
+msgid "Free"
+msgstr "Free"
+
+msgid "Standard support via email."
+msgstr "စံနှုန်းအထောက်အပံ့ကို အီးမေးလ်မှတစ်ဆင့် ပေးအပ်ပါသည်။"
+
+msgid ""
+"Please upgrade your plan to continue accessing premium accessibility "
+"features."
+msgstr ""
+"အဆင့်မြင့် အသုံးပြုနိုင်မှု အင်္ဂါရပ်များကို ဆက်လက် အသုံးပြုနိုင်ရန် "
+"သင့်အစီအစဉ်ကို အပ်ဂရိတ်လုပ်ပါ။"
+
+msgid ""
+"If you are on the Free plan, you can reach our support team by sending an "
+"email to"
+msgstr ""
+"သင်သည် အခမဲ့ အစီအစဉ်ကို အသုံးပြုနေပါက အောက်ပါ အီးမေးလ်သို့ စာပို့၍ "
+"ကျွန်ုပ်တို့၏ အထောက်အပံ့အဖွဲ့နှင့် ဆက်သွယ်နိုင်ပါသည်"
+
+msgid "How to contact support if you are on the Free plan"
+msgstr "အခမဲ့ အစီအစဉ်တွင်ရှိသော် အထောက်အပံ့နှင့် မည်သို့ ဆက်သွယ်မည်"
+
+msgid "Upgrade Plan"
+msgstr "အစီအစဉ်ကို အပ်ဂရိတ်လုပ်ရန်"
+
+msgid ""
+"You're on the Free plan! Unlock powerful accessibility tools by upgrading "
+"today."
+msgstr ""
+"သင်သည် အခမဲ့ အစီအစဉ်တွင် ရှိပါသည်! ယနေ့ အပ်ဂရိတ်လုပ်၍ အားကောင်းသော "
+"အသုံးပြုနိုင်မှု ကိရိယာများကို ဖွင့်သုံးပါ။"
+
+msgid ""
+"You're on a Growth plan! Unlock even more features and customization options"
+" by upgrading today."
+msgstr ""
+"သင်သည် Growth အစီအစဉ်တွင် ရှိပါသည်! ယနေ့ အပ်ဂရိတ်လုပ်၍ အင်္ဂါရပ်များနှင့် "
+"မိမိလိုသလို ပြင်ဆင်နိုင်မှုများ ကို ပိုမို ဖွင့်သုံးပါ။"
+
+msgid ""
+"You're on a Scale plan! Unlock even more powerful features and tools by "
+"upgrading today."
+msgstr ""
+"သင်သည် Scale အစီအစဉ်တွင် ရှိပါသည်! ယနေ့ အပ်ဂရိတ်လုပ်၍ ပိုမို အားကောင်းသော "
+"အင်္ဂါရပ်များနှင့် ကိရိယာများကို ဖွင့်သုံးပါ။"
+
+msgid ""
+"You're on the Premium plan! Enjoy priority support and exclusive advanced "
+"accessibility features by upgrading today."
+msgstr ""
+"သင်သည် Premium အစီအစဉ်တွင် ရှိပါသည်! ယနေ့ အပ်ဂရိတ်လုပ်၍ ဦးစားပေး "
+"အထောက်အပံ့နှင့် အထူးသီးသန့် အဆင့်မြင့် အသုံးပြုနိုင်မှု အင်္ဂါရပ်များကို "
+"စရိုက်ခံပါ။"
+
+msgid ""
+"You're on the Established plan! You already have access to our top-tier "
+"features and tools."
+msgstr ""
+"သင်သည် Established အစီအစဉ်တွင် ရှိပါသည်! ကျွန်ုပ်တို့၏ အမြင့်ဆုံး "
+"အင်္ဂါရပ်များနှင့် ကိရိယာများကို ရှိပြီးသား အတွက်အသုံးပြုနိုင်ပါသည်။"
+
+msgid "<b>%s</b> / Year."
+msgstr "<b>%s</b> / Year."
+
+msgid "Save <b>%s</b> vs Monthly!"
+msgstr "Save <b>%s</b> vs Monthly!"
+
+msgid ""
+"Start by picking the monthly plan that suits your needs. Each plan offers "
+"different features and customization options. The plan you choose will "
+"determine which features you can access in the widget. Additionally, enjoy a"
+" free trial for 7-days to explore all the features and enhance your store's "
+"accessibility."
+msgstr ""
+"စတင်ရန် သင့်လိုအပ်ချက်များနှင့် ကိုက်ညီသည့် လစဉ် အစီအစဉ်ကို ရွေးချယ်ပါ။ "
+"အစီအစဉ်တိုင်းတွင် နှိုင်းယှဉ်ကွာခြားသည့် အင်္ဂါရပ်များနှင့် "
+"ပြင်ဆင်စိတ်ကြိုက်ရွေးချယ်နိုင်မှုများ ပါဝင်သည်။ သင်ရွေးချယ်သည့် အစီအစဉ်က "
+"ဝစ်ဂျက်အတွင်း မည်သည့် အင်္ဂါရပ်များကို သင် အသုံးပြုနိုင်မည်ကို "
+"ဆုံးဖြတ်ပေးသည်။ ထို့အပြင် အင်္ဂါရပ်အားလုံးကို ထူးထူးခြားခြား စမ်းစစ် "
+"ယုံကြည်နိုင်ရန် ရက် ၇ အခမဲ့ စမ်းသပ်ခွင့်ကို ခံစားလိုက်ပါ။"
+
+msgid "Try"
+msgstr "စမ်းကြည့်ရန်"
+
+msgid "for free and instantly boost accessibility"
+msgstr "အခမဲ့ဖြင့် ချက်ချင်း အသုံးပြုနိုင်မှုကို တိုးတက်စေပါ"
+
+msgid "How to enable the Free plan"
+msgstr "အခမဲ့ အစီအစဉ်ကို မည်သို့ ဖွင့်အသုံးပြုမည်"
+
+msgid ""
+"To enable the Free plan, go to the Plan page and click on the Free button. "
+"Once clicked, a form will appear. Fill in all the required details, and the "
+"widget will automatically be displayed on the front end."
+msgstr ""
+"အခမဲ့ အစီအစဉ်ကို ဖွင့်အသုံးပြုရန် Plan စာမျက်နှာသို့ သွားပြီး Free "
+"ခလုတ္ကိုနှိပ်ပါ။ နှိပ်သောနှစ်ချက်တွင် ဖောင် တစ်ခု ပေါ်လာမည်ဖြစ်ပြီး "
+"လိုအပ်သောအချက်အလက်များကို ပြည့်စုံစွာ ဖြည့်သွင်းပါ။ ထို့နောက် ဝစ်ဂျက်သည် "
+"အင့်ဒ်ယူဇာပန်းတောင်းတွင် အလိုအလျောက် ပေါ်လာပါမည်။"
+
+msgid "Accessibility Scanner"
+msgstr "အသုံးပြုနိုင်မှု စကင်နာ"
+
+msgid "Check Accessibility Free"
+msgstr "အသုံးပြုနိုင်မှုကို အခမဲ့ စစ်ဆေးပါ"
+
+msgid "Scan Your site"
+msgstr "သင့်ဆိုက်ကို စကင်လုပ်ပါ"
+
+msgid "Accessibility Score"
+msgstr "အသုံးပြုနိုင်မှု အမှတ်"
+
+msgid "Compliant"
+msgstr "လိုက်နာသည်"
+
+msgid "Automated Accessibility score has limitations"
+msgstr ""
+"အလိုအလျောက် သတ်မှတ်သော အသုံးပြုနိုင်မှု အမှတ်တွင် ကန့်သတ်ချက်များ ရှိပါသည်"
+
+msgid "Failed Checks"
+msgstr "မအောင်မြင်သော စစ်ဆေးမှုများ"
+
+msgid "Compliant under WCAG 2.0, 2.1 & 2.2"
+msgstr "WCAG 2.0၊ 2.1 နှင့် 2.2 အောက်တွင် လိုက်နာသည်"
+
+msgid "Categories detailed information"
+msgstr "အမျိုးအစားများအလိုက် အသေးစိတ် သတင်းအချက်အလက်"
+
+msgid "Not Applicable or It May Require Manual Audit"
+msgstr "မသက်ဆိုင်ပါ သို့မဟုတ် ကိုယ်တိုင် စစ်ဆေးရန် လိုအပ်နိုင်သည်"
+
+msgid "One Click to Make Your Website Accessible Today"
+msgstr "ယနေ့ သင့်ဝဘ်ဆိုဒ်ကို အသုံးပြုနိုင်ရန် နှိပ်ချက်တစ်ချက်သာလိုအပ်သည်"
+
+msgid "Start My Compliance Plan"
+msgstr "ကျွန်ုပ်၏ လိုက်နာမှု အစီအစဉ် စတင်ရန်"
+
+msgid "Go Beyond Automation with Expert Audits"
+msgstr "ကျွမ်းကျင်သူ စစ်ဆေးမှုများဖြင့် အလိုအလျောက်လုပ်ငန်းစဉ်ကို ကျော်လွန်ပါ"
+
+msgid ""
+"Automated scans can identify many accessibility issues, but they can’t "
+"capture every WCAG 2.1 and 2.2 requirement. Our expert manual audits close "
+"these gaps by providing in-depth reviews, actionable insights, and tailored "
+"remediation recommendations."
+msgstr ""
+"အလိုအလျောက် စကင်လုပ်ခြင်းဖြင့် အသုံးပြုနိုင်မှု ပြဿနာများ အများအပြားကို "
+"ခွဲခြားနိုင်သော်လည်း WCAG 2.1 နှင့် 2.2 ၏ လိုအပ်ချက်အားလုံးကို "
+"မဖမ်းဆောင်နိုင်ပါ။ ကျွန်ုပ်တို့၏ ကျွမ်းကျင်သူများက ကိုယ်တိုင် ပြုလုပ်သော "
+"စစ်ဆေးမှုများသည် နက်နက်ရှိုင်းရှိုင်း ပြန်လည်ပြုံးသုံးခြင်းများ၊ "
+"လက်လှမ်းမီလုပ်ဆောင်နိုင်သော အမြင်များ နှင့် လိုသည့်ပုံစံအတိုင်း "
+"ပြုပြင်ညွှန်ကြားချက်များ ပေးခြင်းတို့ဖြင့် ဤပါလ်ဧာများကို ဖြည့်ဆည်းပေးပါသည်။"
+
+msgid "Get a Detailed Expert Audit Report"
+msgstr "အသေးစိတ် ကျွမ်းကျင်သူ စစ်ဆေးရေး အစီရင်ခံစာ ရယူရန်"
+
+msgid "Detailed information by category"
+msgstr "အမျိုးအစားအလိုက် အသေးစိတ် သတင်းအချက်အလက်"
+
+msgid "Free Accessibility Check"
+msgstr "အခမဲ့ အသုံးပြုနိုင်မှု စစ်ဆေးမှု"
+
+msgid ""
+"Unlock insights and free access to our accessibility plugin by submitting "
+"your details below."
+msgstr ""
+"အောက်တွင် သင့်အသေးစိတ်အချက်အလက်များကို တင်သွင်းခြင်းဖြင့် ကျွန်ုပ်တို့၏ "
+"အဝင်လမ်းပလပ်အင်အား အခမဲ့အသုံးပြုခွင့်နှင့် ဗဟုသုတအမြင်များကို ရယူပါ။"
+
+msgid ""
+"The free widget is only available for use on the specific website URL you "
+"provided."
+msgstr ""
+"အခမဲ့ ဝစ်ဂျက်ကို သင်ပေးထားသော သီးသန့် ဝဘ်ဆိုဒ် URL တွင်သာ "
+"အသုံးပြုနိုင်ပါသည်။"
+
+msgid "Verify your email"
+msgstr "အီးမေးလ်ကို အတည်ပြုပါ"
+
+msgid "Enter the 6-digit OTP sent to your email address."
+msgstr "သင့်အီးမေးလ်လိပ်စာသို့ ပေးပို့ထားသော OTP ၆ လုံးကို ထည့်ပါ။"
+
+msgid "Submit"
+msgstr "တင်သွင်းပါ"
+
+msgid "Verify"
+msgstr "အတည်ပြုပါ"
+
+msgid "Didn't receive the code?"
+msgstr "ကုဒ် မရရှိဘူးလား?"
+
+msgid "Resend OTP"
+msgstr "OTP ကို ပြန်ပို့ပါ"
+
+msgid "Already Registered"
+msgstr "ပြီးသား စာရင်းသွင်းထားပြီး"
+
+msgid "The email or phone number you entered is already in use."
+msgstr ""
+"သင်ထည့်သွင်းထားသော အီးမေးလ် သို့မဟုတ် ဖုန်းနံပါတ်သည် အပြီးအသုံးပြုထားပြီး "
+"ဖြစ်သည်။"
+
+msgid "Close"
+msgstr "ပိတ်ပါ"
+
+msgid "Your Name"
+msgstr "သင့်အမည်"
+
+msgid "Your Email"
+msgstr "သင့်အီးမေးလ်"
+
+msgid "Your Mobile Number"
+msgstr "သင့်မိုဘိုင်းနံပါတ်"
+
+msgid "Your Website URL"
+msgstr "သင့်ဝဘ်ဆိုဒ် URL"
+
+msgid "Enter OTP"
+msgstr "OTP ထည့်ပါ"
+
+msgid "vs Monthly!"
+msgstr "လစဉ်နှင့် နှိုင်းယှဉ်!"
+
+msgid "Filter Content"
+msgstr "အကြောင်းအရာကို စစ်ထုတ်ပါ"
+
+msgid ""
+"Quick navigation tool showing all Headings, Landmarks, and Links in one "
+"place."
+msgstr ""
+"ခေါင်းစဉ်များ၊ လမ်းညွှန်အမှတ်များနှင့် လင့်များအားလုံးကို တစ်နေရာတည်းတွင် "
+"ပြသပေးသော မြန်ဆန်လမ်းညွှန်ကိရိယာ။"
+
+msgid "Want to remove branding for free?"
+msgstr "Branding ကို အခမဲ့ ဖယ်ရှားလိုပါသလား?"
+
+msgid "Start a 7-Day Free Trial"
+msgstr "၇ ရက် အခမဲ့ စမ်းသပ်မှု စတင်ပါ"
+
+msgid "Need help or want to remove branding?"
+msgstr "အကူအညီလိုပါသလား သို့မဟုတ် Branding ကို ဖယ်ရှားလိုပါသလား?"
+
+msgid "Start Free Trial"
+msgstr "အခမဲ့ စမ်းသပ်မှု စတင်ပါ"
+
+msgid "No relevant data is available for the specified range"
+msgstr "ဖော်ညွှန်းထားသော ကာလအတွင်း သက်ဆိုင်ရာဒေတာ မရှိပါ"
+
+msgid "Events Clicked"
+msgstr "နှိပ်ခတ်ခဲ့သော အဖြစ်အပျက်များ"
+
+msgid "No Significant Most Features Usage Found"
+msgstr "အထင်ရှားသော အင်္ဂါရပ်အသုံးပြုမှု မတွေ့ရှိပါ"
+
+msgid ""
+"To ensure your site is accessible and user-friendly, add an Accessibility "
+"Assistance link to your footer menu:"
+msgstr ""
+"သင့်ဆိုဒ်ကို အသုံးပြုနိုင်ရေးနှင့် အသုံးပြုရလွယ်ကူရေး အတွက် Footer မီနူးတွင်"
+" Accessibility Assistance လင့်ကို ထည့်ပါ:"
+
+msgid ""
+"Open your active theme’s <code>footer.php</code> or "
+"<code>functions.php</code> file (usually found in <code>/wp-"
+"content/themes/your-theme/</code>)."
+msgstr ""
+"သင့်အသုံးပြုနေသော theme ၏ <code>footer.php</code> သို့မဟုတ် "
+"<code>functions.php</code> ဖိုင်ကို ဖွင့်ပါ (<code>/wp-content/themes/your-"
+"theme/</code> တွင် ရှိလေ့ရှိသည်)။"
+
+msgid ""
+"Locate the place where you want to add the link (typically just before the "
+"closing <code>&lt;/footer&gt;</code> or <code>&lt;/body&gt;</code> tag)."
+msgstr ""
+"လင့်ကို ထည့်ချင်သော နေရာကို ရှာပါ (ပုံမှန်အားဖြင့် "
+"<code>&lt;/footer&gt;</code> သို့မဟုတ် <code>&lt;/body&gt;</code> "
+"ပိတ်တက်မတိုင်မီ)။"
+
+msgid "Add the following HTML code to insert the link:"
+msgstr "လင့် ထည့်ရန် အောက်ပါ HTML ကုဒ်ကို ထည့်ပါ:"
+
+msgid "Refresh your website to see the link appear in the footer."
+msgstr "ဝဘ်ဆိုဒ်ကို Refresh လုပ်ပြီး Footer တွင် လင့် ပေါ်လာခြင်းကို ကြည့်ပါ။"
+
+msgid ""
+"Note: It is recommended to use a child theme to prevent your changes from "
+"being lost during theme updates."
+msgstr ""
+"မှတ်ချက်- Theme ကို အပ်ဒိတ်လုပ်ရာတွင် ပြင်ဆင်မှုများ ပျောက်ကွယ်မနေစေရန် "
+"Child Theme ကို အသုံးပြုရန် အကြံပြုပါသည်။"
+
+msgid "If you need further assistance, please contact us at"
+msgstr "နောက်ထပ် အကူအညီ လိုအပ်ပါက ကျွန်ုပ်တို့ထံ ဆက်သွယ်ပါ -"
+
+msgid "Get Started: Activate Widget and Add Footer Link"
+msgstr "စတင်ရန်- ဝစ်ဂျက် ဖွင့်ပြီး Footer လင့် ထည့်ပါ"
+
+msgid "Navigate to Settings and switch on the Accessibility widget."
+msgstr "ဆက်တင်များသို့ သွားပြီး Accessibility ဝစ်ဂျက်ကို ဖွင့်ပါ။"
+
+msgid "How to Add an Accessibility Link to Your Footer"
+msgstr "Footer တွင် Accessibility လင့် ထည့်နည်း"
+
+msgid "Enable/"
+msgstr "ဖွင့်/"
+
+msgid ""
+"Enjoy a %1$s7-day free trial%2$s with access to the selected plan's "
+"features."
+msgstr ""
+"ရွေးချယ်ထားသော စီမံချက်၏ လုပ်ဆောင်ချက်များကို အသုံးပြုနိုင်သော %1$s၇ ရက် "
+"အခမဲ့ စမ်းသပ်မှု%2$s ကို ရယူပါ။"
+
+msgid ""
+"Get a %1$s15%% discount%2$s on a yearly subscription when you select the "
+"%1$sGrowth Plan.%2$s"
+msgstr ""
+"%1$sGrowth Plan%2$s ကို ရွေးချယ်ပါက နှစ်ပတ်လည် စာရင်းသွင်းမှုတွင် %1$s15%% "
+"လျှော့စျေး%2$s ရယူနိုင်ပါသည်။"
+
+msgid ""
+"Get a %1$s20%% discount%2$s on a yearly subscription when you select the "
+"%1$sScale Plan.%2$s"
+msgstr ""
+"%1$sScale Plan%2$s ကို ရွေးချယ်ပါက နှစ်ပတ်လည် စာရင်းသွင်းမှုတွင် %1$s20%% "
+"လျှော့စျေး%2$s ရယူနိုင်ပါသည်။"
+
+msgid ""
+"Get a %1$s25%% discount%2$s on a yearly subscription when you select the "
+"%1$sEstablished Plan.%2$s"
+msgstr ""
+"%1$sEstablished Plan%2$s ကို ရွေးချယ်ပါက နှစ်ပတ်လည် စာရင်းသွင်းမှုတွင် "
+"%1$s25%% လျှော့စျေး%2$s ရယူနိုင်ပါသည်။"
+
+msgid ""
+"Enjoy a %1$s7-day free trial%2$s with access to the selected plan's "
+"features:"
+msgstr ""
+"ရွေးချယ်ထားသော စီမံချက်၏ လုပ်ဆောင်ချက်များကို အသုံးပြုနိုင်သော %1$s၇ ရက် "
+"အခမဲ့ စမ်းသပ်မှု%2$s ကို ရယူပါ៖"
+
+msgid "Widget Title on Hover"
+msgstr "ဝစ်ဂျက်ကို မောက်စ်တင်ပါက ပြသမည့် ခေါင်းစဉ်"
+
+msgid "Disable Hover text on widget and widget Loader"
+msgstr "ဝစ်ဂျက်နှင့် ဝစ်ဂျက် Loading တွင် Hover စာသားကို ပိတ်ပါ"
+
+msgid "Verify Widget & Remove Branding"
+msgstr "ဝစ်ဂျက်ကို အတည်ပြုပြီး Branding ကို ဖယ်ရှားပါ"
+
+msgid ""
+"Once the accessibility widget’s functionality is verified, we’ll proceed to "
+"remove all branding for your white-label configuration."
+msgstr ""
+"Accessibility ဝစ်ဂျက်၏ လုပ်ဆောင်ချက်ကို အတည်ပြုပြီးနောက် သင့် white-label "
+"ပြင်ဆင်မှုအတွက် Branding အားလုံးကို ဖယ်ရှားသွားမည် ဖြစ်သည်။"
+
+msgid "Contact Us"
+msgstr "ကျွန်ုပ်တို့နှင့် ဆက်သွယ်ပါ"
+
+msgid ""
+"Open your active theme's <code>footer.php</code> or "
+"<code>functions.php</code> file (usually found in <code>/wp-"
+"content/themes/your-theme/</code>)."
+msgstr ""
+"Open your active theme's <code>footer.php</code> or "
+"<code>functions.php</code> file (usually found in <code>/wp-"
+"content/themes/your-theme/</code>)."
+
+msgid "Disable Hover Text"
+msgstr "Disable Hover Text"
+
+msgid "Search"
+msgstr "Search"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid "Save Rankings"
+msgstr "Save Rankings"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid "Rank"
+msgstr "Rank"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid ""
+"You're on the %s plan! Unlock powerful accessibility tools by upgrading "
+"today."
+msgstr ""
+"You're on the %s plan! Unlock powerful accessibility tools by upgrading "
+"today."
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid ""
+"You're on a %s plan! Unlock even more features and customization options by "
+"upgrading today."
+msgstr ""
+"You're on a %s plan! Unlock even more features and customization options by "
+"upgrading today."
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid ""
+"You're on the %s plan! Enjoy priority support and exclusive advanced "
+"accessibility features by upgrading today."
+msgstr ""
+"You're on the %s plan! Enjoy priority support and exclusive advanced "
+"accessibility features by upgrading today."
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid "Includes all features from the %s Plan"
+msgstr "Includes all features from the %s Plan"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid ""
+"Get a %1$s15%% discount%2$s on a yearly subscription when you select the "
+"%1$s%3$s Plan.%2$s"
+msgstr ""
+"Get a %1$s15%% discount%2$s on a yearly subscription when you select the "
+"%1$s%3$s Plan.%2$s"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid ""
+"Get a %1$s20%% discount%2$s on a yearly subscription when you select the "
+"%1$s%3$s Plan.%2$s"
+msgstr ""
+"Get a %1$s20%% discount%2$s on a yearly subscription when you select the "
+"%1$s%3$s Plan.%2$s"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid ""
+"Get a %1$s25%% discount%2$s on a yearly subscription when you select the "
+"%1$s%3$s Plan.%2$s"
+msgstr ""
+"Get a %1$s25%% discount%2$s on a yearly subscription when you select the "
+"%1$s%3$s Plan.%2$s"
+
+msgid "5 out of 5 stars"
+msgstr "5 out of 5 stars"
+
+msgid "ADHD should not be empty."
+msgstr "ADHD should not be empty."
+
+msgid "AI Easy LLMs.txt Generator"
+msgstr "AI Easy LLMs.txt Generator"
+
+msgid "AI Fit Finder"
+msgstr "AI Fit Finder"
+
+msgid "AI Fit Finder Size Recommender"
+msgstr "AI Fit Finder Size Recommender"
+
+msgid ""
+"Access quick and detailed answers across all categories, helping you "
+"understand your accessibility tools without confusion."
+msgstr ""
+"Access quick and detailed answers across all categories, helping you "
+"understand your accessibility tools without confusion."
+
+msgid "Accessibility Features Overview"
+msgstr "Accessibility Features Overview"
+
+msgid "Accessibility Fixes Applied"
+msgstr "Accessibility Fixes Applied"
+
+msgid "Accessibility Profiles"
+msgstr "Accessibility Profiles"
+
+msgid "Accessibility Scanner History"
+msgstr "Accessibility Scanner History"
+
+msgid "Accessibility Scanner Result"
+msgstr "Accessibility Scanner Result"
+
+msgid "Accessibility Usage Insights"
+msgstr "Accessibility Usage Insights"
+
+msgid "Activate App"
+msgstr "Activate App"
+
+msgid "Admin"
+msgstr "Admin"
+
+msgid "All Page"
+msgstr "All Page"
+
+msgid "Also Available On Other Platforms"
+msgstr "Also Available On Other Platforms"
+
+msgid "Analytics Overview"
+msgstr "Analytics Overview"
+
+msgid "Analytics overview"
+msgstr "Analytics overview"
+
+msgid "App Status"
+msgstr "App Status"
+
+msgid "Are plans feature-gated?"
+msgstr "Are plans feature-gated?"
+
+msgid "Automated scans can't catch everything. Get a full manual audit."
+msgstr "Automated scans can't catch everything. Get a full manual audit."
+
+msgid "Automated score has limitations"
+msgstr "Automated score has limitations"
+
+msgid ""
+"Automatic scans to ensure your store stays compliant with accessibility "
+"standards over time"
+msgstr ""
+"Automatic scans to ensure your store stays compliant with accessibility "
+"standards over time"
+
+msgid "Bargain App"
+msgstr "Bargain App"
+
+msgid "Bargain App by CartCoders"
+msgstr "Bargain App by CartCoders"
+
+msgid "Blind should not be empty."
+msgstr "Blind should not be empty."
+
+msgid "Can I use this with multilingual stores?"
+msgstr "Can I use this with multilingual stores?"
+
+msgid "Cancel should not be empty."
+msgstr "Cancel should not be empty."
+
+msgid "Chat With Us"
+msgstr "Chat With Us"
+
+msgid "Chat with our support team for quick help and instant guidance."
+msgstr "Chat with our support team for quick help and instant guidance."
+
+msgid "Cognitive and Learning should not be empty."
+msgstr "Cognitive and Learning should not be empty."
+
+msgid "Collect offers and increase conversions on product pages."
+msgstr "Collect offers and increase conversions on product pages."
+
+msgid "Completed"
+msgstr "Completed"
+
+msgid "Configure accessibility menu controls and behavior."
+msgstr "Configure accessibility menu controls and behavior."
+
+msgid "Contact Us."
+msgstr "ဆက်သွယ်ပါ"
+
+msgid "Contact us."
+msgstr "ဆက်သွယ်ပါ"
+
+msgid "Contrast should not be empty."
+msgstr "Contrast should not be empty."
+
+msgid "Control AI crawler access to low-value and sensitive pages."
+msgstr "Control AI crawler access to low-value and sensitive pages."
+
+msgid "Current Plan: %s"
+msgstr "Current Plan: %s"
+
+msgid "Cursor should not be empty."
+msgstr "Cursor should not be empty."
+
+msgid "Customize icon, position, and appearance settings."
+msgstr "Customize icon, position, and appearance settings."
+
+msgid "Daily"
+msgstr "Daily"
+
+msgid "Day Of Week"
+msgstr "Day Of Week"
+
+msgid "Default should not be empty."
+msgstr "Default should not be empty."
+
+msgid "Detailed Information By Category"
+msgstr "Detailed Information By Category"
+
+msgid "Disabled"
+msgstr "Disabled"
+
+msgid "Dyslexia should not be empty."
+msgstr "Dyslexia should not be empty."
+
+msgid "Elderly should not be empty."
+msgstr "Elderly should not be empty."
+
+msgid "Enable / Disable"
+msgstr "Enable / Disable"
+
+msgid "Enable or disable features that improve your website's accessibility."
+msgstr "Enable or disable features that improve your website's accessibility."
+
+msgid "Enable our plugin to see it visible on your website."
+msgstr "Enable our plugin to see it visible on your website."
+
+msgid "Enabled"
+msgstr "Enabled"
+
+msgid "FAQs"
+msgstr "FAQs"
+
+msgid "Feature Activity Highlights"
+msgstr "Feature Activity Highlights"
+
+msgid "Features & Functionality"
+msgstr "Features & Functionality"
+
+msgid "Filter Content should not be empty."
+msgstr "Filter Content should not be empty."
+
+msgid "Find your best fit with guided size recommendations."
+msgstr "Find your best fit with guided size recommendations."
+
+msgid "Free Plan"
+msgstr "Free Plan"
+
+msgid "Friday"
+msgstr "Friday"
+
+msgid "Get Expert Audit Report."
+msgstr "Get Expert Audit Report."
+
+msgid "Get Live Chat Support"
+msgstr "Get Live Chat Support"
+
+msgid "Gif Hide"
+msgstr "GIF ဝှက်ရန်"
+
+msgid "Go Beyond Automation With Expert Audits"
+msgstr "Go Beyond Automation With Expert Audits"
+
+msgid "Group Of Pages"
+msgstr "Group Of Pages"
+
+msgid "Have Questions Or Need Assistance? %s"
+msgstr "မေးခွန်းများရှိပါသလား၊ အကူအညီလိုအပ်ပါသလား? %s"
+
+msgid "Hello %s"
+msgstr "Hello %s"
+
+msgid "How do I get help if I face issues?"
+msgstr "How do I get help if I face issues?"
+
+msgid ""
+"It helps store owners offer a more accessible browsing experience with "
+"controls for text, contrast, navigation, media, and language support."
+msgstr ""
+"It helps store owners offer a more accessible browsing experience with "
+"controls for text, contrast, navigation, media, and language support."
+
+msgid "LLMs.txt Generator"
+msgstr "LLMs.txt Generator"
+
+msgid "Language Settings"
+msgstr "Language Settings"
+
+msgid "Last 30 Days"
+msgstr "Last 30 Days"
+
+msgid "Last 7 Days"
+msgstr "Last 7 Days"
+
+msgid "Last Month"
+msgstr "Last Month"
+
+msgid "Lawful Risk"
+msgstr "Lawful Risk"
+
+msgid "Limited Scan Notice"
+msgstr "Limited Scan Notice"
+
+msgid "Manage Features"
+msgstr "Manage Features"
+
+msgid "Monday"
+msgstr "Monday"
+
+msgid "Motor Impaired should not be empty."
+msgstr "Motor Impaired should not be empty."
+
+msgid "Multi-Language Support"
+msgstr "Multi-Language Support"
+
+msgid "Need Any Help?"
+msgstr "Need Any Help?"
+
+msgid "Next"
+msgstr "Next"
+
+msgid "No scan history found (or API response is empty)."
+msgstr "No scan history found (or API response is empty)."
+
+msgid "Not Sure Which Plan Fits Best?"
+msgstr "Not Sure Which Plan Fits Best?"
+
+msgid "One Click To Make Your Website Accessible Today"
+msgstr "One Click To Make Your Website Accessible Today"
+
+msgid ""
+"Only the first page of your website will be scanned. To request a full-site "
+"accessibility scan, please reach out to our team."
+msgstr ""
+"Only the first page of your website will be scanned. To request a full-site "
+"accessibility scan, please reach out to our team."
+
+msgid "Open"
+msgstr "Open"
+
+msgid ""
+"Our team can help you choose the right plan based on your store size, "
+"accessibility goals, and support needs."
+msgstr ""
+"Our team can help you choose the right plan based on your store size, "
+"accessibility goals, and support needs."
+
+msgid "Page URL"
+msgstr "Page URL"
+
+msgid "Platform & Integration"
+msgstr "Platform & Integration"
+
+msgid "Please enter a valid URL to scan."
+msgstr "Please enter a valid URL to scan."
+
+msgid "Prev"
+msgstr "Prev"
+
+msgid "Pro Plan"
+msgstr "Pro Plan"
+
+msgid "Quickstart"
+msgstr "Quickstart"
+
+msgid "Real Customer Questions"
+msgstr "Real Customer Questions"
+
+msgid "Recommended Apps"
+msgstr "Recommended Apps"
+
+msgid "Refresh"
+msgstr "Refresh"
+
+msgid "Report Date"
+msgstr "Report Date"
+
+msgid "Run scans and review accessibility findings."
+msgstr "Run scans and review accessibility findings."
+
+msgid "Saturday"
+msgstr "Saturday"
+
+msgid "Scan"
+msgstr "Scan"
+
+msgid "Scan Interval"
+msgstr "Scan Interval"
+
+msgid "Scan Queued"
+msgstr "Scan Queued"
+
+msgid "Scan Queued â Waiting To Startâ¦"
+msgstr "Scan Queued â Waiting To Startâ¦"
+
+msgid "Scan Scope"
+msgstr "Scan Scope"
+
+msgid "Scan To Check Compliance Of Accessibility"
+msgstr "Scan To Check Compliance Of Accessibility"
+
+msgid "Scanner Result"
+msgstr "Scanner Result"
+
+msgid "Schedule a Call"
+msgstr "Schedule a Call"
+
+msgid "Scheduled Scan"
+msgstr "Scheduled Scan"
+
+msgid "Search should not be empty."
+msgstr "Search should not be empty."
+
+msgid "Select Language"
+msgstr "Select Language"
+
+msgid "Set up translation visibility and language priorities."
+msgstr "Set up translation visibility and language priorities."
+
+msgid "Set wholesale rules and simplify B2B pricing."
+msgstr "Set wholesale rules and simplify B2B pricing."
+
+msgid "Shopify"
+msgstr "Shopify"
+
+msgid "Shopline"
+msgstr "Shopline"
+
+msgid "Showing"
+msgstr "Showing"
+
+msgid "Specific Page"
+msgstr "Specific Page"
+
+msgid "Start Live Chat"
+msgstr "Start Live Chat"
+
+msgid "Start with a %1$s7-day free trial%2$s to experience all features:"
+msgstr "Start with a %1$s7-day free trial%2$s to experience all features:"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Sunday"
+msgstr "Sunday"
+
+msgid "Support & Partnership"
+msgstr "Support & Partnership"
+
+msgid "The site url you entered is already registered."
+msgstr "The site url you entered is already registered."
+
+msgid "This Month"
+msgstr "This Month"
+
+msgid "Thursday"
+msgstr "Thursday"
+
+msgid "Time Of Day"
+msgstr "Time Of Day"
+
+msgid "To Scan All Page Or Group Of Pages, Please"
+msgstr "To Scan All Page Or Group Of Pages, Please"
+
+msgid "Total Accessibility Scans"
+msgstr "Total Accessibility Scans"
+
+msgid "Tuesday"
+msgstr "Tuesday"
+
+msgid "Unable to render audit result."
+msgstr "Unable to render audit result."
+
+msgid "Upgrade your plan to enable these features."
+msgstr "Upgrade your plan to enable these features."
+
+msgid "Use this guide to quickly set up your Accessibility Assistant widget."
+msgstr "Use this guide to quickly set up your Accessibility Assistant widget."
+
+msgid "View Analytics"
+msgstr "View Analytics"
+
+msgid "View Result"
+msgstr "View Result"
+
+msgid "Virtual Keyboard should not be empty."
+msgstr "Virtual Keyboard should not be empty."
+
+msgid "Website screenshot"
+msgstr "Website screenshot"
+
+msgid "Wednesday"
+msgstr "Wednesday"
+
+msgid "Weekly"
+msgstr "Weekly"
+
+msgid "Welcome to: Accessibility Assistant"
+msgstr "Accessibility Assistant သို့ ကြိုဆိုပါသည်"
+
+msgid "What does this plugin help with?"
+msgstr "What does this plugin help with?"
+
+msgid "Wholesale App"
+msgstr "Wholesale App"
+
+msgid "Wholesale Price & B2B Solution"
+msgstr "Wholesale Price & B2B Solution"
+
+msgid "Widget Content / Appearance"
+msgstr "Widget Content / Appearance"
+
+msgid "Widget Engagements"
+msgstr "Widget Engagements"
+
+msgid "Wix"
+msgstr "Wix"
+
+msgid ""
+"Yes. Each plan unlocks additional controls and customization. Your current "
+"plan determines what appears as enabled in admin pages."
+msgstr ""
+"Yes. Each plan unlocks additional controls and customization. Your current "
+"plan determines what appears as enabled in admin pages."
+
+msgid ""
+"Yes. Higher plans support broad language coverage, language controls, and "
+"easier multilingual storefront accessibility."
+msgstr ""
+"Yes. Higher plans support broad language coverage, language controls, and "
+"easier multilingual storefront accessibility."
+
+msgid ""
+"You can reach the support team through the contact link in the footer. Paid "
+"plans include stronger support options based on tier."
+msgstr ""
+"You can reach the support team through the contact link in the footer. Paid "
+"plans include stronger support options based on tier."
+
+msgid "You have member access"
+msgstr "You have member access"
+
+msgid "Your scan is in the queue and will start soon."
+msgstr "Your scan is in the queue and will start soon."
+
+msgid "of"
+msgstr "of"
+
+msgid "records"
+msgstr "records"
+
+msgid "result"
+msgstr "result"
+
+msgid "warning sign"
+msgstr "warning sign"
+
+msgid "Chat With Our Support Team For Quick Help And Instant Guidance."
+msgstr "Chat With Our Support Team For Quick Help And Instant Guidance."
+
+msgid "Customize Icon, Position, And Appearance Settings."
+msgstr "Customize Icon, Position, And Appearance Settings."
+
+msgid "Enable Our Plugin To See It Visible On Your Website."
+msgstr "Enable Our Plugin To See It Visible On Your Website."
+
+msgid ""
+"Only The First Page Of Your Website Will Be Scanned. To Request A Full-Site "
+"Accessibility Scan, Please Reach Out To Our Team."
+msgstr ""
+"Only The First Page Of Your Website Will Be Scanned. To Request A Full-Site "
+"Accessibility Scan, Please Reach Out To Our Team."
+
+msgid "Sepcific Page"
+msgstr "Sepcific Page"
+
+msgid "Set Up Translation Visibility And Language Priorities."
+msgstr "Set Up Translation Visibility And Language Priorities."

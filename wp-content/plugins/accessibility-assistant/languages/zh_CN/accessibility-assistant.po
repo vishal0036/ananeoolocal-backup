@@ -1,0 +1,2834 @@
+# Copyright (C) 2025 CartCoder
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Accessibility Assistant 1.3.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/accessibility-assistant\n"
+"POT-Creation-Date: 2025-06-02T12:23:15+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <zh_CN@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: accessibility-assistant\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+msgid "Accessibility Assistant"
+msgstr "无障碍助手"
+
+#. Author of the plugin
+#: accessibility_assistant.php
+msgid "https://accessibility-assistant.cartcoders.com/"
+msgstr "https://accessibility-assistant.cartcoders.com/"
+
+#. Author URI of the plugin
+#: accessibility_assistant.php
+msgid ""
+"With Accessibility Assistant, blind and visually impaired people have the "
+"ease of access to become more independent and integration with the Digital "
+"world, which replicates their daily lives"
+msgstr "借助无障碍助手，盲人和视力障碍者可以轻松访问，变得更加独立，并融入数字世界，这复制了他们的日常生活"
+
+#: accessibility_assistant.php:194
+msgid "CartCoder"
+msgstr "CartCoder"
+
+#: admin/accessibility_assistant_admin.php:9
+#: admin/accessibility_assistant_admin.php:10
+msgid "https://cartcoders.com/"
+msgstr "https://cartcoders.com/"
+
+#: admin/accessibility_assistant_admin.php:20
+#: admin/accessibility_assistant_admin.php:21 admin/languages-listing.php:96
+#: admin/languages-listing.php:99
+msgid "Please uninstall this plugin and reinstall it."
+msgstr "请卸载此插件并重新安装。"
+
+#: admin/accessibility_assistant_admin.php:30
+#: admin/accessibility_assistant_admin.php:31
+msgid "Accessibility"
+msgstr "无障碍"
+
+#: admin/accessibility_assistant_admin.php:40
+#: admin/accessibility_assistant_admin.php:41 admin/plan-list.php:100
+#: admin/plan-list.php:103
+msgid "Languages"
+msgstr "语言"
+
+#: admin/accessibility_assistant_admin.php:50
+#: admin/accessibility_assistant_admin.php:51
+msgid "Edit Languages"
+msgstr "编辑语言"
+
+#: admin/accessibility_dashboard.php:499
+msgid "Plan"
+msgstr "计划"
+
+#: admin/accessibility_dashboard.php:502 admin/edit-language.php:477
+#: admin/languages-listing.php:89 admin/plan-list.php:93
+#: admin/user-guide.php:60
+msgid "User Guide"
+msgstr "用户指南"
+
+#: admin/accessibility_dashboard.php:510 admin/edit-language.php:483
+msgid "Accessibility Assistant Logo"
+msgstr "无障碍助手Logo"
+
+#: admin/accessibility_dashboard.php:510 admin/accessibility_dashboard.php:514
+#: admin/edit-language.php:483 admin/edit-language.php:486
+msgid "Accessibility by CartCoders"
+msgstr "CartCoders无障碍"
+
+#: admin/accessibility_dashboard.php:616 admin/user-guide.php:416
+msgid "pages"
+msgstr "页面"
+
+#: admin/accessibility_dashboard.php:626 admin/user-guide.php:424
+msgid "Settings"
+msgstr "设置"
+
+#: admin/accessibility_dashboard.php:636 admin/user-guide.php:432
+msgid "Widget Option"
+msgstr "小部件选项"
+
+#: admin/accessibility_dashboard.php:638
+msgid "Enable /Disable"
+msgstr "启用/禁用"
+
+#: admin/accessibility_dashboard.php:642
+#, php-format
+msgid "Do you want to put as link?"
+msgstr "您想要作为链接放置吗？"
+
+#: admin/accessibility_dashboard.php:651 admin/user-guide.php:466
+msgid "Accessibility Assistance"
+msgstr "无障碍协助"
+
+#: admin/accessibility_dashboard.php:655
+msgid "you can placed %s as link"
+msgstr "您可以将%s作为链接放置"
+
+#: admin/accessibility_dashboard.php:658 admin/user-guide.php:489
+#: admin/user-guide.php:490 admin/user-guide.php:536 admin/user-guide.php:547
+msgid "Choose Design"
+msgstr "选择设计"
+
+#: admin/accessibility_dashboard.php:661
+msgid "Default Design"
+msgstr "默认设计"
+
+#: admin/accessibility_dashboard.php:675 admin/user-guide.php:526
+msgid "Custom Design"
+msgstr "自定义设计"
+
+#: admin/accessibility_dashboard.php:679 admin/user-guide.php:484
+#: admin/user-guide.php:531
+msgid "Mobile View Design"
+msgstr "移动端视图设计"
+
+#: admin/accessibility_dashboard.php:683 admin/accessibility_dashboard.php:707
+msgid "Position"
+msgstr "位置"
+
+#: admin/accessibility_dashboard.php:686 admin/accessibility_dashboard.php:710
+msgid "Desktop Position"
+msgstr "桌面位置"
+
+#: admin/accessibility_dashboard.php:689 admin/accessibility_dashboard.php:713
+msgid "Top Left"
+msgstr "左上角"
+
+#: admin/accessibility_dashboard.php:692 admin/accessibility_dashboard.php:716
+#: admin/user-guide.php:487 admin/user-guide.php:534
+msgid "Top Right"
+msgstr "右上角"
+
+#: admin/accessibility_dashboard.php:695 admin/accessibility_dashboard.php:719
+#: admin/user-guide.php:545 admin/user-guide.php:570
+msgid "Middle Left"
+msgstr "中间左侧"
+
+#: admin/accessibility_dashboard.php:698 admin/accessibility_dashboard.php:722
+#: admin/user-guide.php:571
+msgid "Middle Right"
+msgstr "中间右侧"
+
+#: admin/accessibility_dashboard.php:703 admin/user-guide.php:542
+msgid "Bottom Left"
+msgstr "左下角"
+
+#: admin/accessibility_dashboard.php:727 admin/user-guide.php:553
+msgid "Bottom Right"
+msgstr "右下角"
+
+#: admin/accessibility_dashboard.php:739
+msgid "Mobile Position"
+msgstr "移动端位置"
+
+#: admin/accessibility_dashboard.php:750
+msgid "Padding"
+msgstr "内边距"
+
+#: admin/accessibility_dashboard.php:759 admin/edit-language.php:624
+#: admin/edit-language.php:625
+msgid "This will be only Works on Position for \"Bottom Left\" and \"Bottom Right\""
+msgstr "这仅适用于\"左下角\"和\"右下角\"位置"
+
+#: admin/accessibility_dashboard.php:767
+msgid "Enable/Disable Features"
+msgstr "启用/禁用功能"
+
+#: admin/accessibility_dashboard.php:775
+msgid "Keyboard Nav"
+msgstr "键盘导航"
+
+#: admin/accessibility_dashboard.php:783
+msgid "Cursor"
+msgstr "光标"
+
+#: admin/accessibility_dashboard.php:791 admin/edit-language.php:667
+#: admin/edit-language.php:668
+msgid "Saturation Modes"
+msgstr "饱和度模式"
+
+#: admin/accessibility_dashboard.php:799 admin/edit-language.php:680
+#: admin/edit-language.php:681
+msgid "Contrast"
+msgstr "对比度"
+
+#: admin/accessibility_dashboard.php:809
+msgid "Bigger Text"
+msgstr "放大文字"
+
+#: admin/accessibility_dashboard.php:819
+msgid "Highlight Links"
+msgstr "突出显示链接"
+
+#: admin/accessibility_dashboard.php:829
+msgid "Font Readability"
+msgstr "字体可读性"
+
+#: admin/accessibility_dashboard.php:839 admin/edit-language.php:720
+#: admin/edit-language.php:721
+msgid "Focus Mask"
+msgstr "聚焦蒙版"
+
+#: admin/accessibility_dashboard.php:849 admin/edit-language.php:724
+#: admin/edit-language.php:725
+msgid "Title Highlighting"
+msgstr "标题突出显示"
+
+#: admin/accessibility_dashboard.php:859 admin/edit-language.php:823
+#: admin/edit-language.php:824
+msgid "Text Enhancer"
+msgstr "文本增强器"
+
+#: admin/accessibility_dashboard.php:869 admin/edit-language.php:684
+#: admin/edit-language.php:685
+msgid "Image Alt Tooltip"
+msgstr "图片替代文本提示"
+
+#: admin/accessibility_dashboard.php:879 admin/edit-language.php:688
+#: admin/edit-language.php:689
+msgid "Stop Animation"
+msgstr "停止动画"
+
+#: admin/accessibility_dashboard.php:889 admin/edit-language.php:692
+#: admin/edit-language.php:693
+msgid "Word Spacing"
+msgstr "词间距"
+
+#: admin/accessibility_dashboard.php:899
+msgid "Letter Spacing"
+msgstr "字母间距"
+
+#: admin/accessibility_dashboard.php:909
+msgid "Line Height"
+msgstr "行高"
+
+#: admin/accessibility_dashboard.php:919 admin/edit-language.php:835
+#: admin/edit-language.php:836
+msgid "Alignment"
+msgstr "对齐方式"
+
+#: admin/accessibility_dashboard.php:929 admin/edit-language.php:728
+msgid "Image/Video Hide"
+msgstr "隐藏图片/视频"
+
+#: admin/accessibility_dashboard.php:939 admin/edit-language.php:733
+msgid "Text Speech"
+msgstr "文本朗读"
+
+#: admin/accessibility_dashboard.php:949 admin/edit-language.php:738
+msgid "Adjust Text Colors"
+msgstr "调整文本颜色"
+
+#: admin/accessibility_dashboard.php:959 admin/edit-language.php:748
+#: admin/edit-language.php:749
+msgid "Adjust Title Colors"
+msgstr "调整标题颜色"
+
+#: admin/accessibility_dashboard.php:969 admin/edit-language.php:753
+#: admin/edit-language.php:754
+msgid "Adjust Background Colors"
+msgstr "调整背景颜色"
+
+#: admin/accessibility_dashboard.php:979 admin/edit-language.php:758
+#: admin/edit-language.php:759
+msgid "Mute Sounds"
+msgstr "静音"
+
+#: admin/accessibility_dashboard.php:989 admin/edit-language.php:763
+#: admin/edit-language.php:764
+msgid "Content Scaling"
+msgstr "内容缩放"
+
+#: admin/accessibility_dashboard.php:999 admin/edit-language.php:768
+#: admin/edit-language.php:769
+msgid "GIF Hide"
+msgstr "隐藏GIF"
+
+#: admin/accessibility_dashboard.php:1009 admin/edit-language.php:773
+#: admin/edit-language.php:774
+msgid "Read Mode"
+msgstr "阅读模式"
+
+#: admin/accessibility_dashboard.php:1019 admin/edit-language.php:778
+#: admin/edit-language.php:779
+msgid "Useful Links"
+msgstr "有用链接"
+
+#: admin/accessibility_dashboard.php:1029 admin/edit-language.php:783
+msgid "Highlight Hover"
+msgstr "鼠标悬停突出显示"
+
+#: admin/accessibility_dashboard.php:1039
+msgid "Highlight Focus"
+msgstr "焦点突出显示"
+
+#: admin/accessibility_dashboard.php:1049 admin/edit-language.php:793
+#: admin/edit-language.php:794
+msgid "Big Black Cursor"
+msgstr "大黑色光标"
+
+#: admin/accessibility_dashboard.php:1059 admin/edit-language.php:798
+msgid "Profile Options"
+msgstr "配置文件选项"
+
+#: admin/accessibility_dashboard.php:1069 admin/edit-language.php:803
+msgid "Voice Navigation"
+msgstr "语音导航"
+
+#: admin/accessibility_dashboard.php:1080
+msgid "Talk & Type"
+msgstr "语音输入"
+
+#: admin/accessibility_dashboard.php:1085
+msgid "Color Blind Options"
+msgstr "色盲选项"
+
+#: admin/accessibility_dashboard.php:1091
+msgid "Color Schema"
+msgstr "配色方案"
+
+#: admin/accessibility_dashboard.php:1097
+msgid "Controller Background"
+msgstr "控制器背景"
+
+#: admin/accessibility_dashboard.php:1105 admin/edit-language.php:867
+#: admin/thanyou-popup.php:41
+msgid "Text and Layout Font"
+msgstr "文本和布局字体"
+
+#: admin/accessibility_dashboard.php:1117 admin/edit-language.php:877
+#: admin/languages-listing.php:271
+#, php-format
+msgid "Accent and Logo Elements"
+msgstr "强调色和Logo元素"
+
+#: admin/accessibility_dashboard.php:1118 admin/edit-language.php:878
+#: admin/languages-listing.php:272
+msgid "Save"
+msgstr "保存"
+
+#: admin/edit-language.php:20
+msgid "Have questions or need assistance? %s"
+msgstr "有疑问或需要帮助？%s"
+
+#: admin/edit-language.php:30
+msgid "Contact us"
+msgstr "联系我们"
+
+#: admin/edit-language.php:37
+msgid "Sorry, You can not update...."
+msgstr "抱歉，您无法更新...."
+
+#: admin/edit-language.php:44
+msgid "Keyboard should not be empty."
+msgstr "键盘不能为空。"
+
+#: admin/edit-language.php:51
+msgid "Big Cursor should not be empty."
+msgstr "大光标不能为空。"
+
+#: admin/edit-language.php:58
+msgid "Reading Guide Color should not be empty."
+msgstr "阅读指南颜色不能为空。"
+
+#: admin/edit-language.php:65
+msgid "High saturation should not be empty."
+msgstr "高饱和度不能为空。"
+
+#: admin/edit-language.php:72
+msgid "Low saturation should not be empty."
+msgstr "低饱和度不能为空。"
+
+#: admin/edit-language.php:79
+msgid "Desaturate should not be empty."
+msgstr "去饱和不能为空。"
+
+#: admin/edit-language.php:86
+msgid "Invert Colors should not be empty."
+msgstr "反转颜色不能为空。"
+
+#: admin/edit-language.php:93
+msgid "Dark Contrast should not be empty."
+msgstr "深色对比不能为空。"
+
+#: admin/edit-language.php:101
+msgid "Light Contrast should not be empty."
+msgstr "浅色对比不能为空。"
+
+#: admin/edit-language.php:108
+msgid "Bigger Text should not be empty."
+msgstr "放大文字不能为空。"
+
+#: admin/edit-language.php:115
+msgid "Highlight Links should not be empty."
+msgstr "突出显示链接不能为空。"
+
+#: admin/edit-language.php:122
+msgid "Word Spacing should not be empty."
+msgstr "词间距不能为空。"
+
+#: admin/edit-language.php:129
+msgid "Letter Spacing should not be empty."
+msgstr "字母间距不能为空。"
+
+#: admin/edit-language.php:136
+msgid "Line Height should not be empty."
+msgstr "行高不能为空。"
+
+#: admin/edit-language.php:143
+msgid "Left Alignment should not be empty."
+msgstr "左对齐不能为空。"
+
+#: admin/edit-language.php:150
+msgid "Alignment should not be empty."
+msgstr "对齐方式不能为空。"
+
+#: admin/edit-language.php:157
+msgid "Center should not be empty."
+msgstr "居中不能为空。"
+
+#: admin/edit-language.php:164
+msgid "Readable Fonts should not be empty."
+msgstr "可读字体不能为空。"
+
+#: admin/edit-language.php:171
+msgid "Reading Mask should not be empty."
+msgstr "阅读蒙版不能为空。"
+
+#: admin/edit-language.php:178
+msgid "Highlight Titles should not be empty."
+msgstr "标题突出显示不能为空。"
+
+#: admin/edit-language.php:185
+msgid "Text Enhancer should not be empty."
+msgstr "文本增强器不能为空。"
+
+#: admin/edit-language.php:192
+msgid "Image Alt Tooltip should not be empty."
+msgstr "图片替代文本提示不能为空。"
+
+#: admin/edit-language.php:199
+msgid "Text Colors should not be empty."
+msgstr "文本颜色不能为空。"
+
+#: admin/edit-language.php:213
+msgid "Title Colors should not be empty."
+msgstr "标题颜色不能为空。"
+
+#: admin/edit-language.php:220
+msgid "Background Colors should not be empty."
+msgstr "背景颜色不能为空。"
+
+#: admin/edit-language.php:227
+msgid "Mute Sounds should not be empty."
+msgstr "静音不能为空。"
+
+#: admin/edit-language.php:234
+msgid "Content Scaling should not be empty."
+msgstr "内容缩放不能为空。"
+
+#: admin/edit-language.php:241
+msgid "GIF Hide should not be empty."
+msgstr "隐藏GIF不能为空。"
+
+#: admin/edit-language.php:248
+msgid "Read Mode should not be empty."
+msgstr "阅读模式不能为空。"
+
+#: admin/edit-language.php:255
+msgid "Useful Links should not be empty."
+msgstr "有用链接不能为空。"
+
+#: admin/edit-language.php:262
+msgid "Highlight Hover should not be empty."
+msgstr "鼠标悬停突出显示不能为空。"
+
+#: admin/edit-language.php:269
+msgid "Highlight Focus should not be empty."
+msgstr "焦点突出显示不能为空。"
+
+#: admin/edit-language.php:276
+msgid "Big Black Cursor should not be empty."
+msgstr "大黑色光标不能为空。"
+
+#: admin/edit-language.php:283
+msgid "Profile Settings should not be empty."
+msgstr "配置文件设置不能为空。"
+
+#: admin/edit-language.php:290
+msgid "Voice Commands should not be empty."
+msgstr "语音命令不能为空。"
+
+#: admin/edit-language.php:297
+msgid "Talk and Type should not be empty."
+msgstr "语音输入不能为空。"
+
+#: admin/edit-language.php:304
+msgid "Color Blind should not be empty."
+msgstr "色盲不能为空。"
+
+#: admin/edit-language.php:311
+msgid "Image Hide should not be empty."
+msgstr "隐藏图片不能为空。"
+
+#: admin/edit-language.php:318
+msgid "Video Hide should not be empty."
+msgstr "隐藏视频不能为空。"
+
+#: admin/edit-language.php:325
+msgid "Stop Animation should not be empty."
+msgstr "停止动画不能为空。"
+
+#: admin/edit-language.php:332
+msgid "Text Speech should not be empty."
+msgstr "文本朗读不能为空。"
+
+#: admin/edit-language.php:339
+msgid "Accessibility Assistant should not be empty."
+msgstr "无障碍助手不能为空。"
+
+#: admin/edit-language.php:346
+msgid "Reset All should not be empty."
+msgstr "重置全部不能为空。"
+
+#: admin/edit-language.php:423 admin/edit-language.php:445
+#: admin/edit-language.php:450
+msgid "Statement should not be empty."
+msgstr "声明不能为空。"
+
+#: admin/edit-language.php:441
+msgid "Hide Interface should not be empty."
+msgstr "隐藏界面不能为空。"
+
+#: admin/edit-language.php:589
+msgid "Error!"
+msgstr "错误！"
+
+#: admin/edit-language.php:590
+msgid "Success!"
+msgstr "成功！"
+
+#: admin/edit-language.php:602
+#, php-format
+msgid "Language Controllers"
+msgstr "语言控制器"
+
+#: admin/edit-language.php:614
+msgid "Back"
+msgstr "返回"
+
+#: admin/edit-language.php:620
+msgid "Set %s Default Language"
+msgstr "设置%s为默认语言"
+
+#: admin/edit-language.php:628 admin/edit-language.php:629
+msgid "Show Language"
+msgstr "显示语言"
+
+#: admin/edit-language.php:632 admin/edit-language.php:633
+msgid "Navigation and Interaction Controllers"
+msgstr "导航和交互控制器"
+
+#: admin/edit-language.php:639
+msgid "Big Cursor"
+msgstr "大光标"
+
+#: admin/edit-language.php:643 admin/edit-language.php:644
+msgid "Reading Guide"
+msgstr "阅读指南"
+
+#: admin/edit-language.php:647 admin/edit-language.php:648
+msgid "Visual Customization Controllers"
+msgstr "视觉自定义控制器"
+
+#: admin/edit-language.php:651 admin/edit-language.php:652
+msgid "High Saturation"
+msgstr "高饱和度"
+
+#: admin/edit-language.php:655 admin/edit-language.php:656
+msgid "Low Saturation"
+msgstr "低饱和度"
+
+#: admin/edit-language.php:659 admin/edit-language.php:660
+msgid "Desaturate"
+msgstr "去饱和"
+
+#: admin/edit-language.php:663 admin/edit-language.php:664
+msgid "Invert Colors"
+msgstr "反转颜色"
+
+#: admin/edit-language.php:676
+msgid "Dark Contrast"
+msgstr "深色对比"
+
+#: admin/edit-language.php:696 admin/edit-language.php:697
+msgid "Light Contrast"
+msgstr "浅色对比"
+
+#: admin/edit-language.php:700 admin/edit-language.php:701
+msgid "Text Customization Controllers"
+msgstr "文本自定义控制器"
+
+#: admin/edit-language.php:704 admin/edit-language.php:705
+msgid "Left Alignment"
+msgstr "左对齐"
+
+#: admin/edit-language.php:708 admin/edit-language.php:709
+msgid "Right Alignment"
+msgstr "右对齐"
+
+#: admin/edit-language.php:712 admin/edit-language.php:713
+msgid "Center"
+msgstr "居中"
+
+#: admin/edit-language.php:716 admin/edit-language.php:717
+msgid "Readable Fonts"
+msgstr "可读字体"
+
+#: admin/edit-language.php:729
+msgid "Reading Mask"
+msgstr "阅读蒙版"
+
+#: admin/edit-language.php:734
+msgid "Highlight Titles"
+msgstr "标题突出显示"
+
+#: admin/edit-language.php:739
+msgid "Text Colors"
+msgstr "文本颜色"
+
+#: admin/edit-language.php:784
+msgid "Title Colors"
+msgstr "标题颜色"
+
+#: admin/edit-language.php:788 admin/edit-language.php:789
+msgid "Background Colors"
+msgstr "背景颜色"
+
+#: admin/edit-language.php:799
+msgid "Bigblack Cursor"
+msgstr "大黑色光标"
+
+#: admin/edit-language.php:804
+msgid "Profile Settings"
+msgstr "配置文件设置"
+
+#: admin/edit-language.php:811
+msgid "Talk And Type"
+msgstr "语音输入"
+
+#: admin/edit-language.php:815 admin/edit-language.php:816
+msgid "Color Blind"
+msgstr "色盲"
+
+#: admin/edit-language.php:819 admin/edit-language.php:820
+msgid "Media Control"
+msgstr "媒体控制"
+
+#: admin/edit-language.php:831
+msgid "Image Hide"
+msgstr "隐藏图片"
+
+#: admin/edit-language.php:843
+msgid "Video Hide"
+msgstr "隐藏视频"
+
+#: admin/edit-language.php:851 admin/edit-language.php:852
+msgid "Speech Support"
+msgstr "语音支持"
+
+#: admin/edit-language.php:855 admin/edit-language.php:856
+msgid "Utility Settings"
+msgstr "实用设置"
+
+#: admin/edit-language.php:859 admin/edit-language.php:860
+msgid "Reset all"
+msgstr "重置全部"
+
+#: admin/installation-popup.php:12
+msgid "Statement"
+msgstr "声明"
+
+#: admin/installation-popup.php:15
+msgid "Hide Interface"
+msgstr "隐藏界面"
+
+#: admin/installation-popup.php:16
+msgid "Welcome Banner Image"
+msgstr "欢迎横幅图片"
+
+#: admin/installation-popup.php:20
+msgid "Welcome to Accessibility by CartCoders"
+msgstr "欢迎使用CartCoders无障碍"
+
+#: admin/installation-popup.php:24
+#, php-format
+msgid ""
+"Thanks for choosing our app! We're here to help make your website accessible"
+" to everyone."
+msgstr "感谢您选择我们的应用！我们致力于帮助您的网站对所有人都无障碍。"
+
+#: admin/installation-popup.php:30
+msgid "Let's start by choosing a plan that fits your needs."
+msgstr "让我们先选择一个适合您需求的计划。"
+
+#. translators: %1$s: opening bold tag, %2$s: closing bold tag
+#: admin/installation-popup.php:34
+#, php-format
+msgid ""
+"Enjoy a %1$s5-day free trial%2$s with access to the selected plan's "
+"features:"
+msgstr "享受%1$s5天免费试用%2$s，可使用所选计划的功能："
+
+#. translators: %1$s: opening bold tag, %2$s: closing bold tag
+#: admin/installation-popup.php:37
+#, php-format
+msgid "We have an Exciting Offer for you:"
+msgstr "我们为您提供了一个激动人心的优惠："
+
+#: admin/installation-popup.php:43
+msgid ""
+"Get a %1$s29%% discount%2$s on a yearly subscription when you select the "
+"%1$sProfessional Plan.%2$s"
+msgstr "选择%1$s专业计划%2$s，年度订阅可享受%1$s29%%折扣%2$s。"
+
+#: admin/installation-popup.php:50 admin/thanyou-popup.php:53
+#, php-format
+msgid ""
+"Get a %1$s40%% discount%2$s on a yearly subscription when you select the "
+"%1$sPremium Plan.%2$s"
+msgstr "选择%1$s高级计划%2$s，年度订阅可享受%1$s40%%折扣%2$s。"
+
+#: admin/installation-popup.php:52 admin/thanyou-popup.php:55
+#: admin/user-guide.php:67 admin/user-guide.php:70
+msgid "Let's Go"
+msgstr "开始"
+
+#: admin/languages-listing.php:86
+msgid ""
+"If you need further assistance, please contact us at %1$s. You can also "
+"check our %2$s for more information."
+msgstr "如果您需要进一步的帮助，请通过%1$s联系我们。您也可以查看我们的%2$s了解更多信息。"
+
+#: admin/languages-listing.php:96 admin/plan-list.php:100
+#: admin/user-guide.php:67
+msgid "Usage Guide"
+msgstr "使用指南"
+
+#: admin/languages-listing.php:195
+msgid "CartCoders Logo"
+msgstr "CartCoders Logo"
+
+#: admin/languages-listing.php:202
+msgid "Pages"
+msgstr "页面"
+
+#: admin/languages-listing.php:203
+msgid "Manage Languages"
+msgstr "管理语言"
+
+#: admin/languages-listing.php:204
+msgid "Name"
+msgstr "名称"
+
+#: admin/languages-listing.php:205
+msgid "Code"
+msgstr "代码"
+
+#: admin/languages-listing.php:206
+msgid "Default"
+msgstr "默认"
+
+#. translators: %s: language name (e.g. English, French)
+#: admin/languages-listing.php:219
+#, php-format
+msgid "Visible"
+msgstr "可见"
+
+#: admin/languages-listing.php:230
+msgid "Action"
+msgstr "操作"
+
+#: admin/languages-listing.php:232
+msgid "%s language flag"
+msgstr "%s语言标志"
+
+#: admin/languages-listing.php:238
+msgid "Default language"
+msgstr "默认语言"
+
+#: admin/languages-listing.php:240
+msgid "Not default language"
+msgstr "非默认语言"
+
+#. translators: %s: language name (e.g. English, French)
+#: admin/languages-listing.php:249
+#, php-format
+msgid "Language visible"
+msgstr "语言可见"
+
+#: admin/plan-list.php:66 admin/user-guide.php:38
+msgid "Language hidden"
+msgstr "语言隐藏"
+
+#: admin/plan-list.php:210 admin/user-guide.php:205
+msgid "Edit %s language"
+msgstr "编辑%s语言"
+
+#: admin/plan-list.php:211 admin/user-guide.php:206
+msgid "You have admin access"
+msgstr "您拥有管理员权限"
+
+#: admin/plan-list.php:224 admin/plan-list.php:412 admin/plan-list.php:617
+#: admin/plan-list.php:798 admin/plan-list.php:978 admin/user-guide.php:219
+#: admin/user-guide.php:249 admin/user-guide.php:297 admin/user-guide.php:325
+#: admin/user-guide.php:354
+msgid "Yearly"
+msgstr "年度"
+
+#: admin/plan-list.php:225 admin/plan-list.php:799 admin/user-guide.php:220
+#: admin/user-guide.php:326
+msgid "Monthly"
+msgstr "月度"
+
+#: admin/plan-list.php:231 admin/user-guide.php:226
+msgid "5 days Free Trial"
+msgstr "5天免费试用"
+
+#: admin/plan-list.php:232 admin/plan-list.php:420 admin/user-guide.php:227
+#: admin/user-guide.php:257
+msgid "Professional"
+msgstr "专业版"
+
+#: admin/plan-list.php:235 admin/plan-list.php:423 admin/plan-list.php:628
+#: admin/plan-list.php:809 admin/plan-list.php:989 admin/user-guide.php:230
+#: admin/user-guide.php:260 admin/user-guide.php:308 admin/user-guide.php:336
+#: admin/user-guide.php:365
+msgid "59.88"
+msgstr "59.88"
+
+#: admin/plan-list.php:237 admin/plan-list.php:811 admin/user-guide.php:232
+#: admin/user-guide.php:338
+msgid "/ Yearly"
+msgstr "/ 年"
+
+#: admin/plan-list.php:238 admin/plan-list.php:812 admin/user-guide.php:233
+#: admin/user-guide.php:339
+msgid "What's included"
+msgstr "包含内容"
+
+#: admin/plan-list.php:239 admin/plan-list.php:813 admin/user-guide.php:234
+#: admin/user-guide.php:340
+msgid "All Basic Features"
+msgstr "所有基础功能"
+
+#: admin/plan-list.php:240 admin/plan-list.php:814 admin/user-guide.php:235
+#: admin/user-guide.php:341
+msgid "Customise Widget Position and Padding"
+msgstr "自定义小部件位置和内边距"
+
+#: admin/plan-list.php:241 admin/plan-list.php:815 admin/user-guide.php:236
+#: admin/user-guide.php:342
+msgid "Readable Fonts, Reading Mask, and Highlight Titles"
+msgstr "可读字体、阅读蒙版和标题突出显示"
+
+#: admin/plan-list.php:247 admin/plan-list.php:448 admin/plan-list.php:640
+#: admin/plan-list.php:822 admin/plan-list.php:1015
+msgid "Text Enhancer, Image Alt Tooltip, and Stop Animation"
+msgstr "文本增强器、图片替代文本提示和停止动画"
+
+#: admin/plan-list.php:413 admin/plan-list.php:979 admin/user-guide.php:250
+#: admin/user-guide.php:355
+msgid "Change the Color Schema of Widget"
+msgstr "更改小部件配色方案"
+
+#: admin/plan-list.php:419 admin/user-guide.php:256
+msgid "Selected"
+msgstr "已选择"
+
+#: admin/plan-list.php:425 admin/plan-list.php:991 admin/user-guide.php:262
+#: admin/user-guide.php:367
+msgid "Premium"
+msgstr "高级版"
+
+#: admin/plan-list.php:426 admin/plan-list.php:992 admin/user-guide.php:263
+#: admin/user-guide.php:368
+msgid "71.88"
+msgstr "71.88"
+
+#: admin/plan-list.php:427 admin/plan-list.php:993 admin/user-guide.php:264
+#: admin/user-guide.php:369
+msgid "All Professional Features"
+msgstr "所有专业版功能"
+
+#: admin/plan-list.php:428 admin/plan-list.php:994 admin/user-guide.php:265
+#: admin/user-guide.php:370
+msgid "Multiple Languages Support"
+msgstr "多语言支持"
+
+#: admin/plan-list.php:429 admin/plan-list.php:995 admin/user-guide.php:266
+#: admin/user-guide.php:371
+msgid "Text to Speech"
+msgstr "文本转语音"
+
+#: admin/plan-list.php:430 admin/plan-list.php:996 admin/user-guide.php:267
+#: admin/user-guide.php:372
+msgid "Adjust Word & Letter Space"
+msgstr "调整词间距和字母间距"
+
+#: admin/plan-list.php:431 admin/plan-list.php:997 admin/user-guide.php:268
+#: admin/user-guide.php:373
+msgid "Enable/Disable Media"
+msgstr "启用/禁用媒体"
+
+#: admin/plan-list.php:432 admin/plan-list.php:998 admin/user-guide.php:269
+#: admin/user-guide.php:374
+msgid "Line Height & Alignments"
+msgstr "行高和对齐方式"
+
+#: admin/plan-list.php:433 admin/plan-list.php:999 admin/user-guide.php:270
+#: admin/user-guide.php:375
+msgid "Advanced Color Adjustments (Text, Titles, Backgrounds)"
+msgstr "高级颜色调整（文本、标题、背景）"
+
+#: admin/plan-list.php:434 admin/plan-list.php:1000 admin/user-guide.php:271
+#: admin/user-guide.php:376
+msgid "Smart Contrast for Better Readability"
+msgstr "智能对比提高可读性"
+
+#: admin/plan-list.php:435 admin/plan-list.php:1001 admin/user-guide.php:272
+#: admin/user-guide.php:377
+msgid "Content Scaling & Read Mode for Better Focus"
+msgstr "内容缩放和阅读模式提高专注度"
+
+#: admin/plan-list.php:436 admin/plan-list.php:1002 admin/user-guide.php:273
+#: admin/user-guide.php:378
+msgid "Sound Muting for Distraction-Free Browsing"
+msgstr "静音功能无干扰浏览"
+
+#: admin/plan-list.php:437 admin/plan-list.php:1003 admin/user-guide.php:274
+#: admin/user-guide.php:379
+msgid "Hide GIFs and Animations for Reduced Distraction"
+msgstr "隐藏GIF和动画减少干扰"
+
+#: admin/plan-list.php:438 admin/plan-list.php:1004 admin/user-guide.php:275
+#: admin/user-guide.php:380
+msgid "Highlight on Hover and Focus for Easier Navigation"
+msgstr "悬停和焦点突出显示便于导航"
+
+#: admin/plan-list.php:439 admin/plan-list.php:1005 admin/user-guide.php:276
+#: admin/user-guide.php:381
+msgid "Big Black Cursor for Better Visibility"
+msgstr "大黑色光标提高可见性"
+
+#: admin/plan-list.php:440 admin/plan-list.php:1006 admin/user-guide.php:277
+#: admin/user-guide.php:382
+msgid "Color Blind-Friendly Viewing Options"
+msgstr "色盲友好查看选项"
+
+#: admin/plan-list.php:441 admin/plan-list.php:1007 admin/user-guide.php:278
+#: admin/user-guide.php:383
+msgid "Voice Navigation and Talk & Type Controls"
+msgstr "语音导航和语音输入控制"
+
+#: admin/plan-list.php:442 admin/plan-list.php:1008 admin/user-guide.php:279
+#: admin/user-guide.php:384
+msgid "Quick Access Panel for Useful Accessibility Tools"
+msgstr "有用无障碍工具的快速访问面板"
+
+#: admin/plan-list.php:618 admin/user-guide.php:298
+msgid "Personalized User Accessibility Profile Settings"
+msgstr "个性化用户无障碍配置文件设置"
+
+#: admin/plan-list.php:624 admin/user-guide.php:304
+msgid "Enhanced Usability for All Accessibility Needs"
+msgstr "增强所有无障碍需求的可用性"
+
+#: admin/plan-list.php:625 admin/plan-list.php:806 admin/plan-list.php:986
+#: admin/user-guide.php:305 admin/user-guide.php:333 admin/user-guide.php:362
+msgid "Basic"
+msgstr "基础版"
+
+#: admin/plan-list.php:630 admin/user-guide.php:310
+msgid "3.99"
+msgstr "3.99"
+
+#: admin/plan-list.php:631 admin/user-guide.php:311
+msgid "/monthly"
+msgstr "/月"
+
+#: admin/plan-list.php:632 admin/user-guide.php:312
+msgid "Use Default Functionalities of Widget"
+msgstr "使用小部件默认功能"
+
+#: admin/plan-list.php:633 admin/user-guide.php:313
+msgid "Cannot Customise Widget"
+msgstr "无法自定义小部件"
+
+#: admin/plan-list.php:805 admin/user-guide.php:332
+msgid "Enable/Disable Widget"
+msgstr "启用/禁用小部件"
+
+#: admin/plan-list.php:985 admin/user-guide.php:361
+msgid "Support on Email"
+msgstr "邮件支持"
+
+#: admin/plan-list.php:1182
+msgid "6.99"
+msgstr "6.99"
+
+#: admin/plan-list.php:1182
+msgid "9.99"
+msgstr "9.99"
+
+#: admin/plan-list.php:1183
+msgid "Note:"
+msgstr "注意："
+
+#: admin/plan-list.php:1195
+#, php-format
+msgid ""
+"Kindly note that upon opting for a subscription plan within our app, please "
+"be informed that refunds will not be applicable. This policy applies "
+"universally to all subscription plans offered, including both monthly and "
+"yearly options. We appreciate your understanding and cooperation in adhering"
+" to our policy, as we aim to ensure consistency and fairness in all aspects "
+"of our subscription services."
+msgstr ""
+"请注意，在我们的应用中选择订阅计划后，退款将不适用。此政策普遍适用于所提供的所有订阅计划，包括月度和年度选项。我们感谢您对遵守我们政策的理解和合作，因为我们的目标是确保订阅服务各个方面的一致性和公平性。"
+
+#: admin/thanyou-popup.php:12
+msgid ""
+"If you require any further information or assistance, please do not hesitate"
+" to contact us. Our support team is readily available to address any queries"
+" or concerns you may have regarding our subscription plans or any other "
+"aspect of our app."
+msgstr ""
+"如果您需要任何进一步的信息或帮助，请不要犹豫联系我们。我们的支持团队随时准备解决您对我们的订阅计划或应用程序任何其他方面可能有的任何疑问或担忧。"
+
+#: admin/thanyou-popup.php:14
+msgid "Have questions or need assistance? %1$sContact us%2$s"
+msgstr "有疑问或需要帮助？%1$s联系我们%2$s"
+
+#: admin/thanyou-popup.php:15
+msgid "Thank You Banner Image"
+msgstr "感谢横幅图片"
+
+#: admin/thanyou-popup.php:22
+#, php-format
+msgid "Thank You for Choosing a Plan!"
+msgstr "感谢您选择计划！"
+
+#: admin/thanyou-popup.php:23 admin/thanyou-popup.php:30
+msgid ""
+"Get started with the Accessibility widget by enabling it in our Settings "
+"under the Widget Option section."
+msgstr "在我们的设置中，通过在小部件选项部分启用无障碍小部件来开始使用。"
+
+#: admin/thanyou-popup.php:28
+msgid "1. Navigate to Settings and switch on the Accessibility widget. %s"
+msgstr "1. 导航到设置并打开无障碍小部件。%s"
+
+#: admin/thanyou-popup.php:32
+msgid "toggle button"
+msgstr "切换按钮"
+
+#: admin/thanyou-popup.php:32
+msgid "Widget Option:"
+msgstr "小部件选项："
+
+#: admin/thanyou-popup.php:40
+#, php-format
+msgid "Enable"
+msgstr "启用"
+
+#: admin/thanyou-popup.php:48
+msgid "Disable"
+msgstr "禁用"
+
+#: admin/user-guide.php:57
+msgid "2. Click Save to apply the changes. %s"
+msgstr "2. 点击保存以应用更改。%s"
+
+#: admin/user-guide.php:173
+msgid "Continue"
+msgstr "继续"
+
+#: admin/user-guide.php:179
+msgid "Accessibility Assistant Icon"
+msgstr "无障碍助手图标"
+
+#: admin/user-guide.php:179
+msgid "Overview"
+msgstr "概述"
+
+#: admin/user-guide.php:187
+msgid ""
+"Accessibility Assistant, the trending product in the market which makes any "
+"disabled (deaf, blind, mute, visually impaired, mobility impaired) person "
+"can use this application for their requirements to get done."
+msgstr "无障碍助手，是市场上的热门产品，使任何残疾人（聋人、盲人、哑人、视力障碍者、行动不便者）都可以使用此应用程序来满足他们的需求。"
+
+#: admin/user-guide.php:193
+msgid ""
+"By keeping in mind- the main social goal, our innovative team had worked and"
+" introduced this application in the market. The main principle is \"Where "
+"Innovation meets Social Values\""
+msgstr "牢记主要的社会目标，我们的创新团队努力工作，并在市场上推出了这个应用程序。主要原则是\"创新与社会价值观相遇的地方\""
+
+#: admin/user-guide.php:194
+msgid "Select Plan and Offers"
+msgstr "选择计划和优惠"
+
+#: admin/user-guide.php:196
+msgid "Select Monthly Plan:"
+msgstr "选择月度计划："
+
+#: admin/user-guide.php:197
+msgid ""
+"Start by picking the monthly plan that suits your needs. Each plan offers "
+"different features and customization options. The plan you choose will "
+"determine which features you can access in the widget. Additionally, enjoy a"
+" free trial for 5-days to explore all the features and enhance your store's "
+"accessibility."
+msgstr ""
+"首先选择适合您需求的月度计划。每个计划提供不同的功能和自定义选项。您选择的计划将决定您可以在小部件中访问哪些功能。此外，享受5天免费试用，探索所有功能并增强您商店的无障碍性。"
+
+#: admin/user-guide.php:403
+msgid "Select Yearly Plan:"
+msgstr "选择年度计划："
+
+#: admin/user-guide.php:410
+msgid ""
+"Choose the annual plan that best fits your needs. Each plan provides a "
+"variety of features and customization options. Your selected plan will "
+"determine the features available in the widget. Plus, take advantage of a "
+"complimentary year to explore all the features and boost your store's "
+"accessibility."
+msgstr ""
+"选择最适合您需求的年度计划。每个计划提供各种功能和自定义选项。您选择的计划将决定小部件中可用的功能。此外，利用免费一年的优势来探索所有功能，提升您商店的无障碍性。"
+
+#: admin/user-guide.php:440
+#, php-format
+msgid "How to Enable/Disable Widget"
+msgstr "如何启用/禁用小部件"
+
+#: admin/user-guide.php:451 admin/user-guide.php:496 admin/user-guide.php:583
+msgid ""
+"Customers will be provided with the option of accessing the plugin for "
+"accessing the advanced features. Through which the customer can "
+"enable/disable the functionality and access the application on his system."
+msgstr "客户将获得访问插件以访问高级功能的选项。通过这个选项，客户可以启用/禁用功能并在其系统上访问应用程序。"
+
+#: admin/user-guide.php:454 admin/user-guide.php:586 admin/user-guide.php:613
+msgid "You can place %s as a link."
+msgstr "您可以将%s作为链接放置。"
+
+#: admin/user-guide.php:455 admin/user-guide.php:587 admin/user-guide.php:654
+msgid "This feature is available in:"
+msgstr "此功能适用于："
+
+#: admin/user-guide.php:456 admin/user-guide.php:499 admin/user-guide.php:588
+#: admin/user-guide.php:700
+msgid "Basic Plan"
+msgstr "基础版计划"
+
+#: admin/user-guide.php:475
+#, php-format
+msgid "Professional Plan"
+msgstr "专业版计划"
+
+#: admin/user-guide.php:488 admin/user-guide.php:535 admin/user-guide.php:546
+msgid "Premium Plan"
+msgstr "高级版计划"
+
+#: admin/user-guide.php:508
+msgid ""
+"The %1$s \"Choose Design\" %2$s option empowers merchants to select from a "
+"variety of design styles for our widget, tailoring it to their unique "
+"preferences and needs."
+msgstr "\"%1$s选择设计%2$s\"选项使商家能够从我们小部件的各种设计风格中进行选择，根据他们独特的偏好和需求进行定制。"
+
+#: admin/user-guide.php:517
+#, php-format
+msgid "Mobile Design"
+msgstr "移动端设计"
+
+#: admin/user-guide.php:569
+#, php-format
+msgid "Customise Position"
+msgstr "自定义位置"
+
+#: admin/user-guide.php:597
+msgid ""
+"The %1$s \"Customize Position\" %2$s feature enables merchants to tailor the"
+" exact placement of our widget, ensuring it perfectly fits their site layout"
+" and design vision."
+msgstr "\"%1$s自定义位置%2$s\"功能使商家能够定制我们小部件的确切位置，确保它完美符合他们的网站布局和设计愿景。"
+
+#: admin/user-guide.php:612 admin/user-guide.php:653 admin/user-guide.php:699
+#, php-format
+msgid "This will only work on position for %1$s and %2$s"
+msgstr "这仅适用于%1$s和%2$s的位置"
+
+#: admin/user-guide.php:614 admin/user-guide.php:655 admin/user-guide.php:701
+msgid "Plan Specific Features"
+msgstr "计划特定功能"
+
+#: admin/user-guide.php:749
+msgid "%1$s - Features%2$s"
+msgstr "%1$s - 功能%2$s"
+
+#: admin/user-guide.php:755
+msgid "Enable Disable Features"
+msgstr "启用禁用功能"
+
+#: admin/user-guide.php:771
+#, php-format
+msgid "Ease of access to change the background/font color"
+msgstr "轻松访问更改背景/字体颜色"
+
+#: admin/plan-list.php
+msgid ""
+"Finally, access the settings to change the background and font colors. This "
+"step lets you personalize the widget's appearance, ensuring it matches your "
+"brand's style or enhances readability for users. Select your preferred "
+"colors and apply them to make the widget visually appealing and accessible."
+msgstr ""
+"最后，访问设置以更改背景和字体颜色。此步骤允许您个性化小部件的外观，确保它与您的品牌风格匹配或增强用户的可读性。选择您喜欢的颜色并应用它们，使小部件在视觉上具有吸引力且无障碍。"
+
+#: admin/plan-popup.php
+msgid ""
+"Have questions or need assistance? <a href=\"%s\" target=\"_blank\">Contact "
+"us</a>"
+msgstr "有疑问或需要帮助？<a href=\"%s\" target=\"_blank\">联系我们</a>"
+
+#: admin/plan-popup.php
+msgid "Unlock full functionality by upgrading to a paid plan"
+msgstr "升级为付费计划以解锁全部功能"
+
+#: admin/plan-popup.php
+msgid "Unlock Full Accessibility Features"
+msgstr "解锁全部无障碍功能"
+
+#: admin/plan-popup.php
+#, php-format
+msgid ""
+"To enable all accessibility widgets and features, you need to purchase a "
+"plan. Choose the perfect plan for your website needs."
+msgstr "要启用所有无障碍小部件和功能，您需要购买一个计划。请选择适合您网站需求的计划。"
+
+#: admin/plan-popup.php
+msgid "Get started with a plan that matches your requirements:"
+msgstr "选择一个符合您需求的计划开始："
+
+#: admin/plan-popup.php
+#, php-format
+msgid "Start with a %1$s5-day free trial%2$s to experience all features:"
+msgstr "先享受%1$s5天免费试用%2$s，体验全部功能："
+
+#: admin/plan-popup.php
+msgid "Start Your Accessibility Journey:"
+msgstr "开启您的无障碍之旅："
+
+#: admin/plan-popup.php
+#, php-format
+msgid "Full access to %1$sall accessibility widgets%2$s and features"
+msgstr "完全访问%1$s所有无障碍小部件%2$s和功能"
+
+#: admin/plan-popup.php
+msgid "Priority support and regular updates"
+msgstr "优先支持和定期更新"
+
+#: admin/plan-popup.php
+#, php-format
+msgid ""
+"All widgets and advanced features require an active plan. %1$sCompare "
+"plans%2$s to find your perfect fit."
+msgstr "所有小部件和高级功能都需要激活计划。%1$s比较计划%2$s，找到最适合您的方案。"
+
+#: admin/plan-list.php
+msgid "View Plans & Pricing"
+msgstr "查看计划和价格"
+
+#: admin/user-guide.php
+msgid ""
+"Need help deciding? Contact us at %1$s or check our %2$s for detailed "
+"feature comparisons."
+msgstr "需要帮助做决定？请联系%1$s，或查看我们的%2$s以获取详细功能对比。"
+
+#: admin/user-guide.php
+msgid "Fast Chat Support during business hours"
+msgstr "工作时间内快速聊天支持"
+
+msgid "Startup Plan"
+msgstr "初创计划"
+
+msgid "Growth Plan"
+msgstr "Growth Plan"
+
+msgid "All Features of Startup Plan"
+msgstr "初创计划的所有功能"
+
+msgid "Change Widget Color & Positioning"
+msgstr "更改小部件颜色和位置"
+
+msgid "Image alt Tooltip"
+msgstr "图片替代文本提示"
+
+msgid "All Features of Growth Plan"
+msgstr "成长计划的所有功能"
+
+msgid "Support for 100+ Languages"
+msgstr "支持100多种语言"
+
+msgid "Widget Size Customization & Positioning"
+msgstr "自定义小部件大小和位置"
+
+msgid "Accessibility Profiles & Settings"
+msgstr "无障碍配置文件和设置"
+
+msgid "Content Scaling & Content Spacing"
+msgstr "内容缩放和间距调整"
+
+msgid "Content Adjustment & Color Blind Feature"
+msgstr "内容调整和色盲功能"
+
+msgid "Text to Speech & Sounds Enable/Disable"
+msgstr "文本转语音和声音启用/禁用"
+
+msgid "Image, Video & GIF Enable/Disable"
+msgstr "图片、视频和GIF启用/禁用"
+
+msgid "Color Adjustments"
+msgstr "颜色调整"
+
+msgid "Content Adjustments"
+msgstr "内容调整"
+
+msgid "Keyboard Navigation"
+msgstr "键盘导航"
+
+msgid "Accessibility Statement"
+msgstr "无障碍声明"
+
+msgid "Restricted Brand Customization"
+msgstr "品牌自定义受限"
+
+msgid "Plans"
+msgstr "计划"
+
+msgid ""
+"To discontinue using this plugin, please cancel your active subscription by "
+"clicking the button below."
+msgstr "若要停止使用此插件，请点击下方按钮取消您当前的订阅。"
+
+msgid "Startup"
+msgstr "初创"
+
+msgid "Growth"
+msgstr "Growth"
+
+msgid "How to cancel your subscription"
+msgstr "如何取消订阅"
+
+msgid "Navigate to the Plan page and click on the Cancel Subscription button"
+msgstr "进入计划页面，点击“取消订阅”按钮"
+
+msgid "Cancel Plan"
+msgstr "取消计划"
+
+msgid "Start a 5-Day Free Trial for"
+msgstr "开始为期5天的免费试用"
+
+msgid "Accessibility PRO-Widget"
+msgstr "无障碍专业小部件"
+
+msgid "Total Counts"
+msgstr "总计数"
+
+msgid "Total Counts Icon"
+msgstr "总计数图标"
+
+msgid "Widget Opens"
+msgstr "小部件开启次数"
+
+msgid "Widget Opens Icon"
+msgstr "小部件开启图标"
+
+msgid "Events-Clicked"
+msgstr "事件点击次数"
+
+msgid "Analysis Overview"
+msgstr "分析概览"
+
+msgid "Most 5 Used Feature Analytics"
+msgstr "使用频率最高的5个功能分析"
+
+msgid "User Interaction with Features"
+msgstr "用户与功能的交互"
+
+msgid "Keyboard Nav Icon"
+msgstr "键盘导航图标"
+
+msgid "Cursor Icon"
+msgstr "光标图标"
+
+msgid "High Saturation Icon"
+msgstr "高饱和度图标"
+
+msgid "Low Saturation Icon"
+msgstr "低饱和度图标"
+
+msgid "Desaturate Icon"
+msgstr "去饱和图标"
+
+msgid "Contrast +"
+msgstr "对比度+"
+
+msgid "Contrast Icon"
+msgstr "对比度图标"
+
+msgid "Bigger Text Icon"
+msgstr "更大字体图标"
+
+msgid "Dashboard"
+msgstr "仪表盘"
+
+msgid "Big black Cursor"
+msgstr "大号黑色光标"
+
+msgid "Upgrade your plan to enable this feature"
+msgstr "升级您的计划以启用此功能"
+
+msgid "Unlimited impressions and unrestricted widget visibility"
+msgstr "无限的印象和无限制的小部件可见性"
+
+msgid ""
+"Save the changes to the <code>footer.php</code> or "
+"<code>functions.php</code> file."
+msgstr "将更改保存到<code> footer.php </code>或<code> function.php </code>文件。"
+
+msgid "Scale"
+msgstr "Scale"
+
+msgid "Scale Plan"
+msgstr "Scale Plan"
+
+msgid "Seizure Safe"
+msgstr "癫痫发作安全"
+
+msgid "Seizure Safe should not be empty."
+msgstr "癫痫发作的安全不应为空。"
+
+msgid ""
+"Simplifies the layout and focuses on text for easier reading, removing "
+"distractions like sidebars and ads."
+msgstr "简化了布局，并专注于文本，以便于阅读，从而消除了侧栏和广告等干扰。"
+
+msgid "Smart Contrast"
+msgstr "智能对比"
+
+msgid "Smart Contrast should not be empty."
+msgstr "智能对比度不应为空。"
+
+msgid "Standard support via email and live chat during business hours"
+msgstr "通过电子邮件和实时聊天在工作时间进行标准支持"
+
+msgid "Start a 7-Day Free Trial for"
+msgstr "开始为期7天的免费试用"
+
+msgid "Supports 100+ languages with automatic translation"
+msgstr "用自动翻译支持100多种语言"
+
+msgid ""
+"Text enhancer for clarity, image alt tooltips, and option to stop animations"
+msgstr "文本增强器，可清晰，图像alt工具提示和停止动画的选项"
+
+msgid "Text-to-speech, voice navigation, and talk & type input"
+msgstr "文本到语音，语音导航以及谈话和类型输入"
+
+msgid ""
+"The <strong>Language Sorting</strong> feature allows you to customize the "
+"order in which languages appear on your Language page and in the Widget. "
+"Simply use the up and down arrows beside each language to rearrange them "
+"according to your preference. Once you're happy with the order, click Save "
+"Ranking to apply the changes. The languages will then appear in the same "
+"order across your storefront and Widget, providing a consistent experience "
+"for your users."
+msgstr ""
+"<strong>语言排序</strong>功能使您可以自定义语言页面和小部件中出现语言的顺序。只需使用每种语言旁边的上下箭头就可以根据您的喜好对其进行重新排列。一旦您对订单感到满意，请单击“保存排名”以应用更改。然后，这些语言将以相同的店面和小部件的顺序出现，为您的用户提供一致的体验。"
+
+msgid ""
+"The <strong>Language Variable</strong> feature allows your widget to "
+"automatically adapt to the language selected on your website. When enabled, "
+"the widget will detect and match the site's active language - ensuring a "
+"seamless and consistent experience for users navigating your site in "
+"different languages. This is especially helpful if your store already "
+"includes a language selector, as it improves accessibility and ensures that "
+"the widget content is always shown in the user’s preferred language without "
+"any extra configuration."
+msgstr ""
+"<strong>语言变量</strong>功能允许您的小部件自动适应网站上选择的语言。启用后，小部件将检测和匹配网站的活动语言 - "
+"确保用不同语言导航您网站的用户获得无缝且一致的体验。如果您的商店已经包含语言选择器，这将特别有用，因为它可以提高可访问性并确保始终以用户的首选语言显示小部件内容，而无需任何额外的配置。"
+
+msgid ""
+"This feature aligns all text to the left, avoiding center or justified text "
+"which can be harder to read for people with dyslexia or cognitive "
+"challenges."
+msgstr "此功能将所有文本都与左侧的所有文本保持一致，避免了中心或合理的文本，对于患有阅读障碍或认知挑战的人来说可能很难阅读。"
+
+msgid ""
+"This feature creates a horizontal reading mask that follows the cursor to "
+"help users focus on one line of text at a time."
+msgstr "此功能创建了一个水平阅读蒙版，该蒙版跟随光标，以帮助用户一次专注于一行文本。"
+
+msgid ""
+"This feature disables the sound that plays when the accessibility widget is "
+"opened or closed."
+msgstr "此功能禁用打开或关闭的可访问性小部件时播放的声音。"
+
+msgid ""
+"This feature enables keyboard navigation using Tab, Shift+Tab, and Enter, "
+"along with shortcuts like M for menus, H for headings, F for forms, B for "
+"buttons, P for paragraphs, and G for graphics."
+msgstr ""
+"This feature enables keyboard navigation using Tab, Shift+Tab, and Enter, "
+"along with shortcuts like M for menus, H for headings, F for forms, B for "
+"buttons, P for paragraphs, and G for graphics."
+
+msgid ""
+"This feature hides images and videos to help users who are easily distracted"
+" or sensitive to visual media focus better on the text."
+msgstr "此功能隐藏了图像和视频，以帮助那些对视觉媒体易于分心或敏感的用户更好地关注文本。"
+
+msgid ""
+"This feature highlights all links on the page with a border or background, "
+"making them easier to identify and click."
+msgstr "此功能以边框或背景为页面上的所有链接，使它们更易于识别和单击。"
+
+msgid ""
+"This feature highlights headings and titles across the page, helping users "
+"quickly locate and navigate key content areas."
+msgstr "此功能突出了整个页面上的标题和标题，可帮助用户快速找到和浏览关键内容区域。"
+
+msgid ""
+"This feature increases space between letters, making text easier to "
+"distinguish and reducing visual crowding."
+msgstr "此功能增加了字母之间的空间，使文本更容易区分和减少视觉拥挤。"
+
+msgid ""
+"This feature increases spacing between words to improve readability for "
+"users with dyslexia or cognitive impairments."
+msgstr "此功能增加了单词之间的间距，以提高患有阅读障碍或认知障碍用户的可读性。"
+
+msgid ""
+"This feature increases the contrast between text and background, making "
+"content easier to read for users with low vision."
+msgstr "此功能增加了文本和背景之间的对比度，从而使内容更易于阅读，以读取低视力的用户。"
+
+msgid ""
+"This feature increases the vertical spacing between lines of text, making "
+"content more readable and less dense."
+msgstr "此功能增加了文本行之间的垂直间距，从而使内容更可读性更少。"
+
+msgid ""
+"This feature offers users multiple predefined accessibility profiles. Each "
+"profile includes a set of accessibility features tailored to specific needs."
+" When a user selects a profile, all the associated features are "
+"automatically enabled."
+msgstr ""
+"此功能为用户提供了多个预定义的可访问性配置文件。每个配置文件都包含一组适合特定需求的可访问性功能。当用户选择配置文件时，所有关联的功能将自动启用。"
+
+msgid ""
+"This feature pauses animations, blinking, and flashing content to reduce "
+"motion sensitivity and distractions for users with vestibular disorders or "
+"ADHD."
+msgstr "此功能暂停动画，眨眼和闪烁的内容，以减少前庭疾病或多动症用户的运动灵敏度和干扰。"
+
+msgid ""
+"This feature provides a text magnifier that enlarges text under the cursor, "
+"helping users read small or dense text with ease."
+msgstr "此功能提供了一个文本放大镜，可扩大光标下的文本，可帮助用户轻松阅读小型或密集的文本。"
+
+msgid ""
+"This feature removes color saturation from the site, creating a grayscale "
+"experience that can reduce distractions and assist users with color "
+"sensitivity or color blindness."
+msgstr "此功能从网站上消除了颜色饱和度，创造了灰度体验，可以减少干扰并帮助用户获得色彩敏感性或色盲。"
+
+msgid ""
+"This feature replaces decorative or complex fonts with simpler, more "
+"readable ones to improve legibility."
+msgstr "此功能用更简单，更可读的字体代替了装饰字体，以提高可读性。"
+
+msgid ""
+"To make the widget visible, enable and save the accessibility settings."
+msgstr "要使小部件可见，请启用并保存可访问性设置。"
+
+msgid "Unlimited impressions on any plans and unrestricted widget visibility"
+msgstr "对任何计划和无限制的小部件可见性的无限印象"
+
+msgid "Use language variables for seamless multilingual store integration"
+msgstr "使用语言变量进行无缝的多语言商店集成"
+
+msgid "Visual Enhancements"
+msgstr "视觉增强"
+
+msgid "Visually Impaired"
+msgstr "视觉障碍"
+
+msgid "Visually Impaired should not be empty."
+msgstr "视觉障碍不应为空。"
+
+msgid "Welcome to Accessibility Assistant"
+msgstr "欢迎来到可访问性助理"
+
+msgid "Widget Settings"
+msgstr "小部件设置"
+
+msgid "Widget Size"
+msgstr "小部件大小"
+
+msgid "Your Current Plan"
+msgstr "您当前的计划"
+
+msgid ""
+"This feature increases the size of the text throughout the website to help "
+"users with vision difficulties read content more comfortably."
+msgstr "此功能增加了整个网站上文本的大小，以帮助用户更舒适地阅读内容。"
+
+msgid ""
+"This feature shows image alt text as a tooltip, helping screen reader users "
+"and others understand the content of visual elements."
+msgstr "此功能将图像alt文本作为工具提示，可帮助屏幕读取器用户和其他人了解视觉元素的内容。"
+
+msgid ""
+"Accessibility Assistant, the trending product in the market which makes any "
+"disabled (deaf, blind, mute, visually impaired, mobility impaired) person "
+"can use this application for their requirements to get done. By keeping in "
+"mind- the main social goal, our innovative team had worked and introduced "
+"this application in the market. The main principle is \"Where Innovation "
+"meets Social Values"
+msgstr ""
+"可访问性助理，市场上的趋势产品，使任何残疾人（聋，盲，静音，视力障碍，流动性障碍）人可以使用此应用程序来完成要求。通过牢记 - "
+"主要的社会目标，我们的创新团队已经在市场上工作并介绍了这一应用程序。主要原则是“创新符合社会价值的地方"
+
+msgid "Customize the size of the accessibility widget to your preference\""
+msgstr "将可访问性小部件的大小定制为您的喜好"
+
+msgid "Displays an on-screen keyboard for users who can't use a physical one."
+msgstr "为无法使用物理键的用户显示屏幕键盘。"
+
+msgid "Menu Settings"
+msgstr "菜单设置"
+
+msgid "Enable/Disable Accessibility Features"
+msgstr "启用/禁用可访问性功能"
+
+msgid "Navigation & Input"
+msgstr "导航和输入"
+
+msgid ""
+"Modifies background colors to reduce eye strain and improve content "
+"legibility."
+msgstr "修改背景颜色以减少眼睛疲劳并提高内容的知名度。"
+
+msgid ""
+"Displays a panel with important and frequently used links for easier "
+"navigation."
+msgstr "显示具有重要且经常使用的链接的面板，以便于导航。"
+
+msgid ""
+"Lets users control the site using voice commands for hands-free "
+"accessibility."
+msgstr "让用户使用语音命令来控制网站，以提供免提可访问性。"
+
+msgid "Virtual Keyboard"
+msgstr "虚拟键盘"
+
+msgid "Display & Media Controls"
+msgstr "显示和媒体控件"
+
+msgid "Disables all website sounds to assist users sensitive to audio."
+msgstr "禁用所有网站的声音，以帮助用户对音频敏感。"
+
+msgid ""
+"Highlights elements when hovered, helping users follow cursor movements."
+msgstr "突出显示悬停时的元素，帮助用户遵循光标运动。"
+
+msgid ""
+"Allows speech-to-text typing to help users who have difficulty using "
+"keyboards."
+msgstr "允许语音到文本打字，以帮助使用键盘困难的用户。"
+
+msgid "Disable Widget Sound"
+msgstr "禁用小部件声音"
+
+msgid "Content Customization"
+msgstr "内容自定义"
+
+msgid ""
+"Reads selected text aloud for users with visual impairments or reading "
+"difficulties."
+msgstr "为有视觉障碍或阅读困难的用户大声朗读选定的文本。"
+
+msgid ""
+"Enlarges or reduces content size without affecting layout, helping users "
+"with low vision"
+msgstr "放大或减小内容大小而不影响布局，帮助低视力的用户"
+
+msgid ""
+"Highlights focused elements, enhancing accessibility for keyboard "
+"navigation."
+msgstr "突出显示集中元素，增强键盘导航的可访问性。"
+
+msgid ""
+"Applies color filters to assist users with different types of color "
+"blindness."
+msgstr "应用颜色过滤器来帮助用户具有不同类型的色盲。"
+
+msgid "Disable Report Problem"
+msgstr "禁用报告问题"
+
+msgid "Disables the ability for users to report problems through the app."
+msgstr "禁用用户通过应用程序报告问题的能力。"
+
+msgid "Hide Search Bar"
+msgstr "隐藏搜索栏"
+
+msgid "Hides the search bar from the user interface."
+msgstr "隐藏用户界面的搜索栏。"
+
+msgid "Hide Statement"
+msgstr "隐藏语句"
+
+msgid "Hides the statement section from the user interface."
+msgstr "隐藏用户界面的语句部分。"
+
+msgid "Changes the color of general text for better visibility and contrast."
+msgstr "更改一般文本的颜色，以更好地可见性和对比度。"
+
+msgid ""
+"Allows customization of heading/title colors to increase focus or contrast."
+msgstr "允许自定义标题/标题颜色增加焦点或对比度。"
+
+msgid "Hides GIF animations that can distract or trigger motion sensitivity."
+msgstr "隐藏可以分散注意力或触发运动灵敏度的GIF动画。"
+
+msgid ""
+"Enables a large black cursor to improve visibility for users with low "
+"vision."
+msgstr "使大型黑色光标能够提高视力低下的用户的可见性。"
+
+msgid "Disable Branding"
+msgstr "禁用品牌"
+
+msgid ""
+"Removes accessibility tool branding for a cleaner, white-labeled appearance."
+msgstr "删除可访问性工具品牌，以提供更清洁的白色标签外观。"
+
+msgid "Language Variable"
+msgstr "语言变量"
+
+msgid ""
+"Enables multilingual support based on user language preferences or "
+"settings.Statement Link?"
+msgstr "启用基于用户语言首选项或设置的多语言支持。陈述链接？"
+
+msgid "Reset To Default"
+msgstr "重置为默认值"
+
+msgid "Do you want to put this widget as link?"
+msgstr "您想将此小部件作为链接吗？"
+
+msgid "You can place \"#add-aacc-link\" as link"
+msgstr "您可以将“＃add-aacc-link”作为链接"
+
+msgid ""
+"if you enable this option, your floating widget will be hidden and footer "
+"link option will be enabled though you need to add the link."
+msgstr "如果启用此选项，则浮动小部件将被隐藏，并且可以添加链接，将启用页脚链接选项。"
+
+msgid ""
+"This is the default and most widely used design of the accessibility widget "
+"– tried, tested, and reliable across all devices."
+msgstr "这是可访问性小部件的默认设计和最广泛使用的设计 - 在所有设备上进行了尝试，测试和可靠。"
+
+msgid ""
+"A modernized version of the default design - visually polished, "
+"stylistically refined."
+msgstr "默认设计的现代化版本 - 视觉上抛光，风格精致。"
+
+msgid ""
+"Designed specifically for mobile - similar to the default but optimized for "
+"smaller screens and touch-friendly interaction."
+msgstr "专为移动设备设计 - 类似于默认值，但针对较小的屏幕和触摸友好的交互进行了优化。"
+
+msgid "Floating Widget Position"
+msgstr "浮动小部件位置"
+
+msgid "Floating Widget Padding"
+msgstr "浮动小部件填充"
+
+msgid "Floating Widget Size"
+msgstr "浮动小部件尺寸"
+
+msgid "Accessibility Widget Color Schema"
+msgstr "可访问性小部件配色模式"
+
+msgid "Widget Icon"
+msgstr "小部件图标"
+
+msgid "Choose Widget Icon"
+msgstr "选择小部件图标"
+
+msgid "Floating Widget Icon Color"
+msgstr "浮动小部件图标颜色"
+
+msgid "Choose Widget Outer Color"
+msgstr "选择小部件外颜色"
+
+msgid "Choose Widget Inner Color"
+msgstr "选择小部件内部颜色"
+
+msgid "Blind"
+msgstr "瞎的"
+
+msgid "Elderly"
+msgstr "老年"
+
+msgid "Motor Impaired"
+msgstr "运动障碍"
+
+msgid "Dyslexia"
+msgstr "阅读障碍"
+
+msgid "Cognitive and Learning"
+msgstr "认知和学习"
+
+msgid "ADHD"
+msgstr "多动症"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "7 days Free Trial"
+msgstr "7天免费试用"
+
+msgid "Year"
+msgstr "年"
+
+msgid "vs Monthly"
+msgstr "vs月刊"
+
+msgid "Access to all core accessibility tools included in the widget"
+msgstr "访问小部件中包含的所有核心可访问性工具"
+
+msgid "Basic customization options for layout and appearance"
+msgstr "布局和外观的基本自定义选项"
+
+msgid "Enable or disable the widget as needed"
+msgstr "根据需要启用或禁用小部件"
+
+msgid "Includes all features from the Startup Plan"
+msgstr "包括启动计划中的所有功能"
+
+msgid "Extended widget customization options including layout and branding"
+msgstr "扩展小部件定制选项，包括布局和品牌"
+
+msgid "Option to display accessibility widget link in website footer"
+msgstr "在网站页脚中显示可访问性小部件链接的选项"
+
+msgid "Enable readable fonts, reading mask, and title highlighting"
+msgstr "启用可读字体，阅读口罩和标题突出显示"
+
+msgid "Customize the widget color scheme to match your brand identity"
+msgstr "自定义小部件配色方案以匹配您的品牌标识"
+
+msgid "Includes all features from the Growth Plan"
+msgstr "包括增长计划中的所有功能"
+
+msgid "Fully customizable widget with advanced control options"
+msgstr "具有高级控制选项的完全可定制的小部件"
+
+msgid "Enable or disable media elements like audio, video, and GIFs"
+msgstr "启用或禁用媒体元素，例如音频，视频和GIF"
+
+msgid "Personalized accessibility profiles for user-specific needs"
+msgstr "针对特定用户需求的个性化可访问性配置文件"
+
+msgid "Priority chat support during business hours"
+msgstr "工作时间的优先聊天支持"
+
+msgid "Includes all features from the Scale Plan"
+msgstr "包括规模计划中的所有功能"
+
+msgid "Customize the widget launch icon and apply your own branding"
+msgstr "自定义小部件发射图标并应用自己的品牌"
+
+msgid "Remove default widget branding for a fully white-labeled experience"
+msgstr "删除默认的小部件品牌，以获得完全白色标记的体验"
+
+msgid "Add a custom accessibility statement or external statement link"
+msgstr "添加自定义可访问性语句或外部语句链接"
+
+msgid "Prioritize and sort languages based on your customer base"
+msgstr "根据您的客户群确定和排序语言"
+
+msgid "Dedicated account manager for priority onboarding and support"
+msgstr "专用客户经理以优先入职和支持"
+
+msgid "Language Sorting"
+msgstr "语言排序"
+
+msgid "Established Plan"
+msgstr "Established Plan"
+
+msgid "Mobile view Design"
+msgstr "移动视图设计"
+
+msgid ""
+"Enables multilingual support based on user language preferences or settings."
+msgstr "根据用户语言首选项或设置启用多语言支持。"
+
+msgid "Statement Link?"
+msgstr "语句链接？"
+
+msgid ""
+"Enlarges or reduces content size without affecting layout, helping users "
+"with low vision."
+msgstr "放大或减小内容大小而不会影响布局，从而帮助使用低视力的用户。"
+
+msgid "You can place <strong>%s</strong> as link"
+msgstr "您可以将<strong>％s </strong>作为链接放置"
+
+msgid "Established"
+msgstr "Established"
+
+msgid "Enter your statement page link here..."
+msgstr "在此处输入您的语句页面链接..."
+
+msgid "Try Accessibility Assistant for free and instantly boost accessibility"
+msgstr "免费尝试可访问性助理，并立即提高可访问性"
+
+msgid "Free"
+msgstr "Free"
+
+msgid "Standard support via email."
+msgstr "通过电子邮件进行标准支持。"
+
+msgid ""
+"Please upgrade your plan to continue accessing premium accessibility "
+"features."
+msgstr "请升级您的计划，以继续访问高级可访问性功能。"
+
+msgid ""
+"If you are on the Free plan, you can reach our support team by sending an "
+"email to"
+msgstr "如果您正在使用免费计划，则可以通过将电子邮件发送到我们的支持团队"
+
+msgid "How to contact support if you are on the Free plan"
+msgstr "如果您有免费计划，如何联系支持"
+
+msgid "Upgrade Plan"
+msgstr "升级计划"
+
+msgid ""
+"You're on the Free plan! Unlock powerful accessibility tools by upgrading "
+"today."
+msgstr "您正在按照免费计划！今天升级可以解锁强大的可访问工具。"
+
+msgid ""
+"You're on a Growth plan! Unlock even more features and customization options"
+" by upgrading today."
+msgstr "您正在制定成长计划！通过今天升级，可以解锁更多功能和自定义选项。"
+
+msgid ""
+"You're on a Scale plan! Unlock even more powerful features and tools by "
+"upgrading today."
+msgstr "您正在制定规模计划！通过升级，可以解锁更强大的功能和工具。"
+
+msgid ""
+"You're on the Premium plan! Enjoy priority support and exclusive advanced "
+"accessibility features by upgrading today."
+msgstr "您正在制定高级计划！通过今天升级，享受优先支持和独家高级可访问功能。"
+
+msgid ""
+"You're on the Established plan! You already have access to our top-tier "
+"features and tools."
+msgstr "您正在制定既定计划！您已经可以访问我们的顶级功能和工具。"
+
+msgid "<b>%s</b> / Year."
+msgstr "<b>%s</b> / Year."
+
+msgid "Save <b>%s</b> vs Monthly!"
+msgstr "Save <b>%s</b> vs Monthly!"
+
+msgid ""
+"Start by picking the monthly plan that suits your needs. Each plan offers "
+"different features and customization options. The plan you choose will "
+"determine which features you can access in the widget. Additionally, enjoy a"
+" free trial for 7-days to explore all the features and enhance your store's "
+"accessibility."
+msgstr ""
+"首先选择适合您需求的每月计划。每个计划都提供不同的功能和自定义选项。您选择的计划将确定您可以在小部件中访问的功能。此外，享受7天的免费试用版，以探索所有功能并增强商店的可访问性。"
+
+msgid "Try"
+msgstr "尝试"
+
+msgid "for free and instantly boost accessibility"
+msgstr "免费，立即提高可访问性"
+
+msgid "How to enable the Free plan"
+msgstr "如何启用免费计划"
+
+msgid ""
+"To enable the Free plan, go to the Plan page and click on the Free button. "
+"Once clicked, a form will appear. Fill in all the required details, and the "
+"widget will automatically be displayed on the front end."
+msgstr "要启用免费计划，请转到计划页面，然后单击免费按钮。单击后，将出现表格。填写所有必需的详细信息，并且小部件将自动显示在前端。"
+
+msgid "Accessibility Scanner"
+msgstr "可访问性扫描仪"
+
+msgid "Check Accessibility Free"
+msgstr "免费检查可访问性"
+
+msgid "Scan Your site"
+msgstr "扫描您的网站"
+
+msgid "Accessibility Score"
+msgstr "可访问得分"
+
+msgid "Compliant"
+msgstr "合规"
+
+msgid "Automated Accessibility score has limitations"
+msgstr "自动访问得分有限制"
+
+msgid "Failed Checks"
+msgstr "检查失败"
+
+msgid "Compliant under WCAG 2.0, 2.1 & 2.2"
+msgstr "在WCAG 2.0、2.1和2.2下合规"
+
+msgid "Categories detailed information"
+msgstr "类别详细信息"
+
+msgid "Not Applicable or It May Require Manual Audit"
+msgstr "不适用或可能需要手动审核"
+
+msgid "One Click to Make Your Website Accessible Today"
+msgstr "一键使您的网站今天访问"
+
+msgid "Start My Compliance Plan"
+msgstr "开始我的合规计划"
+
+msgid "Go Beyond Automation with Expert Audits"
+msgstr "通过专家审核超越自动化"
+
+msgid ""
+"Automated scans can identify many accessibility issues, but they can’t "
+"capture every WCAG 2.1 and 2.2 requirement. Our expert manual audits close "
+"these gaps by providing in-depth reviews, actionable insights, and tailored "
+"remediation recommendations."
+msgstr ""
+"自动扫描可以识别许多可访问性问题，但它们无法捕获所有WCAG "
+"2.1和2.2要求。我们的专家手册审核通过提供深入的评论，可行的见解和量身定制的补救建议来缩小这些差距。"
+
+msgid "Get a Detailed Expert Audit Report"
+msgstr "获取详细的专家审计报告"
+
+msgid "Detailed information by category"
+msgstr "详细信息按类别"
+
+msgid "Free Accessibility Check"
+msgstr "免费可访问性检查"
+
+msgid ""
+"Unlock insights and free access to our accessibility plugin by submitting "
+"your details below."
+msgstr "通过在下面提交您的详细信息来解锁洞察力和免费访问我们的可访问性插件。"
+
+msgid ""
+"The free widget is only available for use on the specific website URL you "
+"provided."
+msgstr "免费小部件仅在您提供的特定网站URL上使用。"
+
+msgid "Verify your email"
+msgstr "验证您的电子邮件"
+
+msgid "Enter the 6-digit OTP sent to your email address."
+msgstr "输入发送到您的电子邮件地址的6位OTP。"
+
+msgid "Submit"
+msgstr "提交"
+
+msgid "Verify"
+msgstr "核实"
+
+msgid "Didn't receive the code?"
+msgstr "没有收到代码？"
+
+msgid "Resend OTP"
+msgstr "重新发出OTP"
+
+msgid "Already Registered"
+msgstr "已经注册了"
+
+msgid "The email or phone number you entered is already in use."
+msgstr "您输入的电子邮件或电话号码已经在使用中。"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid "Your Name"
+msgstr "你的名字"
+
+msgid "Your Email"
+msgstr "您的电子邮件"
+
+msgid "Your Mobile Number"
+msgstr "您的手机号码"
+
+msgid "Your Website URL"
+msgstr "您的网站URL"
+
+msgid "Enter OTP"
+msgstr "输入OTP"
+
+msgid "vs Monthly!"
+msgstr "vs月份！"
+
+msgid "Filter Content"
+msgstr "过滤内容"
+
+msgid ""
+"Quick navigation tool showing all Headings, Landmarks, and Links in one "
+"place."
+msgstr "快速导航工具在一个地方显示所有标题，地标和链接。"
+
+msgid "Want to remove branding for free?"
+msgstr "想免费删除品牌吗？"
+
+msgid "Start a 7-Day Free Trial"
+msgstr "开始7天免费试用"
+
+msgid "Need help or want to remove branding?"
+msgstr "需要帮助还是想删除品牌？"
+
+msgid "Start Free Trial"
+msgstr "开始免费试用"
+
+msgid "No relevant data is available for the specified range"
+msgstr "指定范围没有相关数据"
+
+msgid "Events Clicked"
+msgstr "单击事件"
+
+msgid "No Significant Most Features Usage Found"
+msgstr "未发现重要的大多数功能使用情况"
+
+msgid ""
+"To ensure your site is accessible and user-friendly, add an Accessibility "
+"Assistance link to your footer menu:"
+msgstr "为确保您的网站访问且用户友好，请在您的页脚菜单中添加可访问性帮助链接："
+
+msgid ""
+"Open your active theme’s <code>footer.php</code> or "
+"<code>functions.php</code> file (usually found in <code>/wp-"
+"content/themes/your-theme/</code>)."
+msgstr ""
+"打开您的活动主题的<code> footer.php </code>或<code> function.php "
+"</code>文件（通常在<code>/wp-content/themes/themes/your-theme/</code>中找到）。"
+
+msgid ""
+"Locate the place where you want to add the link (typically just before the "
+"closing <code>&lt;/footer&gt;</code> or <code>&lt;/body&gt;</code> tag)."
+msgstr ""
+"找到要添加链接的位置（通常是在关闭之前<code>＆lt;/footer＆gt; </code>或<codes>＆lt;/head＆gt; "
+"</code> tag）。"
+
+msgid "Add the following HTML code to insert the link:"
+msgstr "添加以下HTML代码以插入链接："
+
+msgid "Refresh your website to see the link appear in the footer."
+msgstr "刷新您的网站以查看链接出现在页脚中。"
+
+msgid ""
+"Note: It is recommended to use a child theme to prevent your changes from "
+"being lost during theme updates."
+msgstr "注意：建议使用子主题，以防止您的更改在主题更新期间丢失。"
+
+msgid "If you need further assistance, please contact us at"
+msgstr "如果您需要进一步的帮助，请与我们联系"
+
+msgid "Get Started: Activate Widget and Add Footer Link"
+msgstr "开始：激活小部件并添加页脚链接"
+
+msgid "Navigate to Settings and switch on the Accessibility widget."
+msgstr "导航到“设置”并打开“辅助功能”小部件。"
+
+msgid "How to Add an Accessibility Link to Your Footer"
+msgstr "如何将辅助功能链接添加到页脚"
+
+msgid "Enable/"
+msgstr "使能够/"
+
+msgid ""
+"Enjoy a %1$s7-day free trial%2$s with access to the selected plan's "
+"features."
+msgstr "享受 %1$s7 天免费试用%2$s，并访问所选计划的功能。"
+
+msgid ""
+"Get a %1$s15%% discount%2$s on a yearly subscription when you select the "
+"%1$sGrowth Plan.%2$s"
+msgstr "当您选择%1$s增长计划时，按年订阅可获得 %1$s15%% 折扣%2$s。%2$s"
+
+msgid ""
+"Get a %1$s20%% discount%2$s on a yearly subscription when you select the "
+"%1$sScale Plan.%2$s"
+msgstr "选择 %1$s 规模计划后，按年订阅可享受 %1$s20%% 折扣%2$s。%2$s"
+
+msgid ""
+"Get a %1$s25%% discount%2$s on a yearly subscription when you select the "
+"%1$sEstablished Plan.%2$s"
+msgstr "选择 %1$sEstablished 计划后，按年订阅可享受 %1$s25%% 折扣%2$s。%2$s"
+
+msgid ""
+"Enjoy a %1$s7-day free trial%2$s with access to the selected plan's "
+"features:"
+msgstr "享受 %1$s7 天免费试用%2$s 并访问所选计划的功能："
+
+msgid "Widget Title on Hover"
+msgstr "悬停时的小部件标题"
+
+msgid "Disable Hover text on widget and widget Loader"
+msgstr "禁用小部件和小部件加载器上的悬停文本"
+
+msgid "Verify Widget & Remove Branding"
+msgstr "验证小部件并删除品牌"
+
+msgid ""
+"Once the accessibility widget’s functionality is verified, we’ll proceed to "
+"remove all branding for your white-label configuration."
+msgstr "一旦辅助功能小部件的功能得到验证，我们将继续删除您的白标签配置的所有品牌。"
+
+msgid "Contact Us"
+msgstr "联系我们"
+
+msgid ""
+"Open your active theme's <code>footer.php</code> or "
+"<code>functions.php</code> file (usually found in <code>/wp-"
+"content/themes/your-theme/</code>)."
+msgstr ""
+"打开活动主题的 <code>footer.php</code> 或 <code>functions.php</code> 文件（通常位于 "
+"<code>/wp-content/themes/your-theme/</code> 中）。"
+
+msgid "Disable Hover Text"
+msgstr "禁用悬停文本"
+
+msgid "Search"
+msgstr "搜索"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid "Save Rankings"
+msgstr "保存排名"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid "Rank"
+msgstr "秩"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid ""
+"You're on the %s plan! Unlock powerful accessibility tools by upgrading "
+"today."
+msgstr "您使用的是%s计划！立即升级，解锁强大的辅助工具。"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid ""
+"You're on a %s plan! Unlock even more features and customization options by "
+"upgrading today."
+msgstr "您使用的是%s计划！立即升级，解锁更多功能和自定义选项。"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid ""
+"You're on the %s plan! Enjoy priority support and exclusive advanced "
+"accessibility features by upgrading today."
+msgstr "您使用的是%s计划！立即升级，享受优先支持和独有的高级辅助功能。"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid "Includes all features from the %s Plan"
+msgstr "包含%s计划的所有功能"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid ""
+"Get a %1$s15%% discount%2$s on a yearly subscription when you select the "
+"%1$s%3$s Plan.%2$s"
+msgstr "选择 %1$s%3$s 套餐后，按年订阅可享受 %1$s15%% 折扣%2$s。%2$s"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid ""
+"Get a %1$s20%% discount%2$s on a yearly subscription when you select the "
+"%1$s%3$s Plan.%2$s"
+msgstr "选择 %1$s%3$s 套餐后，按年订阅可享受 %1$s20%% 折扣%2$s。%2$s"
+
+#: admin/partials/accessibility-assistant-admin-display-languages.php:0
+msgid ""
+"Get a %1$s25%% discount%2$s on a yearly subscription when you select the "
+"%1$s%3$s Plan.%2$s"
+msgstr "选择 %1$s%3$s 套餐后，按年订阅可享受 %1$s25%% 折扣%2$s。%2$s"
+
+msgid "5 out of 5 stars"
+msgstr "5 out of 5 stars"
+
+msgid "ADHD should not be empty."
+msgstr "ADHD should not be empty."
+
+msgid "AI Easy LLMs.txt Generator"
+msgstr "AI Easy LLMs.txt Generator"
+
+msgid "AI Fit Finder"
+msgstr "AI Fit Finder"
+
+msgid "AI Fit Finder Size Recommender"
+msgstr "AI Fit Finder Size Recommender"
+
+msgid ""
+"Access quick and detailed answers across all categories, helping you "
+"understand your accessibility tools without confusion."
+msgstr "访问所有类别的快速而详细的答案，帮助您毫不困惑地了解您的辅助工具。"
+
+msgid "Accessibility Features Overview"
+msgstr "Accessibility Features Overview"
+
+msgid "Accessibility Fixes Applied"
+msgstr "Accessibility Fixes Applied"
+
+msgid "Accessibility Profiles"
+msgstr "Accessibility Profiles"
+
+msgid "Accessibility Scanner History"
+msgstr "Accessibility Scanner History"
+
+msgid "Accessibility Scanner Result"
+msgstr "Accessibility Scanner Result"
+
+msgid "Accessibility Usage Insights"
+msgstr "Accessibility Usage Insights"
+
+msgid "Activate App"
+msgstr "激活应用程序"
+
+msgid "Admin"
+msgstr "Admin"
+
+msgid "All Page"
+msgstr "所有页面"
+
+msgid "Also Available On Other Platforms"
+msgstr "也可在其他平台上使用"
+
+msgid "Analytics Overview"
+msgstr "Analytics Overview"
+
+msgid "Analytics overview"
+msgstr "Analytics overview"
+
+msgid "App Status"
+msgstr "App Status"
+
+msgid "Are plans feature-gated?"
+msgstr "Are plans feature-gated?"
+
+msgid "Automated scans can't catch everything. Get a full manual audit."
+msgstr "Automated scans can't catch everything. Get a full manual audit."
+
+msgid "Automated score has limitations"
+msgstr "Automated score has limitations"
+
+msgid ""
+"Automatic scans to ensure your store stays compliant with accessibility "
+"standards over time"
+msgstr ""
+"Automatic scans to ensure your store stays compliant with accessibility "
+"standards over time"
+
+msgid "Bargain App"
+msgstr "Bargain App"
+
+msgid "Bargain App by CartCoders"
+msgstr "Bargain App by CartCoders"
+
+msgid "Blind should not be empty."
+msgstr "Blind should not be empty."
+
+msgid "Can I use this with multilingual stores?"
+msgstr "Can I use this with multilingual stores?"
+
+msgid "Cancel should not be empty."
+msgstr "Cancel should not be empty."
+
+msgid "Chat With Us"
+msgstr "与我们聊天"
+
+msgid "Chat with our support team for quick help and instant guidance."
+msgstr "Chat with our support team for quick help and instant guidance."
+
+msgid "Cognitive and Learning should not be empty."
+msgstr "Cognitive and Learning should not be empty."
+
+msgid "Collect offers and increase conversions on product pages."
+msgstr "Collect offers and increase conversions on product pages."
+
+msgid "Completed"
+msgstr "Completed"
+
+msgid "Configure accessibility menu controls and behavior."
+msgstr "Configure accessibility menu controls and behavior."
+
+msgid "Contact Us."
+msgstr "联系我们"
+
+msgid "Contact us."
+msgstr "联系我们"
+
+msgid "Contrast should not be empty."
+msgstr "Contrast should not be empty."
+
+msgid "Control AI crawler access to low-value and sensitive pages."
+msgstr "Control AI crawler access to low-value and sensitive pages."
+
+msgid "Current Plan: %s"
+msgstr "Current Plan: %s"
+
+msgid "Cursor should not be empty."
+msgstr "Cursor should not be empty."
+
+msgid "Customize icon, position, and appearance settings."
+msgstr "Customize icon, position, and appearance settings."
+
+msgid "Customize the size of the accessibility widget to your preference"
+msgstr "Customise the size of the accessibility widget to your preference"
+
+msgid "Daily"
+msgstr "Daily"
+
+msgid "Day Of Week"
+msgstr "Day Of Week"
+
+msgid "Default should not be empty."
+msgstr "Default should not be empty."
+
+msgid "Detailed Information By Category"
+msgstr "Detailed Information By Category"
+
+msgid "Disabled"
+msgstr "Disabled"
+
+msgid "Dyslexia should not be empty."
+msgstr "Dyslexia should not be empty."
+
+msgid "Elderly should not be empty."
+msgstr "Elderly should not be empty."
+
+msgid "Enable / Disable"
+msgstr "Enable / Disable"
+
+msgid "Enable or disable features that improve your website's accessibility."
+msgstr "Enable or disable features that improve your website's accessibility."
+
+msgid "Enable our plugin to see it visible on your website."
+msgstr "Enable our plugin to see it visible on your website."
+
+msgid "Enabled"
+msgstr "Enabled"
+
+msgid "FAQs"
+msgstr "常见问题解答"
+
+msgid "Feature Activity Highlights"
+msgstr "Feature Activity Highlights"
+
+msgid "Features & Functionality"
+msgstr "特性和功能"
+
+msgid "Filter Content should not be empty."
+msgstr "Filter Content should not be empty."
+
+msgid "Find your best fit with guided size recommendations."
+msgstr "Find your best fit with guided size recommendations."
+
+msgid "Free Plan"
+msgstr "Free Plan"
+
+msgid "Friday"
+msgstr "Friday"
+
+msgid "Get Expert Audit Report."
+msgstr "Get Expert Audit Report."
+
+msgid "Get Live Chat Support"
+msgstr "获得实时聊天支持"
+
+msgid "Gif Hide"
+msgstr "隐藏GIF"
+
+msgid "Go Beyond Automation With Expert Audits"
+msgstr "Go Beyond Automation With Expert Audits"
+
+msgid "Group Of Pages"
+msgstr "页面组"
+
+msgid "Have Questions Or Need Assistance? %s"
+msgstr "有疑问或需要帮助？%s"
+
+msgid "Hello %s"
+msgstr "Hello %s"
+
+msgid "How do I get help if I face issues?"
+msgstr "How do I get help if I face issues?"
+
+msgid ""
+"It helps store owners offer a more accessible browsing experience with "
+"controls for text, contrast, navigation, media, and language support."
+msgstr "它通过文本、对比度、导航、媒体和语言支持控件帮助商店所有者提供更易于访问的浏览体验。"
+
+msgid "LLMs.txt Generator"
+msgstr "LLMs.txt Generator"
+
+msgid "Language Settings"
+msgstr "语言设置"
+
+msgid "Last 30 Days"
+msgstr "Last 30 Days"
+
+msgid "Last 7 Days"
+msgstr "Last 7 Days"
+
+msgid "Last Month"
+msgstr "Last Month"
+
+msgid "Lawful Risk"
+msgstr "Lawful Risk"
+
+msgid "Limited Scan Notice"
+msgstr "有限扫描通知"
+
+msgid "Manage Features"
+msgstr "Manage Features"
+
+msgid "Monday"
+msgstr "Monday"
+
+msgid "Motor Impaired should not be empty."
+msgstr "Motor Impaired should not be empty."
+
+msgid "Multi-Language Support"
+msgstr "Multi-Language Support"
+
+msgid "Need Any Help?"
+msgstr "Need Any Help?"
+
+msgid "Next"
+msgstr "Next"
+
+msgid "No scan history found (or API response is empty)."
+msgstr "No scan history found (or API response is empty)."
+
+msgid "Not Sure Which Plan Fits Best?"
+msgstr "不确定哪个计划最适合？"
+
+msgid "One Click To Make Your Website Accessible Today"
+msgstr "One Click To Make Your Website Accessible Today"
+
+msgid ""
+"Only the first page of your website will be scanned. To request a full-site "
+"accessibility scan, please reach out to our team."
+msgstr ""
+"Only the first page of your website will be scanned. To request a full-site "
+"accessibility scan, please reach out to our team."
+
+msgid "Open"
+msgstr "Open"
+
+msgid ""
+"Our team can help you choose the right plan based on your store size, "
+"accessibility goals, and support needs."
+msgstr "我们的团队可以根据您的商店规模、无障碍目标和支持需求帮助您选择正确的计划。"
+
+msgid "Page URL"
+msgstr "Page URL"
+
+msgid "Platform & Integration"
+msgstr "平台与集成"
+
+msgid "Please enter a valid URL to scan."
+msgstr "Please enter a valid URL to scan."
+
+msgid "Prev"
+msgstr "Prev"
+
+msgid "Pro Plan"
+msgstr "Pro Plan"
+
+msgid "Quickstart"
+msgstr "Quickstart"
+
+msgid "Real Customer Questions"
+msgstr "真实的客户问题"
+
+msgid "Recommended Apps"
+msgstr "Recommended Apps"
+
+msgid "Refresh"
+msgstr "Refresh"
+
+msgid "Report Date"
+msgstr "Report Date"
+
+msgid "Run scans and review accessibility findings."
+msgstr "Run scans and review accessibility findings."
+
+msgid "Saturday"
+msgstr "Saturday"
+
+msgid "Scan"
+msgstr "Scan"
+
+msgid "Scan Interval"
+msgstr "Scan Interval"
+
+msgid "Scan Queued"
+msgstr "Scan Queued"
+
+msgid "Scan Queued â Waiting To Startâ¦"
+msgstr "Scan Queued â Waiting To Startâ¦"
+
+msgid "Scan Scope"
+msgstr "扫描范围"
+
+msgid "Scan To Check Compliance Of Accessibility"
+msgstr "扫描以检查辅助功能的合规性"
+
+msgid "Scanner Result"
+msgstr "Scanner Result"
+
+msgid "Schedule a Call"
+msgstr "安排通话"
+
+msgid "Scheduled Scan"
+msgstr "Scheduled Scan"
+
+msgid "Search should not be empty."
+msgstr "Search should not be empty."
+
+msgid "Select Language"
+msgstr "Select Language"
+
+msgid "Set up translation visibility and language priorities."
+msgstr "Set up translation visibility and language priorities."
+
+msgid "Set wholesale rules and simplify B2B pricing."
+msgstr "Set wholesale rules and simplify B2B pricing."
+
+msgid "Shopify"
+msgstr "Shopify"
+
+msgid "Shopline"
+msgstr "Shopline"
+
+msgid "Showing"
+msgstr "Showing"
+
+msgid "Specific Page"
+msgstr "Specific Page"
+
+msgid "Start Live Chat"
+msgstr "开始实时聊天"
+
+msgid "Start with a %1$s7-day free trial%2$s to experience all features:"
+msgstr "Start with a %1$s7-day free trial%2$s to experience all features:"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Sunday"
+msgstr "Sunday"
+
+msgid "Support & Partnership"
+msgstr "支持与合作"
+
+msgid "The site url you entered is already registered."
+msgstr "The site url you entered is already registered."
+
+msgid "This Month"
+msgstr "This Month"
+
+msgid "Thursday"
+msgstr "Thursday"
+
+msgid "Time Of Day"
+msgstr "Time Of Day"
+
+msgid "To Scan All Page Or Group Of Pages, Please"
+msgstr "要扫描所有页面或页面组，请"
+
+msgid "Total Accessibility Scans"
+msgstr "Total Accessibility Scans"
+
+msgid "Tuesday"
+msgstr "Tuesday"
+
+msgid "Unable to render audit result."
+msgstr "Unable to render audit result."
+
+msgid "Upgrade your plan to enable these features."
+msgstr "Upgrade your plan to enable these features."
+
+msgid "Use this guide to quickly set up your Accessibility Assistant widget."
+msgstr "Use this guide to quickly set up your Accessibility Assistant widget."
+
+msgid "View Analytics"
+msgstr "View Analytics"
+
+msgid "View Result"
+msgstr "View Result"
+
+msgid "Virtual Keyboard should not be empty."
+msgstr "Virtual Keyboard should not be empty."
+
+msgid "Website screenshot"
+msgstr "Website screenshot"
+
+msgid "Wednesday"
+msgstr "Wednesday"
+
+msgid "Weekly"
+msgstr "Weekly"
+
+msgid "Welcome to: Accessibility Assistant"
+msgstr "欢迎来到可访问性助理"
+
+msgid "What does this plugin help with?"
+msgstr "这个插件有什么帮助？"
+
+msgid "Wholesale App"
+msgstr "Wholesale App"
+
+msgid "Wholesale Price & B2B Solution"
+msgstr "Wholesale Price & B2B Solution"
+
+msgid "Widget Content / Appearance"
+msgstr "小部件内容/外观"
+
+msgid "Widget Engagements"
+msgstr "Widget Engagements"
+
+msgid "Wix"
+msgstr "Wix"
+
+msgid ""
+"Yes. Each plan unlocks additional controls and customization. Your current "
+"plan determines what appears as enabled in admin pages."
+msgstr ""
+"Yes. Each plan unlocks additional controls and customization. Your current "
+"plan determines what appears as enabled in admin pages."
+
+msgid ""
+"Yes. Higher plans support broad language coverage, language controls, and "
+"easier multilingual storefront accessibility."
+msgstr ""
+"Yes. Higher plans support broad language coverage, language controls, and "
+"easier multilingual storefront accessibility."
+
+msgid ""
+"You can reach the support team through the contact link in the footer. Paid "
+"plans include stronger support options based on tier."
+msgstr ""
+"You can reach the support team through the contact link in the footer. Paid "
+"plans include stronger support options based on tier."
+
+msgid "You have member access"
+msgstr "You have member access"
+
+msgid "Your scan is in the queue and will start soon."
+msgstr "Your scan is in the queue and will start soon."
+
+msgid "of"
+msgstr "of"
+
+msgid "records"
+msgstr "records"
+
+msgid "result"
+msgstr "result"
+
+msgid "warning sign"
+msgstr "warning sign"
+
+msgid "Chat With Our Support Team For Quick Help And Instant Guidance."
+msgstr "与我们的支持团队聊天以获得快速帮助和即时指导。"
+
+msgid "Customize Icon, Position, And Appearance Settings."
+msgstr "自定义图标、位置和外观设置。"
+
+msgid "Enable Our Plugin To See It Visible On Your Website."
+msgstr "启用我们的插件以使其在您的网站上可见。"
+
+msgid ""
+"Only The First Page Of Your Website Will Be Scanned. To Request A Full-Site "
+"Accessibility Scan, Please Reach Out To Our Team."
+msgstr "仅扫描您网站的第一页。要请求全站点辅助功能扫描，请联系我们的团队。"
+
+msgid "Sepcific Page"
+msgstr "具体页面"
+
+msgid "Set Up Translation Visibility And Language Priorities."
+msgstr "设置翻译可见性和语言优先级。"

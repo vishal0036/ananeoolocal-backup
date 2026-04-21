@@ -1,0 +1,192 @@
+
+/*------------- #WELCOME BACK --------------*/
+.user-welcomeback {
+    position: relative;
+	text-align: center;
+	overflow: hidden;
+    background: #fff;
+}
+
+.user-welcomeback:after{
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+}
+
+.user-welcomeback .featured-background {
+	height: 80px;
+	background-size: cover;
+	background-color: var(--third-accent-color);
+}
+
+.user-welcomeback .author-thumb {
+	display: inline-block;
+	border-radius: 100%;
+	border: 4px solid var(--white-color);
+	overflow: hidden;
+	width: 98px;
+	height: 98px;
+	background-color: #FDFBEE;
+	margin-top: -50px;
+	margin-bottom: 15px;
+}
+
+.user-welcomeback .author-thumb img {
+	max-width: 100%;
+	width: 100%;
+	height: auto;
+}
+
+.user-welcomeback .user-active {
+	border-bottom: 1px solid var(--ol-border-color);
+	border-top: 1px solid var(--ol-border-color);
+}
+
+.user-welcomeback .author-content {
+	font-weight: 700;
+	color: var(--secondary-color);
+	margin-bottom: 20px;
+}
+
+.user-welcomeback .author-content .author-name {
+	color: var(--primary-accent-color);
+}
+
+.user-welcomeback .you-can-do {
+	margin: 15px auto;
+	text-transform: uppercase;
+	font-size: 9px;
+}
+
+.user-welcomeback .links {
+	margin: 0 -2px 0 -1px;
+	display: -ms-flexbox;
+	display: flex;
+	-ms-flex-wrap: wrap;
+	flex-wrap: wrap;
+}
+
+.user-welcomeback .link-item {
+	display: -ms-inline-flexbox;
+	display: inline-flex;
+	-ms-flex-direction: column;
+	flex-direction: column;
+	width: 50%;
+	border: 1px solid var(--ol-border-color);
+	padding: 40px;
+	-ms-flex-align: center;
+	align-items: center;
+	margin-bottom: -1px;
+	margin-right: -1px;
+}
+
+.user-welcomeback .link-item .link-item-icon {
+	width: 20px;
+	height: 20px;
+	margin-bottom: 10px;
+	fill: var(--ol-icon-color);
+	color: var(--ol-icon-color);
+	transition: all .3s ease;
+}
+
+.user-welcomeback .link-item i.link-item-icon {
+	font-size: 20px;
+}
+
+.user-welcomeback .links a{
+    text-decoration: none;
+    font-style: normal;
+    color: #3f4257;
+}
+
+.user-welcomeback .link-item i {
+    font-family: 'olympus' !important;
+    fill: #9a9fbf;
+    font-style: normal;
+}
+
+.user-welcomeback .link-item img.link-item-icon {
+	height: auto;
+}
+
+.user-welcomeback .link-item .title {
+	font-size: 12px;
+	color: var(--secondary-color);
+	font-weight: 700;
+	transition: all .3s ease;
+}
+
+.user-welcomeback .link-item .sup-title {
+	font-size: 10px;
+	color: var(--body-font-color);
+}
+
+.user-welcomeback .link-item .sup-title > * {
+	margin-bottom: 0;
+	font-size: 10px;
+	color: var(--body-font-color);
+}
+
+.user-welcomeback .link-item:hover .link-item-icon {
+	color: var(--primary-accent-color);
+	fill: var(--primary-accent-color);
+}
+
+.user-welcomeback .link-item:hover .title {
+	color: var(--primary-accent-color);
+}
+.user-welcomeback .btn {
+    width: 100%;
+    display: inline-block;
+    font-weight: 700;
+    color: #fff;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    background-color: #ff5e3a;
+    border: 1px solid #ff5e3a;
+    padding: 0.375rem 0.75rem;
+    font-size: 1rem;
+    line-height: 1.5;
+    border-radius: 0.25rem;
+    transition: all 0.15s ease-in-out;
+}
+.user-welcomeback .ui-block-content {
+    padding: 24px 23px 23px;
+}
+
+@font-face {
+    font-family: 'olympus';
+    src: url("../fonts/olympus-icons/olympus.woff2") format("woff2"), url("../fonts/olympus-icons/olympus.woff") format("woff"), url("../fonts/olympus-icons/olympus.ttf") format("truetype"), url("../fonts/olympus-icons/olympus.svg") format("svg");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap; }
+
+.olympus-icon-Members-Newsfeed-Icon:before {
+    content: "\e93c"; }
+.olympus-icon-Thunder-Icon:before {
+  content: "\e978"; }
+.olympus-icon-Chat---Messages-Icon:before {
+  content: "\e911"; }
+.olympus-icon-Settings-Icon:before {
+  content: "\e963"; }
+
+/*================= Responsive Mode ============*/
+@media (max-width: 768px) {
+	.user-welcomeback .link-item {
+		padding: 20px;
+	}
+}
+
+@media (max-width: 460px) {
+	.user-welcomeback .link-item {
+		padding: 10px;
+	}
+}

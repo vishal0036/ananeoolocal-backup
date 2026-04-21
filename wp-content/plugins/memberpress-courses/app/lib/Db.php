@@ -1,0 +1,725 @@
+<?php
+
+namespace memberpress\courses\lib;
+
+if (!defined('ABSPATH')) {
+    die('You are not allowed to call this page directly.');
+}
+
+use memberpress\courses as base;
+
+// phpcs:disable WordPress.DB.DirectDatabaseQuery, PluginCheck.Security.DirectDB.UnescapedDBParameter
+class Db
+{
+    public $prefix, $sections, $user_progress, $questions, $attempts, $answers, $submissions, $emails;
+
+    public function __construct()
+    {
+        global $wpdb;
+
+        $this->prefix = $wpdb->prefix . base\SLUG_KEY . '_';
+
+        // Tables
+        $this->sections      = "{$this->prefix}sections";
+        $this->user_progress = "{$this->prefix}user_progress";
+        $this->questions     = "{$this->prefix}questions";
+        $this->attempts      = "{$this->prefix}attempts";
+        $this->answers       = "{$this->prefix}answers";
+        $this->submissions   = "{$this->prefix}submissions";
+        $this->emails        = "{$this->prefix}emails";
+    }
+
+    /**
+     * Defines our tables in $wpdb so we can use $wpdb->mpcs_table_name.
+     */
+    public static function define_tables(): void
+    {
+        global $wpdb;
+
+        $db = new self();
+
+        $tables = [
+            base\SLUG_KEY . '_sections'      => $db->sections,
+            base\SLUG_KEY . '_user_progress' => $db->user_progress,
+            base\SLUG_KEY . '_questions'     => $db->questions,
+            base\SLUG_KEY . '_attempts'      => $db->attempts,
+            base\SLUG_KEY . '_answers'       => $db->answers,
+            base\SLUG_KEY . '_submissions'   => $db->submissions,
+            base\SLUG_KEY . '_emails'        => $db->emails,
+        ];
+
+        foreach ( $tables as $name => $table ) {
+            $wpdb->$name    = $table;
+            $wpdb->tables[] = $name;
+        }
+    }
+
+
+    /**
+     * Get the Db instance
+     *
+     * @param  boolean $force Force creation of a fresh instance
+     * @return Db
+     */
+    public static function fetch($force = false)
+    {
+        static $db;
+
+        if (!isset($db) || $force) {
+            $db = new Db();
+        }
+
+        return apply_filters('mpcs_fetch_db', $db);
+    }
+
+    public function upgrade()
+    {
+        global $wpdb;
+
+        static $upgrade_already_running;
+
+        if (isset($upgrade_already_running) && true === $upgrade_already_running) {
+            return;
+        } else {
+            $upgrade_already_running = true;
+        }
+        // delete_option(base\SLUG_KEY.'_db_version');
+        $old_db_version = get_option(base\SLUG_KEY . '_db_version');
+
+        if (base\DB_VERSION > $old_db_version) {
+            // Ensure our big queries can run in an upgrade
+            $wpdb->query('SET SQL_BIG_SELECTS=1'); // This may be getting set back to 0 when SET MAX_JOIN_SIZE is executed
+            $wpdb->query('SET MAX_JOIN_SIZE=18446744073709551615');
+
+            $this->before_upgrade($old_db_version);
+
+            // This was introduced in WordPress 3.5
+            // $char_col = $wpdb->get_charset_collate(); //This doesn't work for most non english setups
+            $char_col  = '';
+            $collation = $wpdb->get_row("SHOW FULL COLUMNS FROM {$wpdb->posts} WHERE field = 'post_content'");
+
+            if (isset($collation->Collation)) {
+                $charset = explode('_', $collation->Collation);
+
+                if (is_array($charset) && count($charset) > 1) {
+                    $charset  = $charset[0]; // Get the charset from the collation
+                    $char_col = "DEFAULT CHARACTER SET {$charset} COLLATE {$collation->Collation}";
+                }
+            }
+
+            // Fine we'll try it your way this time
+            if (empty($char_col)) {
+                $char_col = $wpdb->get_charset_collate();
+            }
+
+            require_once(ABSPATH . 'wp-admin/includes/upgrade.php');
+
+            $sections = "
+      CREATE TABLE {$this->sections} (
+          `id` bigint(20) NOT NULL auto_increment,
+          `title` text NOT NULL,
+          `description` longtext NOT NULL,
+          `course_id` bigint(20) NOT NULL,
+          `section_order` int(11) DEFAULT 0,
+          `created_at` datetime NOT NULL,
+          `uuid` varchar(40) NOT NULL,
+          PRIMARY KEY  (id),
+          KEY `course_id` (`course_id`),
+          KEY `section_order` (`section_order`),
+          KEY `uuid` (`uuid`)
+        ) {$char_col};";
+            dbDelta($sections);
+
+            $user_progress = "
+      CREATE TABLE {$this->user_progress} (
+          `id` bigint(20) NOT NULL auto_increment,
+          `user_id` bigint(20) NOT NULL,
+          `lesson_id` bigint(20) NOT NULL,
+          `course_id` bigint(20) NOT NULL,
+          `progress` decimal(5,2) DEFAULT 100.00,
+          `created_at` datetime NOT NULL,
+          `completed_at` datetime,
+          PRIMARY KEY  (id),
+          KEY `user_id` (`user_id`),
+          KEY `lesson_id` (`lesson_id`),
+          KEY `course_id` (`course_id`),
+          KEY `completed_at` (`completed_at`),
+          UNIQUE KEY `user_lesson_course` (`user_id`,`lesson_id`,`course_id`)
+        ) {$char_col};";
+            dbDelta($user_progress);
+
+            $questions = "
+      CREATE TABLE {$this->questions} (
+          `id` bigint(20) unsigned NOT NULL auto_increment,
+          `quiz_id` bigint(20) unsigned,
+          `number` int(11) unsigned,
+          `text` longtext,
+          `options` longtext,
+          `answer` text,
+          `type` text,
+          `required` bool,
+          `points` int(11),
+          `feedback` longtext,
+          `settings` longtext,
+          PRIMARY KEY  (id),
+          KEY `quiz_id` (`quiz_id`),
+          UNIQUE KEY `quiz_question` (`quiz_id`,`id`)
+        ) $char_col;";
+            dbDelta($questions);
+
+            $attempts = "
+      CREATE TABLE {$this->attempts} (
+          `id` bigint(20) unsigned NOT NULL auto_increment,
+          `quiz_id` bigint(20) unsigned,
+          `user_id` bigint(20) unsigned,
+          `points_awarded` int(11) NOT NULL DEFAULT 0,
+          `points_possible` int(11) NOT NULL DEFAULT 0,
+          `bonus_points` int(11) NOT NULL DEFAULT 0,
+          `score` int(11) NOT NULL DEFAULT 0,
+          `attempts` int(11) NOT NULL DEFAULT 0,
+          `status` varchar(64) NOT NULL DEFAULT 'draft',
+          `feedback` mediumtext,
+          `started_at` datetime,
+          `finished_at` datetime,
+          PRIMARY KEY  (id),
+          KEY `quiz_id` (`quiz_id`),
+          KEY `user_id` (`user_id`),
+          KEY `status` (`status`)
+        ) $char_col;";
+            dbDelta($attempts);
+
+            $answers = "
+      CREATE TABLE {$this->answers} (
+          `id` bigint(20) unsigned NOT NULL auto_increment,
+          `attempt_id` bigint(20) unsigned,
+          `question_id` bigint(20) unsigned,
+          `answer` longtext,
+          `points_possible` int(11) NOT NULL DEFAULT 0,
+          `points_awarded` int(11) NOT NULL DEFAULT 0,
+          `grader` bigint(20) unsigned,
+          `answered_at` datetime NOT NULL,
+          `graded_at` datetime,
+          PRIMARY KEY  (id),
+          KEY `attempt_id` (`attempt_id`),
+          KEY `question_id` (`question_id`),
+          UNIQUE KEY `attempt_question` (`attempt_id`,`question_id`)
+        ) $char_col;";
+            dbDelta($answers);
+
+            $submissions = "
+      CREATE TABLE {$this->submissions} (
+          `id` bigint(20) unsigned NOT NULL auto_increment,
+          `assignment_id` bigint(20) unsigned,
+          `user_id` bigint(20) unsigned,
+          `assignment_url` text,
+          `assignment_type` varchar(255),
+          `assignment_content` mediumtext,
+          `points_possible` int(11) NOT NULL DEFAULT 0,
+          `points_awarded` int(11) NOT NULL DEFAULT 0,
+          `bonus_points` int(11) NOT NULL DEFAULT 0,
+          `score` int(11) NOT NULL DEFAULT 0,
+          `graded_at` datetime,
+          `grading_user_id` bigint(20) unsigned,
+          `feedback` mediumtext,
+          `submission_count` bigint(20),
+          `submission_date` datetime,
+          PRIMARY KEY  (id),
+          KEY `assignment_id` (`assignment_id`),
+          KEY `user_id` (`user_id`),
+          UNIQUE KEY `assignment_user` (`assignment_id`,`user_id`)
+        ) $char_col;";
+            dbDelta($submissions);
+
+            $emails = "
+      CREATE TABLE {$this->emails} (
+          `id` bigint(20) unsigned NOT NULL auto_increment,
+          `email_key` varchar(255),
+          `subject` varchar(500),
+          `body` mediumtext,
+          `enabled` tinyint(1) unsigned,
+          `use_template` tinyint(1) unsigned,
+          `created_at` datetime,
+          PRIMARY KEY  (id),
+          KEY `email_key` (`email_key`)
+        ) $char_col;";
+            dbDelta($emails);
+
+            $this->after_upgrade($old_db_version);
+
+            // Save DB version.
+            // Let's only run this query if we're actually updating.
+            update_option(base\SLUG_KEY . '_db_version', base\DB_VERSION);
+        }
+    }
+
+    public function before_upgrade($curr_db_version)
+    {
+        // Nothing yet
+    }
+
+    public function after_upgrade($curr_db_version)
+    {
+        flush_rewrite_rules();
+    }
+
+    public function create_record($table, $args, $record_created_at = true)
+    {
+        global $wpdb;
+
+        $exclude_if_empty = $record_created_at ? ['id', 'created_at'] : ['id'];
+        $data             = $this->prepare_query_data($args, $exclude_if_empty);
+
+        if ($record_created_at && (!isset($args['created_at']) || empty($args['created_at']))) {
+            $data['cols'][]    = 'created_at';
+            $data['values'][]  = Utils::db_now();
+            $data['formats'][] = '%s';
+        }
+
+        if (empty($data['cols'])) {
+            return false;
+        }
+
+        $results = $wpdb->insert(
+            $table,
+            array_combine($data['cols'], $data['values']),
+            $data['formats']
+        );
+
+        if ($results) {
+            return $wpdb->insert_id;
+        } else {
+            return false;
+        }
+    }
+
+    public function update_record($table, $id, $args)
+    {
+        global $wpdb;
+
+        if (empty($args) or empty($id)) {
+            return false;
+        }
+
+        $data = $this->prepare_query_data($args);
+
+        $result = $wpdb->update(
+            $table,
+            array_combine($data['cols'], $data['values']),
+            ['id' => $id],
+            $data['formats'],
+            ['%d']
+        );
+
+        if ($result) {
+            return $id;
+        } else {
+            return false;
+        }
+    }
+
+    public function delete_records($table, $args)
+    {
+        global $wpdb;
+
+        $data = $this->prepare_query_data($args);
+
+        return $wpdb->delete(
+            $table,
+            array_combine($data['cols'], $data['values']),
+            $data['formats']
+        );
+    }
+
+    public function get_count($table, $args = [], $joins = [])
+    {
+        global $wpdb;
+        $join = '';
+
+        if (!empty($joins)) {
+            foreach ($joins as $join_clause) {
+                $join .= " {$join_clause}";
+            }
+        }
+
+        extract(Db::get_where_clause_and_values($args));
+
+        $query = "SELECT COUNT(*) FROM {$table}{$join}{$where}";
+
+        if (empty($values)) {
+            $query = esc_sql($query);
+        } else {
+            // phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared
+            $query = $wpdb->prepare($query, $values);
+        }
+
+        // phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared
+        return $wpdb->get_var($query);
+    }
+
+    /**
+     * Prepares data and formats.
+     *
+     * Takes an $args array of col => value pairs and returns an array with
+     * 'cols', 'values', and 'formats' keys for use in $wpdb methods.
+     *
+     * @param array    $args             An associative array of col => value pairs.
+     * @param string[] $exclude_if_empty Optional. Fields to skip if empty. Default is [].
+     *
+     * @return array An array of arrays with 'cols', 'values', and 'formats' keys.
+     */
+    private function prepare_query_data(array $args, array $exclude_if_empty = []): array
+    {
+        $cols    = [];
+        $values  = [];
+        $formats = [];
+
+        foreach ($args as $key => $value) {
+            if (empty($value) && in_array($key, $exclude_if_empty, true)) {
+                continue;
+            }
+
+            $cols[] = $key;
+
+            if (is_numeric($value) && preg_match('!\.!', $value)) {
+                $formats[] = '%f';
+            } elseif (is_int($value) || is_numeric($value) || is_bool($value)) {
+                $formats[] = '%d';
+            } else {
+                $formats[] = '%s';
+            }
+
+            if (is_bool($value)) {
+                $values[] = $value ? 1 : 0;
+            } elseif (is_array($value)) {
+                $values[] = maybe_serialize($value);
+            } else {
+                $values[] = $value;
+            }
+        }
+
+        return compact('cols', 'values', 'formats');
+    }
+
+    public function get_where_clause_and_values($args, $like = false)
+    {
+        $args = (array)$args;
+
+        $where  = '';
+        $values = [];
+        foreach ($args as $key => $value) {
+            if (!empty($where)) {
+                $where .= ' AND';
+            } else {
+                $where .= ' WHERE';
+            }
+
+            if ($like) {
+                $where .= " {$key} LIKE ";
+            } else {
+                $where .= " {$key}=";
+            }
+
+            if (is_numeric($value) and preg_match('!\.!', $value)) {
+                $where .= '%f';
+            } elseif (is_int($value) or is_numeric($value) or is_bool($value)) {
+                $where .= '%d';
+            } else {
+                $where .= '%s';
+            }
+
+            if (is_bool($value)) {
+                $values[] = $value ? 1 : 0;
+            } else {
+                $values[] = $like ? '%' . $value . '%' : $value;
+            }
+        }
+
+        return compact('where', 'values');
+    }
+
+    public function get_one_model($model, $args = [])
+    {
+        $table = $this->get_table_for_model($model);
+
+        $rec = $this->get_one_record($table, $args);
+
+        if (!empty($rec)) {
+            $obj = new $model();
+            $obj->load_from_array($rec);
+            return $obj;
+        }
+
+        return $rec;
+    }
+
+    public function get_one_record($table, $args = [])
+    {
+        global $wpdb;
+
+        extract(Db::get_where_clause_and_values($args));
+
+        $query = "SELECT * FROM {$table}{$where} LIMIT 1";
+
+        if (empty($values)) {
+            $query = esc_sql($query);
+        } else {
+            // phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared
+            $query = $wpdb->prepare($query, $values);
+        }
+
+        // phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared
+        return $wpdb->get_row($query);
+    }
+
+    public function get_models($model, $order_by = '', $limit = '', $args = [])
+    {
+        $table = $this->get_table_for_model($model);
+        $recs  = $this->get_records($table, $args, $order_by, $limit);
+
+        $models = [];
+        foreach ($recs as $rec) {
+            $obj = new $model();
+            $obj->load_from_array($rec);
+            $models[] = $obj;
+        }
+
+        return $models;
+    }
+
+    public function get_records($table, $args = [], $order_by = '', $limit = '', $joins = [], $return_type = OBJECT, $like = false)
+    {
+        global $wpdb;
+
+        extract(Db::get_where_clause_and_values($args, $like));
+        $join = '';
+
+        if (!empty($order_by)) {
+            $order_by = " ORDER BY {$order_by}";
+        }
+
+        if (!empty($limit)) {
+            $limit = " LIMIT {$limit}";
+        }
+
+        if (!empty($joins)) {
+            foreach ($joins as $join_clause) {
+                $join .= " {$join_clause}";
+            }
+        }
+
+        $query = "SELECT * FROM {$table}{$join}{$where}{$order_by}{$limit}";
+
+        if (empty($values)) {
+            $query = esc_sql($query);
+        } else {
+            // phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared
+            $query = $wpdb->prepare($query, $values);
+        }
+
+        // phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared
+        return $wpdb->get_results($query, $return_type);
+    }
+
+    public function get_col($table, $col, $args = [], $order_by = '', $limit = '')
+    {
+        global $wpdb;
+
+        extract(Db::get_where_clause_and_values($args));
+        if (!empty($order_by)) {
+            $order_by = " ORDER BY {$order_by}";
+        }
+        if (!empty($limit)) {
+            $limit = " LIMIT {$limit}";
+        }
+
+        $query = "SELECT {$table}.{$col} FROM {$table}{$where}{$order_by}{$limit}";
+
+        if (!empty($values)) {
+            // phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared
+            $query = $wpdb->prepare($query, $values);
+        }
+
+        // phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared
+        return $wpdb->get_col($query);
+    }
+
+    public function prepare_array($item_type, $values)
+    {
+        return implode(
+            ',',
+            array_map(
+                function ($value) use ($item_type) {
+                    global $wpdb;
+
+                    // phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared
+                    return $wpdb->prepare($item_type, $value);
+                },
+                $values
+            )
+        );
+    }
+
+    // Built to work with WordPress' built in WP_List_Table class
+    public static function list_table(
+        $cols,
+        $from,
+        $joins = [],
+        $args = [],
+        $order_by = '',
+        $order = '',
+        $paged = '',
+        $search = '',
+        $perpage = 10,
+        $search_cols = []
+    ) {
+        global $wpdb;
+
+        // Setup selects
+        $col_str_array = [];
+        foreach ($cols as $col => $code) {
+            $col_str_array[] = "{$code} AS {$col}";
+        }
+
+        $col_str = implode(', ', $col_str_array);
+
+        // Setup Joins
+        if (!empty($joins)) {
+            $join_str = ' ' . implode(' ', $joins);
+        } else {
+            $join_str = '';
+        }
+
+        $args_str = implode(' AND ', $args);
+
+        // Ordering parameters
+        // Parameters that are going to be used to order the result
+        $order_by = (!empty($order_by) and !empty($order)) ? ( $order_by = ' ORDER BY ' . $order_by . ' ' . $order ) : '';
+
+        // Page Number
+        if (empty($paged) or !is_numeric($paged) or $paged <= 0) {
+            $paged = 1;
+        }
+
+        $limit = '';
+        // Adjust the query to take pagination into account
+        if (!empty($paged) and !empty($perpage)) {
+            $offset = ($paged - 1) * $perpage;
+            $limit  = ' LIMIT ' . (int)$offset . ',' . (int)$perpage;
+        }
+
+        // Searching
+        $search_str = '';
+        $searches   = [];
+        if (!empty($search)) {
+            if (empty($search_cols)) {
+                $search_cols = $cols;
+            }
+
+            foreach ($search_cols as $code) {
+                $like       = '%' . $wpdb->esc_like($search) . '%';
+                $code       = sanitize_key($code);
+                $searches[] = $wpdb->prepare("{$code} LIKE %s", $like); // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared
+            }
+
+            if (!empty($searches)) {
+                $search_str = implode(' OR ', $searches);
+            }
+        }
+
+        $conditions = '';
+
+        // Pull Searching into where
+        if (!empty($args)) {
+            if (!empty($searches)) {
+                $conditions = " WHERE $args_str AND ({$search_str})";
+            } else {
+                $conditions = " WHERE $args_str";
+            }
+        } else {
+            if (!empty($searches)) {
+                $conditions = " WHERE {$search_str}";
+            }
+        }
+
+        $query       = "SELECT {$col_str} FROM {$from}{$join_str}{$conditions}{$order_by}{$limit}";
+        $total_query = "SELECT COUNT(*) FROM {$from}{$join_str}{$conditions}";
+
+        // Allows us to run the bazillion JOINS we use on the list tables
+        $wpdb->query('SET SQL_BIG_SELECTS=1');
+
+        // phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared
+        $results = $wpdb->get_results($query);
+        // phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared
+        $count   = $wpdb->get_var($total_query);
+
+        return [
+            'results' => $results,
+            'count'   => $count,
+        ];
+    }
+
+    public function get_table_for_model($model)
+    {
+        global $wpdb;
+        $models_namespace = apply_filters('mpcs_models_namespace', [base\MODELS_NAMESPACE]);
+        $class_name       = wp_unslash(preg_replace('/^' . implode('|', array_map('preg_quote', $models_namespace)) . '/', '', $model));
+        $table            = Utils::snakecase($class_name);
+
+        // TODO: We need to get true inflections working here eventually ...
+        // Only append an s if it doesn't end in s
+        if (!preg_match('/s$/', $table)) {
+            $table .= 's';
+        }
+
+        return "{$this->prefix}{$table}";
+    }
+
+    /**
+     * Light weight query to check if record exists
+     *
+     * @return true|false
+     */
+    public function record_exists($table, $args = [])
+    {
+        global $wpdb;
+
+        extract(Db::get_where_clause_and_values($args));
+
+        $query = "SELECT 1 AS `exists` FROM {$table}{$where} LIMIT 1";
+
+        if (empty($values)) {
+            $query = esc_sql($query);
+        } else {
+            // phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared
+            $query = $wpdb->prepare($query, $values);
+        }
+
+        // phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared
+        $record_exists = $wpdb->get_var($query);
+
+        return $record_exists === '1' ? true : false;
+    }
+
+    public function table_exists($table)
+    {
+        global $wpdb;
+        $table_res = $wpdb->get_var($wpdb->prepare('SHOW TABLES LIKE %s', $table));
+        return ($table_res == $table);
+    }
+
+    public function table_empty($table)
+    {
+        return ($this->get_count($table) <= 0);
+    }
+
+    public function column_exists($table, $column)
+    {
+        global $wpdb;
+
+        $table = sanitize_key($table);
+        $res   = $wpdb->get_col($wpdb->prepare("SHOW COLUMNS FROM {$table} LIKE %s", $column)); // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared
+
+        return (count($res) > 0);
+    }
+}
+// phpcs:enable WordPress.DB.DirectDatabaseQuery.DirectQuery, PluginCheck.Security.DirectDB.UnescapedDBParameter
